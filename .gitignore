@@ -25,7 +25,20 @@ pipeline/graph/src/
 pipeline/graph/out/
 pipeline/glosses/work/
 pipeline/sermons-corpus/*/
-pipeline/router/out/embeddings.json
+pipeline/router/out/*
+!pipeline/router/out/relations_final.json
+pipeline/v2db/out/*
+!pipeline/v2db/out/size_report.md
+!pipeline/v2db/out/word_links.csv
+pipeline/alignment-gpu/output/*
+!pipeline/alignment-gpu/output/alignment_stats_v2.json
+!pipeline/alignment-gpu/output/model_selection.json
+pipeline/sermons-gpu/output/
+pipeline/translate-api/output/
+pipeline/translate-api/review/
+pipeline/translate-gpu/output/
+pipeline/translate-gpu/test_items.json
+e4_pairs.json
 
 # Secrets and infrastructure state
 .env
@@ -48,7 +61,9 @@ web/build/
 apple/build/
 xcuserdata/
 
-# Environments, caches, system files
+# Environments, caches, local settings, system files
+.claude/
+.wrangler/
 .venv/
 .cache/
 __pycache__/
