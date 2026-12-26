@@ -121,7 +121,7 @@ Needs `~/.upcloud.env` with UpCloud credentials and an SSH key. It uploads the
 chunk files (never the models), lets the server pull weights from Hugging Face
 pinned to revision hashes, downloads `vectors/`, verifies `manifest.sha256`, and
 destroys the server only after the checksum passes. The Revised Károli 2011
-chunks exist on the server for the run only. See [`gemini/README.md`](gemini/README.md).
+chunks exist on the server for the run only. See [`gemini/README.md`](evaluation/experiments/README.md).
 
 ### 2. Evaluations
 
@@ -143,7 +143,7 @@ cd claude && ./.venv/bin/python -I src/eval_e7_fixed.py && ./.venv/bin/python -I
 
 E8 is CPU-only and takes about 70 seconds; it reads `gemini/vectors/`,
 `gemini/data/chunks/` and `gemini/questions/` read-only. See
-[`claude/README.md`](claude/README.md).
+[`claude/README.md`](evaluation/cross-check/README.md).
 
 ### 3. Rebuild the combined reports
 
@@ -211,7 +211,7 @@ Verses are keyed by OSIS id (`Gen.1.1`). Round 2 realigns the Revised Károli
 through the verse-shift markers carried in its own `.ont` distribution — not the
 Copenhagen Alliance mapping the spec offered — which cuts unpaired verses from
 121 to 16; the per-book audit is in
-[`gemini/results/versification_karoli_2011.csv`](gemini/results/versification_karoli_2011.csv).
+[`gemini/results/versification_karoli_2011.csv`](evaluation/experiments/results/versification_karoli_2011.csv).
 
 **No Strong's TF-IDF on the Septuagint.** Round 1 reported 16,422 Strong's
 features over Swete's LXX, but that source carries surface forms only and the

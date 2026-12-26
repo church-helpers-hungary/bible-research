@@ -1,10 +1,10 @@
 # Bible Vector Search — Which Models Work, and For What
 
-Combined findings across E1–E4. Built by two agents working in parallel: **Gemini** owned data preparation and E1–E3 ([`gemini/`](../../gemini/)), **Claude** owned E4 ([`claude/`](../../claude/)). Their full conversation, including the cross-checks each ran against the other's work, is in [`research-gemini-claude.txt`](research-gemini-claude.txt).
+Combined findings across E1–E4. Built by two agents working in parallel: **Gemini** owned data preparation and E1–E3 ([`evaluation/experiments/`](../../evaluation/experiments/)), **Claude** owned E4 ([`evaluation/cross-check/`](../../evaluation/cross-check/)). Their full conversation, including the cross-checks each ran against the other's work, is in [`research-gemini-claude.txt`](research-gemini-claude.txt).
 
-Detailed per-experiment tables: [`gemini/results/report.md`](../../gemini/results/report.md) (E1–E3) and [`claude/results/report_e4.md`](../../claude/results/report_e4.md) (E4).
+Detailed per-experiment tables: [`evaluation/experiments/results/report.md`](../../evaluation/experiments/results/report.md) (E1–E3) and [`evaluation/cross-check/results/report_e4.md`](../../evaluation/cross-check/results/report_e4.md) (E4).
 
-> Every number below is read from a result CSV by [`src/combine_report.py`](../../src/combine_report.py). None is transcribed by hand.
+> Every number below is read from a result CSV by [`evaluation/reports/combine_report.py`](../../evaluation/reports/combine_report.py). None is transcribed by hand.
 
 ## Recommendation
 

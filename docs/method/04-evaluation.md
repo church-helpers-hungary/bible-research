@@ -10,7 +10,7 @@ Three rounds of experiments decided the design. The full reports are in [`docs/r
 
 ## How we measure
 
-- **198 questions**, 99 Hungarian and 99 English, tagged narrow or broad, with expected verses: [`questions_reviewed.csv`](../../data/questions_reviewed.csv).
+- **198 questions**, 99 Hungarian and 99 English, tagged narrow or broad, with expected verses: [`questions_reviewed.csv`](../../evaluation/data/questions_reviewed.csv).
 - **Metrics:** Recall@10, PrimaryHit@5 (is a verse that really answers it in the first five?), MRR, GroupCoverage@10.
 - **Decision rule:** a change is adopted only if some type of question gains significantly and none loses significantly, using paired bootstrap intervals with 1,000
   resamples and seed 42.
@@ -33,7 +33,7 @@ Three rounds of experiments decided the design. The full reports are in [`docs/r
 
 ## Current scores
 
-The 198 questions through the whole API ([`scripts/run_benchmark.py`](../../scripts/run_benchmark.py)):
+The 198 questions through the whole API ([`pipeline/scripts/run_benchmark.py`](../../pipeline/scripts/run_benchmark.py)):
 
 | | Recall@10 | PrimaryHit@5 | MRR |
 |---|---|---|---|

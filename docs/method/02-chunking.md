@@ -22,7 +22,7 @@ flowchart LR
   P --> C[section chunks<br/>split above 409 tokens]
 ```
 
-Code: [`gemini/data/build_chunks.py`](../../gemini/data/build_chunks.py).
+Code: [`evaluation/experiments/data/build_chunks.py`](../../evaluation/experiments/data/build_chunks.py).
 
 ## What we learned
 

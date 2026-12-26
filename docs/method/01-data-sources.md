@@ -37,15 +37,15 @@ The evaluation also used Brenton's and Swete's Septuagints.
 
 | Script | Does |
 |---|---|
-| [`gemini/data/download_and_preprocess.py`](../../gemini/data/download_and_preprocess.py) | downloads the open corpora and writes them verse by verse |
-| [`gemini/data/build_chunks.py`](../../gemini/data/build_chunks.py) | cleans RK2011 and reports verse-numbering differences |
-| [`v2db/build_local_db.py`](../../v2db/build_local_db.py) | builds the SQLite database behind the API |
-| [`v2db/import_v1_translations.py`](../../v2db/import_v1_translations.py) | adds ÚF, RÚF and KNB from a private copy |
+| [`evaluation/experiments/data/download_and_preprocess.py`](../../evaluation/experiments/data/download_and_preprocess.py) | downloads the open corpora and writes them verse by verse |
+| [`evaluation/experiments/data/build_chunks.py`](../../evaluation/experiments/data/build_chunks.py) | cleans RK2011 and reports verse-numbering differences |
+| [`pipeline/v2db/build_local_db.py`](../../pipeline/v2db/build_local_db.py) | builds the SQLite database behind the API |
+| [`pipeline/v2db/import_v1_translations.py`](../../pipeline/v2db/import_v1_translations.py) | adds ÚF, RÚF and KNB from a private copy |
 
 ## Verse numbers do not agree
 
 Hungarian, English and Hebrew editions number some verses differently. For RK2011 we used the shift markers inside its own source
 file instead of a general mapping table. That cut verses without a partner from 121 to 16. The audit per book is in
-[`versification_karoli_2011.csv`](../../gemini/results/versification_karoli_2011.csv).
+[`versification_karoli_2011.csv`](../../evaluation/experiments/results/versification_karoli_2011.csv).
 
 Next: [chunking](02-chunking.md)

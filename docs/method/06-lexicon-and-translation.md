@@ -7,7 +7,7 @@ The open lexicons and Bible dictionaries are in English. Two jobs made them usab
 6,081 dictionary forms (`szeret`, not `szeretlek`) were written by Gemini from evidence: the word's lexicon entry and the words Hungarian Bibles really use for it. A checker rejects malformed answers and flags
 suspicious ones. In a pilot of 300 words, a review found 3 clear errors. 1,494 names came straight from RK2011.
 
-[`glosses/`](../../glosses/) holds the prompt, the runner and the checker.
+[`pipeline/glosses/`](../../pipeline/glosses/) holds the prompt, the runner and the checker.
 
 ## Long texts
 
@@ -21,7 +21,7 @@ suspicious ones. In a pilot of 300 words, a review found 3 clear errors. 1,494 n
 
 **Names were fixed first** and given to the translator as a glossary, so *Filippi* does not turn into an inflected form halfway through.
 
-Code: [`translate-api/`](../../translate-api/), [`translate-gpu/`](../../translate-gpu/). Full comparison:
+Code: [`pipeline/translate-api/`](../../pipeline/translate-api/), [`pipeline/translate-gpu/`](../../pipeline/translate-gpu/). Full comparison:
 [RESEARCH_hungarian_descriptions_and_translation.md](../research/RESEARCH_hungarian_descriptions_and_translation.md).
 
 **No person has proofread the bulk translation.** The apps label it "gépi fordítás" (machine translation) and link to the original.
