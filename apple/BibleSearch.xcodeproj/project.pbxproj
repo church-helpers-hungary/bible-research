@@ -17,6 +17,7 @@
 		BC20057124DAA7F189590B5D /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A24D712921A2CC1F26E6CBAD /* Models.swift */; };
 		DA5C3935D6DCCA1775C1BAED /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0E552B6FB1B730C44E63A7 /* App.swift */; };
 		E1540B92E4520A92D99D81F4 /* Verses.swift in Sources */ = {isa = PBXBuildFile; fileRef = 343F5D10CA37C932F0EE4E9B /* Verses.swift */; };
+		EDBEC066B11F5333E2FCFE5B /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = FD0865C3A8584A322295D560 /* PrivacyInfo.xcprivacy */; };
 		F0C3525BD542CBCEF960403D /* Reader.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0B18E50847D35FF336DEE34 /* Reader.swift */; };
 /* End PBXBuildFile section */
 
@@ -33,6 +34,7 @@
 		C0B18E50847D35FF336DEE34 /* Reader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reader.swift; sourceTree = "<group>"; };
 		D6A89D477C693C3D38A7E3D0 /* BibleSearch.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BibleSearch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		EE0E552B6FB1B730C44E63A7 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		FD0865C3A8584A322295D560 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -45,6 +47,7 @@
 				827E81336F448D74A732D5EF /* Assets.xcassets */,
 				A24D712921A2CC1F26E6CBAD /* Models.swift */,
 				A5C1A29E67DC39EFD99F92EA /* Panel.swift */,
+				FD0865C3A8584A322295D560 /* PrivacyInfo.xcprivacy */,
 				C0B18E50847D35FF336DEE34 /* Reader.swift */,
 				65009D8AFC68850A3F09A269 /* Search.swift */,
 				343F5D10CA37C932F0EE4E9B /* Verses.swift */,
@@ -110,6 +113,7 @@
 				LastUpgradeCheck = 1430;
 				TargetAttributes = {
 					3DE6FAD0C866C7F62FCDF771 = {
+						DevelopmentTeam = 4RQDZKD3ZG;
 						ProvisioningStyle = Automatic;
 					};
 				};
@@ -139,6 +143,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				2C2FAF380FC195FBDE3DF489 /* Assets.xcassets in Resources */,
+				EDBEC066B11F5333E2FCFE5B /* PrivacyInfo.xcprivacy in Resources */,
 				77A9B501DE0AE8C00B7AD4FB /* books.json in Resources */,
 				6B1113E0676E65612941275D /* eval_questions.json in Resources */,
 			);
@@ -294,6 +299,7 @@
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4RQDZKD3ZG;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Biblia lexikon";
@@ -325,6 +331,7 @@
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4RQDZKD3ZG;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Biblia lexikon";
