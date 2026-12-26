@@ -39,8 +39,7 @@ struct SearchScreen: View {
                                 state.sermons = sermons
                                 state.show(.sermons)
                             }
-                            .buttonStyle(.glass)
-                            .controlSize(.small)
+                            .buttonStyle(.soft)
                         }
                         if state.technical, let d = r.debug { TechnicalDetails(response: r, d: d) }
                         let passages = r.passages ?? []
@@ -83,8 +82,7 @@ private struct Examples: View {
                             Button(ex.label ?? ex.q) { state.search(ex.q) }
                         }
                     }
-                    .buttonStyle(.glass)
-                    .controlSize(.small)
+                    .buttonStyle(.soft)
                 }
             }
             Text("bge-m3 · STEPBible · Károli")
@@ -364,8 +362,7 @@ private struct NamedPassages: View {
                         }
                     }
                 }
-                .buttonStyle(.glass)
-                .controlSize(.small)
+                .buttonStyle(.soft)
             }
         }
     }

@@ -98,7 +98,7 @@ private struct ChapterView: View {
                             Spacer()
                             if chapter < data.chapters { Button("\(chapter + 1). →") { go(chapter + 1) } }
                         }
-                        .buttonStyle(.glass)
+                        .buttonStyle(.soft)
                         .padding(.vertical)
                     } else if error == nil {
                         ProgressView().frame(maxWidth: .infinity)

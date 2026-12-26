@@ -85,6 +85,27 @@ extension View {
     }
 }
 
+/// A quiet capsule with a soft shadow. Not `.glass`: some iPhones draw an outline around that one.
+struct SoftButtonStyle: ButtonStyle {
+    @Environment(\.colorScheme) private var scheme
+    @Environment(\.isEnabled) private var enabled
+
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .font(.subheadline)
+            .padding(.horizontal, 12)
+            .padding(.vertical, 7)
+            .background(Color(white: scheme == .dark ? 0.17 : 0.985), in: .capsule)
+            .shadow(color: .black.opacity(0.10), radius: 7, y: 2)
+            .contentShape(.capsule)
+            .opacity(!enabled ? 0.4 : configuration.isPressed ? 0.6 : 1)
+    }
+}
+
+extension ButtonStyle where Self == SoftButtonStyle {
+    static var soft: SoftButtonStyle { .init() }
+}
+
 /// Lays its children out in rows, wrapping like words in a paragraph (examples, interlinear words).
 struct FlowLayout: Layout {
     var spacing: CGFloat = 8
