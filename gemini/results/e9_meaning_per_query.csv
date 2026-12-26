@@ -1,0 +1,401 @@
+variant,engine,test_id,query_lang,query,expected,verbatim_overlap,top5,hit@5,recall@5,rank_of_first_hit
+en,M1 (bge-m3),WT_HU01,hu,szeretet,G26;G25;H160;H157,,H160;G26;H3820;H3821;G2588,1,0.5,1
+en,M1 (bge-m3),WT_EN01,en,love,G26;G25;H160;H157,full,G26;H160;H2245;G5368;G25,1,0.75,1
+en,M1 (bge-m3),WT_HU02,hu,"hit, bizalom",G4102;G4100;H530;H539,,G21263;G21077;G20639;H6471;G21001,0,0.0,
+en,M1 (bge-m3),WT_EN02,en,"faith, belief",G4102;G4100;H530;H539,term,G4102;H571;H544;H530;H7365,1,0.5,1
+en,M1 (bge-m3),WT_HU03,hu,"kegyelem, jóindulat",G5485;H2580,,H6037;G4240;G20510;G6073;G4236,0,0.0,
+en,M1 (bge-m3),WT_EN03,en,"grace, unmerited favor",G5485;H2580,term,G95;G5483;G20003;G371;G6596,0,0.0,20
+en,M1 (bge-m3),WT_HU04,hu,"békesség, jólét",H7965;G1515,,H8001;H7965;G1515;G1517;G6504,1,1.0,2
+en,M1 (bge-m3),WT_EN04,en,"peace, wholeness",H7965;G1515,term,G3647;G1515;H8001;H7965;G1516,1,1.0,2
+en,M1 (bge-m3),WT_HU05,hu,szövetség,H1285;G1242,,G9361;G3657;G9300;G9268;G9346,0,0.0,85
+en,M1 (bge-m3),WT_EN05,en,"covenant, treaty",H1285;G1242,term,H1285;G1242;G9326;G1303;G2787,1,1.0,1
+en,M1 (bge-m3),WT_HU06,hu,"törvény, tanítás",H8451;G3551,,G3547;G1319;G1322;H3948;H8637,0,0.0,12
+en,M1 (bge-m3),WT_EN06,en,"law, Torah, instruction",H8451;G3551,term,H8451;G2727;G3811;G3547;G20169,1,0.5,1
+en,M1 (bge-m3),WT_HU07,hu,"irgalom, hűséges szeretet",H2617;H7356;G1656,,G8849;G20468;G1655;H544;H530,0,0.0,35
+en,M1 (bge-m3),WT_EN07,en,"steadfast love, mercy, kindness",H2617;H7356;G1656,term,G20758;G8849;G20468;G1655;H2617,1,0.3333,5
+en,M1 (bge-m3),WT_HU08,hu,"igazságosság, megigazulás",G1343;H6664;H6666,,G1343;H6666;H6665;H6664;G2118,1,1.0,1
+en,M1 (bge-m3),WT_EN08,en,"righteousness, justice",G1343;H6664;H6666,term,G2118;H6664;H6665;G1343;H6666,1,1.0,2
+en,M1 (bge-m3),WT_HU09,hu,"bűn, vétek",G266;H2403;H5771;H6588,,G20159;G21111;G7771;G4467;H2248,0,0.0,37
+en,M1 (bge-m3),WT_EN09,en,"sin, transgression, iniquity",G266;H2403;H5771;H6588,term,G20159;G8634;H6588;G3847;H6586,1,0.25,3
+en,M1 (bge-m3),WT_HU10,hu,"megbocsátás, bűnbocsánat",G859;H5547;H5375,,H5546;H5547;G859;H5545;G20053,1,0.6667,2
+en,M1 (bge-m3),WT_EN10,en,"forgiveness, pardon, remission",G859;H5547;H5375,term,G859;H5547;H5546;G20053;H5545,1,0.6667,1
+en,M1 (bge-m3),WT_HU11,hu,reménység,G1680;H8615;H4009,,G1680;H8431;H7664;G1679;G4329,1,0.3333,1
+en,M1 (bge-m3),WT_EN11,en,"hope, expectation",G1680;H8615;H4009,term,G1679;H8431;H7664;G1680;G4329,1,0.3333,4
+en,M1 (bge-m3),WT_HU12,hu,bölcsesség,H2451;G4678,,H8454;G4678;H2454;H2452;H2451,1,1.0,2
+en,M1 (bge-m3),WT_EN12,en,"wisdom, prudence",H2451;G4678,term,H8454;H2451;H2452;G4678;H2454,1,1.0,2
+en,M1 (bge-m3),WT_HU13,hu,"dicsőség, fenség",H3519;G1391,,G20678;G20497;H5089;G20876;G20518,0,0.0,
+en,M1 (bge-m3),WT_EN13,en,"glory, majesty, splendor",H3519;G1391,term,G20678;H1348;G3168;G8266;G3172,0,0.0,14
+en,M1 (bge-m3),WT_HU14,hu,"szentség, megszentelődés",H6944;G38;G42,,G6114;G37;G20010;G20517;G3742,0,0.0,6
+en,M1 (bge-m3),WT_EN14,en,"holiness, sanctification",H6944;G38;G42,term,G6114;H6944;G3742;G38;G41,1,0.6667,2
+en,M1 (bge-m3),WT_HU15,hu,"lélek, szellem",H7307;G4151,,H7308;H7307;G4151;G20528;G21315,1,1.0,2
+en,M1 (bge-m3),WT_EN15,en,"spirit, breath, wind",H7307;G4151,term,G4151;G4157;H7308;H7307;G6303,1,1.0,1
+en,M1 (bge-m3),WT_HU16,hu,"szív, belső ember",H3820;H3824;G2588,,G2080;G2081;G20374;H6441;G7227,0,0.0,10
+en,M1 (bge-m3),WT_EN16,en,"heart, inner mind",H3820;H3824;G2588,term,G7244;G2588;H3826;H3825;H3824,1,0.6667,2
+en,M1 (bge-m3),WT_HU17,hu,"élet, élőlény",G2222;H2416;H5315,,G20490;G20489;G979;G2222;G2226,1,0.3333,4
+en,M1 (bge-m3),WT_EN17,en,"life, living soul",G2222;H2416;H5315,term,G979;G20490;G20489;G2222;H2424,1,0.3333,4
+en,M1 (bge-m3),WT_HU18,hu,"halál, elmúlás",G2288;H4194,,H8546;G3500;G5054;G2288;H4463,1,0.5,4
+en,M1 (bge-m3),WT_EN18,en,"death, mortality",G2288;H4194,term,H4463;H4194;H8546;G5054;G2288,1,1.0,2
+en,M1 (bge-m3),WT_HU19,hu,feltámadás,G386;G1454,,G1454;G1815;G386;H6304;G629,1,1.0,1
+en,M1 (bge-m3),WT_EN19,en,"resurrection, rising from the dead",G386;G1454,term,G1815;G1454;G386;G21400;G326,1,1.0,2
+en,M1 (bge-m3),WT_HU20,hu,"keresztség, bemerítés",G908;G907,,G20517;G908;G909;G907;G6114,1,1.0,2
+en,M1 (bge-m3),WT_EN20,en,"baptism, immersion",G908;G907,term,G908;G909;G907;G20517;G910,1,1.0,1
+en,M1 (bge-m3),WT_HU21,hu,"evangélium, örömhír",G2098;G2097;H1309,,H1309;G7527;G20497;G4283;G2097,1,0.6667,1
+en,M1 (bge-m3),WT_EN21,en,"gospel, good news",G2098;G2097;H1309,term,G7527;H1309;G2098;G4283;G2097,1,1.0,2
+en,M1 (bge-m3),WT_HU22,hu,"apostol, küldött",G652;H4397,,G652;H4397;H5029;H5030;G4396,1,1.0,1
+en,M1 (bge-m3),WT_EN22,en,"apostle, messenger",G652;H4397,term,G652;H4397;G8881;G4396;H5029,1,1.0,1
+en,M1 (bge-m3),WT_HU23,hu,"próféta, látnok",H5030;G4396,,G4396;H5030;H5029;G4397;G4398,1,1.0,1
+en,M1 (bge-m3),WT_EN23,en,"prophet, seer",H5030;G4396,term,H5029;G4396;H5030;H5031;G4398,1,1.0,2
+en,M1 (bge-m3),WT_HU24,hu,"főpap, pap",H3548;G749;G2409,,G6557;G749;G20148;G20149;G21327,1,0.3333,2
+en,M1 (bge-m3),WT_EN24,en,"priest, high priest",H3548;G749;G2409,term,G749;G20149;G20148;G748;H3548,1,0.6667,1
+en,M1 (bge-m3),WT_HU25,hu,"király, uralkodó",H4428;G935,,H7786;G936;H4427;G7374;H4467,0,0.0,12
+en,M1 (bge-m3),WT_EN25,en,"king, sovereign ruler",H4428;G935,term,G7374;G935;H4430;H4428;G758,1,1.0,2
+en,M1 (bge-m3),WT_HU26,hu,"királyság, Isten országa",G932;H4467;H4438,,H4468;H4467;H4437;G932;H4410,1,0.6667,2
+en,M1 (bge-m3),WT_EN26,en,"kingdom, reign",G932;H4467;H4438,term,G932;H4437;H4467;H4468;H4427,1,0.6667,1
+en,M1 (bge-m3),WT_HU27,hu,pásztor,H7462;G4166,,G2409;H3549;H3548;G20147;H5116,0,0.0,110
+en,M1 (bge-m3),WT_EN27,en,"shepherd, pastor",H7462;G4166,term,G4166;H5349;G8420;G8837;G4165,1,0.5,1
+en,M1 (bge-m3),WT_HU28,hu,bárány,G721;G286;H3532;H7716,,G6122;H6135;G4723;G915;G2916,0,0.0,
+en,M1 (bge-m3),WT_EN28,en,lamb,G721;G286;H3532;H7716,full,G286;G9981;H563;H2089;H3532,1,0.5,1
+en,M1 (bge-m3),WT_HU29,hu,"áldozat, égőáldozat",H2077;H5930;G2378,,G4968;G7850;G7701;H784;H785,0,0.0,45
+en,M1 (bge-m3),WT_EN29,en,"sacrifice, burnt offering",H2077;H5930;G2378,term,G7701;G3646;H5930;H5928;G20277,1,0.3333,3
+en,M1 (bge-m3),WT_HU30,hu,"templom, szentély",H1964;H4908;G2411;G3485,,G21347;H1965;G2411;H1964;G8103,1,0.5,3
+en,M1 (bge-m3),WT_EN30,en,"temple, sanctuary, tabernacle",H1964;H4908;G2411;G3485,term,G21347;H4908;H1964;H7541;G8103,1,0.5,2
+en,M1 (bge-m3),WT_HU31,hu,oltár,H4196;G2379,,H741;H2025;H4196;G2379;H4056,1,1.0,3
+en,M1 (bge-m3),WT_EN31,en,altar,H4196;G2379,full,H2025;G1041;H4056;H741;H4196,1,0.5,5
+en,M1 (bge-m3),WT_HU32,hu,"imádság, könyörgés",G4335;H8605;G1162,,H8605;G4335;G1189;H6279;H6419,1,0.6667,1
+en,M1 (bge-m3),WT_EN32,en,"prayer, supplication",G4335;H8605;G1162,term,H8605;G4335;G2428;H8469;H8467,1,0.6667,1
+en,M1 (bge-m3),WT_HU33,hu,"böjt, böjtölés",H6685;G3521;G3522,,G20374;G20771;G20369;G8882;G7221,0,0.0,
+en,M1 (bge-m3),WT_EN33,en,"fasting, fast",H6685;G3521;G3522,term,G3523;G3521;H8589;G776;H2908,1,0.3333,2
+en,M1 (bge-m3),WT_HU34,hu,"megtérés, bűnbánat",G3341;G3340;H7725,,G8298;G3341;H5164;G3340;G3338,1,0.6667,2
+en,M1 (bge-m3),WT_EN34,en,"repentance, turning back",G3341;G3340;H7725,term,G8298;H5164;G3341;H7726;H7734,1,0.3333,3
+en,M1 (bge-m3),WT_HU35,hu,"üdvösség, szabadítás",G4991;H3444;H8668,,G20004;G19;H2898;G20944;H8668,1,0.3333,5
+en,M1 (bge-m3),WT_EN35,en,"salvation, deliverance",G4991;H3444;H8668,term,H8668;H3444;H3468;G4991;H4190,1,1.0,1
+en,M1 (bge-m3),WT_HU36,hu,"megváltó, kiváltó",H1350;G3083;G629,,G20944;G20379;G20714;G20169;G7290,0,0.0,
+en,M1 (bge-m3),WT_EN36,en,"redeemer, kinsman-redeemer, ransom",H1350;G3083;G629,term,H3724;G487;G3083;G7118;G3086,1,0.3333,3
+en,M1 (bge-m3),WT_HU37,hu,"kereszt, megfeszítés",G4716;G4717,,G4717;G20771;G4957;G20922;G20517,1,0.5,1
+en,M1 (bge-m3),WT_EN37,en,"cross, crucifixion",G4716;G4717,term,G4717;G4957;G4716;G1224;G1276,1,1.0,1
+en,M1 (bge-m3),WT_HU38,hu,vér,H1818;G129,,G129;H1818;H5240;H7701;H2555,1,1.0,1
+en,M1 (bge-m3),WT_EN38,en,blood,H1818;G129,full,H1818;G129;G130;H4939;G20033,1,1.0,1
+en,M1 (bge-m3),WT_HU39,hu,"világosság, fény",H216;G5457,,H216;H3974;G1645;G5462;G5458,1,0.5,1
+en,M1 (bge-m3),WT_EN39,en,"light, illumination",H216;G5457,term,H3974;H5094;H216;G5457;G5458,1,1.0,3
+en,M1 (bge-m3),WT_HU40,hu,"sötétség, homály",H2822;G4655;G4653,,H2822;H3991;H5890;H652;H653,1,0.3333,1
+en,M1 (bge-m3),WT_EN40,en,"darkness, gloom",H2822;G4655;G4653,term,H4155;H651;H4588;G20050;G20051,0,0.0,16
+en,M1 (bge-m3),WT_HU41,hu,"igazság, valóság",G225;H571,,H7187;G225;G226;H571;G1505,1,1.0,2
+en,M1 (bge-m3),WT_EN41,en,"truth, faithfulness",G225;H571,term,H571;H530;H544;H539;G858,1,0.5,1
+en,M1 (bge-m3),WT_HU42,hu,"hazugság, csalás",G5579;H8267;H4820,,G20485;G4108;H8501;G1386;G5577,0,0.0,14
+en,M1 (bge-m3),WT_EN42,en,"lie, falsehood, deceit",G5579;H8267;H4820,term,G5582;G5579;H3585;H3577;G20159,1,0.3333,2
+en,M1 (bge-m3),WT_HU43,hu,"büszkeség, kevélység",H1347;H1346;G5243,,G5246;G20268;G9548;G212;G150,0,0.0,45
+en,M1 (bge-m3),WT_EN43,en,"pride, arrogance, haughtiness",H1347;H1346;G5243,term,H2087;G5450;G21367;H1365;H7296,0,0.0,9
+en,M1 (bge-m3),WT_HU44,hu,"alázat, szelídség",G5012;G4236;H6038;H6035,,G20468;G4236;G4240;H6037;G20510,1,0.25,2
+en,M1 (bge-m3),WT_EN44,en,"humility, meekness, gentleness",G5012;G4236;H6038;H6035,term,G4236;H6037;G4240;G1932;G6073,1,0.25,1
+en,M1 (bge-m3),WT_HU45,hu,"harag, felindulás",H639;H2534;G3709;G2372,,G20379;G20058;G7280;G7698;G8320,0,0.0,32
+en,M1 (bge-m3),WT_EN45,en,"wrath, anger, indignation",H639;H2534;G3709;G2372,term,G24;H2195;G3950;G9744;G3949,0,0.0,24
+en,M1 (bge-m3),WT_HU46,hu,"félelem, istenfélelem",H3374;H6343;G5401,,G7949;G5401;G4423;H4172;H4035,1,0.3333,2
+en,M1 (bge-m3),WT_EN46,en,"fear, reverence, terror",H3374;H6343;G5401,term,H4035;G4423;H4172;G6015;G5401,1,0.3333,5
+en,M1 (bge-m3),WT_HU47,hu,"öröm, vigasság",G5479;H8057;H1524,,G20497;G20518;G9424;G9705;H1524,1,0.3333,5
+en,M1 (bge-m3),WT_EN47,en,"joy, gladness, rejoicing",G5479;H8057;H1524,term,G20497;H1525;H8342;H4885;H1524,1,0.3333,5
+en,M1 (bge-m3),WT_HU48,hu,"türelem, állhatatosság",G5281;G3115,,G3115;G20758;G3114;G3116;G20616,1,0.5,1
+en,M1 (bge-m3),WT_EN48,en,"patience, endurance, steadfastness",G5281;G3115,term,G20758;G3114;G4343;G5281;G3115,1,1.0,4
+en,M1 (bge-m3),WT_HU49,hu,"angyal, hírnök",G32;H4397,,H4398;G32;G2465;G7368;G8881,1,0.5,2
+en,M1 (bge-m3),WT_EN49,en,"angel, heavenly messenger",G32;H4397,term,H4398;G32;G2465;H4397;G2032,1,1.0,2
+en,M1 (bge-m3),WT_HU50,hu,"örök, örökkévalóság",H5769;G166;G165,,H5957;H5331;H5703;G7219;G126,0,0.0,6
+en,M1 (bge-m3),WT_EN50,en,"eternal, everlasting, forever",H5769;G166;G165,term,G6145;G166;G126;G1336;H5769,1,0.6667,2
+en+hu,M1 (bge-m3),WT_HU01,hu,szeretet,G26;G25;H160;H157,full,G6113;H3039;G21349;G2237;G9426,0,0.0,42
+en+hu,M1 (bge-m3),WT_EN01,en,love,G26;G25;H160;H157,full,G7492;H3039;G6113;G21308;G7493,0,0.0,30
+en+hu,M1 (bge-m3),WT_HU02,hu,"hit, bizalom",G4102;G4100;H530;H539,full,G21263;G21077;G20639;G21001;G20056,0,0.0,
+en+hu,M1 (bge-m3),WT_EN02,en,"faith, belief",G4102;G4100;H530;H539,term,G4102;G4103;G7896;G2356;G1860,1,0.25,1
+en+hu,M1 (bge-m3),WT_HU03,hu,"kegyelem, jóindulat",G5485;H2580,full,H6037;G20510;G20468;G3628;G5485,1,0.5,5
+en+hu,M1 (bge-m3),WT_EN03,en,"grace, unmerited favor",G5485;H2580,term,G20003;G6596;G6331;G20534;G6198,0,0.0,
+en+hu,M1 (bge-m3),WT_HU04,hu,"békesség, jólét",H7965;G1515,term,G1514;G6504;G21212;H7965;H7959,1,0.5,4
+en+hu,M1 (bge-m3),WT_EN04,en,"peace, wholeness",H7965;G1515,term,G20141;G7705;G9705;G1933;G9289,0,0.0,12
+en+hu,M1 (bge-m3),WT_HU05,hu,szövetség,H1285;G1242,full,G9361;G9300;G9268;G9346;H2271,0,0.0,13
+en+hu,M1 (bge-m3),WT_EN05,en,"covenant, treaty",H1285;G1242,term,G9326;H1285;G8505;G1242;G20242,1,1.0,2
+en+hu,M1 (bge-m3),WT_HU06,hu,"törvény, tanítás",H8451;G3551,term,H8451;G1322;G8227;H502;G20169,1,0.5,1
+en+hu,M1 (bge-m3),WT_EN06,en,"law, Torah, instruction",H8451;G3551,term,H8451;H8200;G3551;G3548;G20169,1,1.0,1
+en+hu,M1 (bge-m3),WT_HU07,hu,"irgalom, hűséges szeretet",H2617;H7356;G1656,full,G3628;G8849;G20468;G21310;G21349,0,0.0,30
+en+hu,M1 (bge-m3),WT_EN07,en,"steadfast love, mercy, kindness",H2617;H7356;G1656,term,G20758;G8849;G20468;G20510;H6037,0,0.0,47
+en+hu,M1 (bge-m3),WT_HU08,hu,"igazságosság, megigazulás",G1343;H6664;H6666,full,H6665;H4339;G1342;G228;G1343,1,0.3333,5
+en+hu,M1 (bge-m3),WT_EN08,en,"righteousness, justice",G1343;H6664;H6666,term,H6665;G20250;G1345;H4941;H6662,0,0.0,8
+en+hu,M1 (bge-m3),WT_HU09,hu,"bűn, vétek",G266;H2403;H5771;H6588,full,G20159;H2400;G21111;G265;G266,1,0.25,5
+en+hu,M1 (bge-m3),WT_EN09,en,"sin, transgression, iniquity",G266;H2403;H5771;H6588,term,G20159;G8634;G3847;H5758;G21111,0,0.0,7
+en+hu,M1 (bge-m3),WT_HU10,hu,"megbocsátás, bűnbocsánat",G859;H5547;H5375,full,G20053;G988;H5546;G3437;G20893,0,0.0,7
+en+hu,M1 (bge-m3),WT_EN10,en,"forgiveness, pardon, remission",G859;H5547;H5375,term,G20053;H7355;H5545;G629;G20893,0,0.0,15
+en+hu,M1 (bge-m3),WT_HU11,hu,reménység,G1680;H8615;H4009,full,G7379;H8431;G21402;H7664;G1616,0,0.0,22
+en+hu,M1 (bge-m3),WT_EN11,en,"hope, expectation",G1680;H8615;H4009,term,H8431;G21402;G7379;H6960;G1679,0,0.0,7
+en+hu,M1 (bge-m3),WT_HU12,hu,bölcsesség,H2451;G4678,full,H2454;H2452;H8454;H998;G7396,0,0.0,9
+en+hu,M1 (bge-m3),WT_EN12,en,"wisdom, prudence",H2451;G4678,term,H2454;H7919;G20758;H2452;H8454,0,0.0,18
+en+hu,M1 (bge-m3),WT_HU13,hu,"dicsőség, fenség",H3519;G1391,full,G5092;G20678;G2129;G20497;G1391,1,0.5,5
+en+hu,M1 (bge-m3),WT_EN13,en,"glory, majesty, splendor",H3519;G1391,term,G20678;H1935;G8266;G5092;G21231,0,0.0,28
+en+hu,M1 (bge-m3),WT_HU14,hu,"szentség, megszentelődés",H6944;G38;G42,term,G6114;G37;G20010;G38;G20517,1,0.3333,4
+en+hu,M1 (bge-m3),WT_EN14,en,"holiness, sanctification",H6944;G38;G42,term,G6114;G20010;G20529;G37;G20517,0,0.0,7
+en+hu,M1 (bge-m3),WT_HU15,hu,"lélek, szellem",H7307;G4151,full,G20528;H5397;G21315;G40;H7307,1,0.5,5
+en+hu,M1 (bge-m3),WT_EN15,en,"spirit, breath, wind",H7307;G4151,term,H5397;G6303;G6302;G20558;G20528,0,0.0,8
+en+hu,M1 (bge-m3),WT_HU16,hu,"szív, belső ember",H3820;H3824;G2588,full,H3820;G2588;H3824;G20374;G7227,1,1.0,1
+en+hu,M1 (bge-m3),WT_EN16,en,"heart, inner mind",H3820;H3824;G2588,term,G7244;H1079;G20810;H3824;G9610,1,0.3333,4
+en+hu,M1 (bge-m3),WT_HU17,hu,"élet, élőlény",G2222;H2416;H5315,term,G20489;G20490;H2416;G20166;G2222,1,0.6667,3
+en+hu,M1 (bge-m3),WT_EN17,en,"life, living soul",G2222;H2416;H5315,term,G20489;G20490;G7610;G21315;G20528,0,0.0,25
+en+hu,M1 (bge-m3),WT_HU18,hu,"halál, elmúlás",G2288;H4194,full,G2288;G21319;H4194;G3997;G21109,1,1.0,1
+en+hu,M1 (bge-m3),WT_EN18,en,"death, mortality",G2288;H4194,term,G21319;H4194;G2286;G2288;H4193,1,1.0,2
+en+hu,M1 (bge-m3),WT_HU19,hu,feltámadás,G386;G1454,full,G21400;G8298;H7721;G6853;G9982,0,0.0,9
+en+hu,M1 (bge-m3),WT_EN19,en,"resurrection, rising from the dead",G386;G1454,term,G3498;G1815;G1453;G1454;G21400,1,0.5,4
+en+hu,M1 (bge-m3),WT_HU20,hu,"keresztség, bemerítés",G908;G907,full,G908;G907;G20517;G6114;G37,1,1.0,1
+en+hu,M1 (bge-m3),WT_EN20,en,"baptism, immersion",G908;G907,term,G20517;G908;G7901;G21401;G907,1,1.0,2
+en+hu,M1 (bge-m3),WT_HU21,hu,"evangélium, örömhír",G2098;G2097;H1309,full,G2098;G7527;G20497;G9704;H1309,1,0.6667,1
+en+hu,M1 (bge-m3),WT_EN21,en,"gospel, good news",G2098;G2097;H1309,term,G7527;G2098;G20004;H1309;G20497,1,0.6667,2
+en+hu,M1 (bge-m3),WT_HU22,hu,"apostol, küldött",G652;H4397,full,G652;H5029;G8881;G649;H7971,1,0.5,1
+en+hu,M1 (bge-m3),WT_EN22,en,"apostle, messenger",G652;H4397,term,G8881;H5029;G651;G652;H2831,1,0.5,4
+en+hu,M1 (bge-m3),WT_HU23,hu,"próféta, látnok",H5030;G4396,term,G4394;H5029;H2377;G4395;H2374,0,0.0,9
+en+hu,M1 (bge-m3),WT_EN23,en,"prophet, seer",H5030;G4396,term,H7203;H5029;H2377;G4394;H4759,0,0.0,11
+en+hu,M1 (bge-m3),WT_HU24,hu,"főpap, pap",H3548;G749;G2409,term,H3548;G452;G749;G1763;G6557,1,0.6667,1
+en+hu,M1 (bge-m3),WT_EN24,en,"priest, high priest",H3548;G749;G2409,term,G20149;G20148;G20147;H1362;H7319,0,0.0,23
+en+hu,M1 (bge-m3),WT_HU25,hu,"király, uralkodó",H4428;G935,full,H3330;H4437;H4428;G935;H4427,1,1.0,3
+en+hu,M1 (bge-m3),WT_EN25,en,"king, sovereign ruler",H4428;G935,term,G7374;H8269;H4410;H3330;G935,1,0.5,5
+en+hu,M1 (bge-m3),WT_HU26,hu,"királyság, Isten országa",G932;H4467;H4438,full,G932;H4410;H4467;H426;H4437,1,0.6667,1
+en+hu,M1 (bge-m3),WT_EN26,en,"kingdom, reign",G932;H4467;H4438,term,H4437;H4410;H4427;H7336;G936,0,0.0,6
+en+hu,M1 (bge-m3),WT_HU27,hu,pásztor,H7462;G4166,full,G20147;H7471;G6685;G9783;G20079,0,0.0,17
+en+hu,M1 (bge-m3),WT_EN27,en,"shepherd, pastor",H7462;G4166,term,G8420;G8837;H7473;G6169;G4166,1,0.5,5
+en+hu,M1 (bge-m3),WT_HU28,hu,bárány,G721;G286;H3532;H7716,full,G6122;G106;G3841;G21123;G9720,0,0.0,8
+en+hu,M1 (bge-m3),WT_EN28,en,lamb,G721;G286;H3532;H7716,full,H2089;G9981;G6261;H1165;G9770,0,0.0,53
+en+hu,M1 (bge-m3),WT_HU29,hu,"áldozat, égőáldozat",H2077;H5930;G2378,term,G3646;G7850;H5930;G7701;H8002,1,0.3333,3
+en+hu,M1 (bge-m3),WT_EN29,en,"sacrifice, burnt offering",H2077;H5930;G2378,term,G7701;G20277;G20364;G7700;G20529,0,0.0,9
+en+hu,M1 (bge-m3),WT_HU30,hu,"templom, szentély",H1964;H4908;G2411;G3485,full,H1964;G2411;G21347;H1687;G8103,1,0.5,1
+en+hu,M1 (bge-m3),WT_EN30,en,"temple, sanctuary, tabernacle",H1964;H4908;G2411;G3485,term,G21347;G8103;G6115;G20524;H1687,0,0.0,6
+en+hu,M1 (bge-m3),WT_HU31,hu,oltár,H4196;G2379,full,H741;G6529;G2379;G21347;H4196,1,1.0,3
+en+hu,M1 (bge-m3),WT_EN31,en,altar,H4196;G2379,full,H741;G6529;G21085;G2379;G8760,1,0.5,4
+en+hu,M1 (bge-m3),WT_HU32,hu,"imádság, könyörgés",G4335;H8605;G1162,full,G2428;H8469;H8467;G8204;G8205,0,0.0,7
+en+hu,M1 (bge-m3),WT_EN32,en,"prayer, supplication",G4335;H8605;G1162,term,H8469;H8467;G8204;G8205;G2428,0,0.0,8
+en+hu,M1 (bge-m3),WT_HU33,hu,"böjt, böjtölés",H6685;G3521;G3522,full,H6684;H6685;H3331;H1008;G20374,1,0.3333,2
+en+hu,M1 (bge-m3),WT_EN33,en,"fasting, fast",H6685;G3521;G3522,term,H2908;G7402;G6409;G7893;G7515,0,0.0,15
+en+hu,M1 (bge-m3),WT_HU34,hu,"megtérés, bűnbánat",G3341;G3340;H7725,full,G8298;G3338;G3341;G3340;G629,1,0.6667,3
+en+hu,M1 (bge-m3),WT_EN34,en,"repentance, turning back",G3341;G3340;H7725,term,G8298;G3338;G7362;G344;G6921,0,0.0,15
+en+hu,M1 (bge-m3),WT_HU35,hu,"üdvösség, szabadítás",G4991;H3444;H8668,full,H3468;H3444;G629;G4991;G20004,1,0.6667,2
+en+hu,M1 (bge-m3),WT_EN35,en,"salvation, deliverance",G4991;H3444;H8668,term,H4190;G21080;H8668;H3468;H6405,1,0.3333,3
+en+hu,M1 (bge-m3),WT_HU36,hu,"megváltó, kiváltó",H1350;G3083;G629,full,G20944;G20379;H1350;G20714;G20169,1,0.3333,3
+en+hu,M1 (bge-m3),WT_EN36,en,"redeemer, kinsman-redeemer, ransom",H1350;G3083;G629,term,G7118;H3724;G6137;G20056;G20646,0,0.0,11
+en+hu,M1 (bge-m3),WT_HU37,hu,"kereszt, megfeszítés",G4716;G4717,term,G4957;G4717;G5417;G20771;G37,1,0.5,2
+en+hu,M1 (bge-m3),WT_EN37,en,"cross, crucifixion",G4716;G4717,term,G4957;G37;G4716;G20922;G20529,1,0.5,3
+en+hu,M1 (bge-m3),WT_HU38,hu,vér,H1818;G129,full,H1499;G20252;G6325;G20032;G9091,0,0.0,9
+en+hu,M1 (bge-m3),WT_EN38,en,blood,H1818;G129,full,G20033;G20032;H1499;H19;G6962,0,0.0,13
+en+hu,M1 (bge-m3),WT_HU39,hu,"világosság, fény",H216;G5457,full,H219;G9630;G5457;H216;G6597,1,1.0,3
+en+hu,M1 (bge-m3),WT_EN39,en,"light, illumination",H216;G5457,term,G9630;G6903;H219;G7299;G6597,0,0.0,18
+en+hu,M1 (bge-m3),WT_HU40,hu,"sötétség, homály",H2822;G4655;G4653,full,H652;H653;H2822;G21107;H6205,1,0.3333,3
+en+hu,M1 (bge-m3),WT_EN40,en,"darkness, gloom",H2822;G4655;G4653,term,H4155;G9214;G20051;G20050;G21107,0,0.0,23
+en+hu,M1 (bge-m3),WT_HU41,hu,"igazság, valóság",G225;H571,full,G228;G1342;G225;H4941;H4339,1,0.5,3
+en+hu,M1 (bge-m3),WT_EN41,en,"truth, faithfulness",G225;H571,term,G228;G4103;G20758;H571;H530,1,0.5,4
+en+hu,M1 (bge-m3),WT_HU42,hu,"hazugság, csalás",G5579;H8267;H4820,full,H3577;G20485;G5583;H8501;H8267,1,0.3333,5
+en+hu,M1 (bge-m3),WT_EN42,en,"lie, falsehood, deceit",G5579;H8267;H4820,term,H3577;H3585;G20159;G6957;G5583,0,0.0,8
+en+hu,M1 (bge-m3),WT_HU43,hu,"büszkeség, kevélység",H1347;H1346;G5243,full,G20268;H1346;H1343;G9548;H2086,1,0.3333,2
+en+hu,M1 (bge-m3),WT_EN43,en,"pride, arrogance, haughtiness",H1347;H1346;G5243,term,G21367;H1467;G21277;H1466;G9548,0,0.0,6
+en+hu,M1 (bge-m3),WT_HU44,hu,"alázat, szelídség",G5012;G4236;H6038;H6035,term,H6038;G20468;G4236;G20510;H6037,1,0.5,1
+en+hu,M1 (bge-m3),WT_EN44,en,"humility, meekness, gentleness",G5012;G4236;H6038;H6035,term,H6037;G20510;G20468;H6038;G6073,1,0.25,4
+en+hu,M1 (bge-m3),WT_HU45,hu,"harag, felindulás",H639;H2534;G3709;G2372,term,H2195;H2750;H2740;H2734;G20379,0,0.0,10
+en+hu,M1 (bge-m3),WT_EN45,en,"wrath, anger, indignation",H639;H2534;G3709;G2372,term,H2195;G9744;G24;H7110;G7026,0,0.0,7
+en+hu,M1 (bge-m3),WT_HU46,hu,"félelem, istenfélelem",H3374;H6343;G5401,full,H3373;G7949;G5401;H4034;G9652,1,0.3333,3
+en+hu,M1 (bge-m3),WT_EN46,en,"fear, reverence, terror",H3374;H6343;G5401,term,G7949;G7898;G1719;G5156;H4172,0,0.0,9
+en+hu,M1 (bge-m3),WT_HU47,hu,"öröm, vigasság",G5479;H8057;H1524,full,G20497;H8342;G20518;G5479;H8057,1,0.6667,4
+en+hu,M1 (bge-m3),WT_EN47,en,"joy, gladness, rejoicing",G5479;H8057;H1524,term,G20497;G20518;G5463;H4885;G9705,0,0.0,22
+en+hu,M1 (bge-m3),WT_HU48,hu,"türelem, állhatatosság",G5281;G3115,full,G20758;G20616;G5281;G21237;G20468,1,0.5,3
+en+hu,M1 (bge-m3),WT_EN48,en,"patience, endurance, steadfastness",G5281;G3115,term,G20758;G5281;G4343;H7011;G21237,1,0.5,2
+en+hu,M1 (bge-m3),WT_HU49,hu,"angyal, hírnök",G32;H4397,full,G32;H4397;G7368;G8881;G743,1,1.0,1
+en+hu,M1 (bge-m3),WT_EN49,en,"angel, heavenly messenger",G32;H4397,term,G32;G8881;H4397;G7368;G20528,1,1.0,1
+en+hu,M1 (bge-m3),WT_HU50,hu,"örök, örökkévalóság",H5769;G166;G165,term,H5331;H5703;G166;G7219;G20758,1,0.3333,3
+en+hu,M1 (bge-m3),WT_EN50,en,"eternal, everlasting, forever",H5769;G166;G165,term,H5331;H5703;G6145;G166;G20758,1,0.3333,4
+en+def,M1 (bge-m3),WT_HU01,hu,szeretet,G26;G25;H160;H157,,H5690;H3826;G6113;H5691;G20510,0,0.0,104
+en+def,M1 (bge-m3),WT_EN01,en,love,G26;G25;H160;H157,full,G6113;H5690;G21308;G7493;H3033,0,0.0,20
+en+def,M1 (bge-m3),WT_HU02,hu,"hit, bizalom",G4102;G4100;H530;H539,,H4645;H4292;H5706;H4455;H2257,0,0.0,
+en+def,M1 (bge-m3),WT_EN02,en,"faith, belief",G4102;G4100;H530;H539,full,H985;H986;H2617;H544;H3373,0,0.0,9
+en+def,M1 (bge-m3),WT_HU03,hu,"kegyelem, jóindulat",G5485;H2580,,H2617;H2594;H2551;G20510;H8233,0,0.0,
+en+def,M1 (bge-m3),WT_EN03,en,"grace, unmerited favor",G5485;H2580,term,H2594;H8408;H5760;H5767;G20534,0,0.0,157
+en+def,M1 (bge-m3),WT_HU04,hu,"békesség, jólét",H7965;G1515,,H7959;H8253;H987;H7946;H1824,0,0.0,196
+en+def,M1 (bge-m3),WT_EN04,en,"peace, wholeness",H7965;G1515,term,H8253;H1252;H4974;H7653;H724,0,0.0,65
+en+def,M1 (bge-m3),WT_HU05,hu,szövetség,H1285;G1242,,G9300;G9234;H2274;G7277;G21156,0,0.0,
+en+def,M1 (bge-m3),WT_EN05,en,"covenant, treaty",H1285;G1242,term,H4562;H6161;H6162;H1246;H5712,0,0.0,16
+en+def,M1 (bge-m3),WT_HU06,hu,"törvény, tanítás",H8451;G3551,,H4896;G20784;H3854;H4000;G21149,0,0.0,113
+en+def,M1 (bge-m3),WT_EN06,en,"law, Torah, instruction",H8451;G3551,term,H4896;H562;H561;H2593;H3349,0,0.0,12
+en+def,M1 (bge-m3),WT_HU07,hu,"irgalom, hűséges szeretet",H2617;H7356;G1656,,H2617;H2551;H2594;G6113;H3033,1,0.3333,1
+en+def,M1 (bge-m3),WT_EN07,en,"steadfast love, mercy, kindness",H2617;H7356;G1656,term,H2617;H2551;H530;H2594;H8233,1,0.3333,1
+en+def,M1 (bge-m3),WT_HU08,hu,"igazságosság, megigazulás",G1343;H6664;H6666,,H8235;H1252;H3303;H3349;H2594,0,0.0,150
+en+def,M1 (bge-m3),WT_EN08,en,"righteousness, justice",G1343;H6664;H6666,term,G20250;H2617;H8233;H3303;H1252,0,0.0,43
+en+def,M1 (bge-m3),WT_HU09,hu,"bűn, vétek",G266;H2403;H5771;H6588,,H2403;H2555;H5758;H5164;H8201,1,0.25,1
+en+def,M1 (bge-m3),WT_EN09,en,"sin, transgression, iniquity",G266;H2403;H5771;H6588,term,H5758;H2403;H3891;H5164;H2612,1,0.25,2
+en+def,M1 (bge-m3),WT_HU10,hu,"megbocsátás, bűnbocsánat",G859;H5547;H5375,,H5546;H5547;G20053;H2551;H5164,1,0.3333,2
+en+def,M1 (bge-m3),WT_EN10,en,"forgiveness, pardon, remission",G859;H5547;H5375,term,H5547;H5546;H5164;G20053;H2551,1,0.3333,1
+en+def,M1 (bge-m3),WT_HU11,hu,reménység,G1680;H8615;H4009,,H8431;H7664;H3175;H4007;G21402,0,0.0,87
+en+def,M1 (bge-m3),WT_EN11,en,"hope, expectation",G1680;H8615;H4009,term,H3175;H4007;H986;H8431;H7664,0,0.0,35
+en+def,M1 (bge-m3),WT_HU12,hu,bölcsesség,H2451;G4678,,H2445;G20510;H6195;H3687;G9131,0,0.0,21
+en+def,M1 (bge-m3),WT_EN12,en,"wisdom, prudence",H2451;G4678,full,H6195;H2445;H3373;H6122;H5089,0,0.0,136
+en+def,M1 (bge-m3),WT_HU13,hu,"dicsőség, fenség",H3519;G1391,,H5089;H4110;H2122;H1925;H1935,0,0.0,
+en+def,M1 (bge-m3),WT_EN13,en,"glory, majesty, splendor",H3519;G1391,term,H1935;H1925;H2122;H3314;G20678,0,0.0,168
+en+def,M1 (bge-m3),WT_HU14,hu,"szentség, megszentelődés",H6944;G38;G42,,G6114;G20010;H1252;H3349;H2122,0,0.0,70
+en+def,M1 (bge-m3),WT_EN14,en,"holiness, sanctification",H6944;G38;G42,term,G6114;G20010;H8233;H1252;H3349,0,0.0,49
+en+def,M1 (bge-m3),WT_HU15,hu,"lélek, szellem",H7307;G4151,,H1480;H1703;G20528;H6402;H217,0,0.0,
+en+def,M1 (bge-m3),WT_EN15,en,"spirit, breath, wind",H7307;G4151,term,H1703;H3981;H7307;H3893;H3154,1,0.5,3
+en+def,M1 (bge-m3),WT_HU16,hu,"szív, belső ember",H3820;H3824;G2588,,H6441;G20375;H6442;G20608;G7520,0,0.0,16
+en+def,M1 (bge-m3),WT_EN16,en,"heart, inner mind",H3820;H3824;G2588,term,H3826;G20375;H6442;H6441;G7520,0,0.0,16
+en+def,M1 (bge-m3),WT_HU17,hu,"élet, élőlény",G2222;H2416;H5315,,G20490;G20489;H2424;H1480;H3387,0,0.0,108
+en+def,M1 (bge-m3),WT_EN17,en,"life, living soul",G2222;H2416;H5315,term,G20490;G20489;H2424;G20528;G7610,0,0.0,90
+en+def,M1 (bge-m3),WT_HU18,hu,"halál, elmúlás",G2288;H4194,,H8386;H8546;H4463;H6869;H4868,0,0.0,
+en+def,M1 (bge-m3),WT_EN18,en,"death, mortality",G2288;H4194,term,H8546;H4463;G21319;H2027;H8386,0,0.0,
+en+def,M1 (bge-m3),WT_HU19,hu,feltámadás,G386;G1454,,H7012;G21400;G6853;H6304;H5164,0,0.0,13
+en+def,M1 (bge-m3),WT_EN19,en,"resurrection, rising from the dead",G386;G1454,term,H7012;G1454;G1815;H4190;G21400,1,0.5,2
+en+def,M1 (bge-m3),WT_HU20,hu,"keresztség, bemerítés",G908;G907,,G20517;H7045;G6114;G20944;G20771,0,0.0,59
+en+def,M1 (bge-m3),WT_EN20,en,"baptism, immersion",G908;G907,term,G20517;G907;G7901;H7302;H3349,1,0.5,2
+en+def,M1 (bge-m3),WT_HU21,hu,"evangélium, örömhír",G2098;G2097;H1309,,G7527;H2158;H4885;H2617;H2176,0,0.0,34
+en+def,M1 (bge-m3),WT_EN21,en,"gospel, good news",G2098;G2097;H1309,term,G7527;G20004;H2158;H2617;H2176,0,0.0,41
+en+def,M1 (bge-m3),WT_HU22,hu,"apostol, küldött",G652;H4397,,H6735;H7203;H6546;H6282;H7148,0,0.0,8
+en+def,M1 (bge-m3),WT_EN22,en,"apostle, messenger",G652;H4397,term,H6735;H7203;H6546;H6282;H2158,0,0.0,15
+en+def,M1 (bge-m3),WT_HU23,hu,"próféta, látnok",H5030;G4396,,H7203;H6735;H1376;H2445;H5633,0,0.0,137
+en+def,M1 (bge-m3),WT_EN23,en,"prophet, seer",H5030;G4396,term,H7203;H6735;H6493;H5713;H6282,0,0.0,126
+en+def,M1 (bge-m3),WT_HU24,hu,"főpap, pap",H3548;G749;G2409,,G6557;H7222;H5632;H1376;H2158,0,0.0,
+en+def,M1 (bge-m3),WT_EN24,en,"priest, high priest",H3548;G749;G2409,term,G20149;G20148;H3649;H4701;H6282,0,0.0,25
+en+def,M1 (bge-m3),WT_HU25,hu,"király, uralkodó",H4428;G935,,H1376;H5633;H7333;H4410;H4951,0,0.0,75
+en+def,M1 (bge-m3),WT_EN25,en,"king, sovereign ruler",H4428;G935,term,H1376;H5633;H7333;H4410;H7984,0,0.0,94
+en+def,M1 (bge-m3),WT_HU26,hu,"királyság, Isten országa",G932;H4467;H4438,,H4410;H1376;H5633;H4951;H5850,0,0.0,24
+en+def,M1 (bge-m3),WT_EN26,en,"kingdom, reign",G932;H4467;H4438,term,H4410;H1376;H4951;H5633;H5850,0,0.0,14
+en+def,M1 (bge-m3),WT_HU27,hu,pásztor,H7462;G4166,,H7471;H1699;G20147;H4829;G9783,0,0.0,
+en+def,M1 (bge-m3),WT_EN27,en,"shepherd, pastor",H7462;G4166,term,G8420;H5349;H6792;H6282;H4829,0,0.0,11
+en+def,M1 (bge-m3),WT_HU28,hu,bárány,G721;G286;H3532;H7716,,H1532;G21123;G9720;H1303;H6321,0,0.0,
+en+def,M1 (bge-m3),WT_EN28,en,lamb,G721;G286;H3532;H7716,full,H563;H3776;H3535;H3532;G6261,1,0.25,4
+en+def,M1 (bge-m3),WT_HU29,hu,"áldozat, égőáldozat",H2077;H5930;G2378,,H1200;H4348;H5143;G9470;H3555,0,0.0,
+en+def,M1 (bge-m3),WT_EN29,en,"sacrifice, burnt offering",H2077;H5930;G2378,term,G7701;G20529;H6988;G7700;H1890,0,0.0,31
+en+def,M1 (bge-m3),WT_HU30,hu,"templom, szentély",H1964;H4908;G2411;G3485,,H6402;H4721;H6952;H7541;H2158,0,0.0,
+en+def,M1 (bge-m3),WT_EN30,en,"temple, sanctuary, tabernacle",H1964;H4908;G2411;G3485,term,H8335;H7541;G6115;G20524;H4720,0,0.0,17
+en+def,M1 (bge-m3),WT_HU31,hu,oltár,H4196;G2379,,H4196;H2025;H741;G6529;G6115,1,0.5,1
+en+def,M1 (bge-m3),WT_EN31,en,altar,H4196;G2379,full,H4196;H2025;H741;G6529;H4056,1,0.5,1
+en+def,M1 (bge-m3),WT_HU32,hu,"imádság, könyörgés",G4335;H8605;G1162,,H6402;H2158;H4862;H2176;H782,0,0.0,30
+en+def,M1 (bge-m3),WT_EN32,en,"prayer, supplication",G4335;H8605;G1162,term,H4862;H782;H1246;H2158;H6402,0,0.0,34
+en+def,M1 (bge-m3),WT_HU33,hu,"böjt, böjtölés",H6685;G3521;G3522,,H2289;H4110;H6639;H4112;H4292,0,0.0,61
+en+def,M1 (bge-m3),WT_EN33,en,"fasting, fast",H6685;G3521;G3522,term,H6685;H2908;G7402;G7515;H4806,1,0.3333,1
+en+def,M1 (bge-m3),WT_HU34,hu,"megtérés, bűnbánat",G3341;G3340;H7725,,H5164;G8299;H5546;H2551;H5547,0,0.0,24
+en+def,M1 (bge-m3),WT_EN34,en,"repentance, turning back",G3341;G3340;H7725,term,H5164;H7726;G8299;H4878;H7729,0,0.0,49
+en+def,M1 (bge-m3),WT_HU35,hu,"üdvösség, szabadítás",G4991;H3444;H8668,,H4190;H4885;H8233;H8408;H2617,0,0.0,151
+en+def,M1 (bge-m3),WT_EN35,en,"salvation, deliverance",G4991;H3444;H8668,full,H4190;H2020;H6405;G21080;H7309,0,0.0,6
+en+def,M1 (bge-m3),WT_HU36,hu,"megváltó, kiváltó",H1350;G3083;G629,,G20379;G20420;G20944;H8545;H2435,0,0.0,
+en+def,M1 (bge-m3),WT_EN36,en,"redeemer, kinsman-redeemer, ransom",H1350;G3083;G629,term,H6304;H6302;G7118;H4130;H4129,0,0.0,16
+en+def,M1 (bge-m3),WT_HU37,hu,"kereszt, megfeszítés",G4716;G4717,,G20771;H1352;H4835;H2479;H6125,0,0.0,
+en+def,M1 (bge-m3),WT_EN37,en,"cross, crucifixion",G4716;G4717,term,H7045;H4715;H1480;H2027;H4293,0,0.0,
+en+def,M1 (bge-m3),WT_HU38,hu,vér,H1818;G129,,G20252;H6482;H4533;H1832;H3196,0,0.0,162
+en+def,M1 (bge-m3),WT_EN38,en,blood,H1818;G129,full,G20033;H4939;G129;H7943;H6482,1,0.5,3
+en+def,M1 (bge-m3),WT_HU39,hu,"világosság, fény",H216;G5457,,H5105;H2096;H3974;H4237;H2225,0,0.0,
+en+def,M1 (bge-m3),WT_EN39,en,"light, illumination",H216;G5457,term,H3974;H5105;H2096;H5094;H4237,0,0.0,
+en+def,M1 (bge-m3),WT_HU40,hu,"sötétség, homály",H2822;G4655;G4653,,H6940;H3650;H4155;H3991;H651,0,0.0,140
+en+def,M1 (bge-m3),WT_EN40,en,"darkness, gloom",H2822;G4655;G4653,term,H6940;H4155;H3650;H651;H3991,0,0.0,191
+en+def,M1 (bge-m3),WT_HU41,hu,"igazság, valóság",G225;H571,,H552;H546;H551;H985;H1703,0,0.0,
+en+def,M1 (bge-m3),WT_EN41,en,"truth, faithfulness",G225;H571,term,H2617;H985;H544;H530;H986,0,0.0,69
+en+def,M1 (bge-m3),WT_HU42,hu,"hazugság, csalás",G5579;H8267;H4820,,H3538;H3586;H3577;H7423;H4820,1,0.3333,5
+en+def,M1 (bge-m3),WT_EN42,en,"lie, falsehood, deceit",G5579;H8267;H4820,term,H3577;H3586;H3538;H4820;H7423,1,0.3333,4
+en+def,M1 (bge-m3),WT_HU43,hu,"büszkeség, kevélység",H1347;H1346;G5243,,H3093;H7296;H7317;H3640;H7295,0,0.0,
+en+def,M1 (bge-m3),WT_EN43,en,"pride, arrogance, haughtiness",H1347;H1346;G5243,term,H3093;H7296;H2087;H7317;H7295,0,0.0,169
+en+def,M1 (bge-m3),WT_HU44,hu,"alázat, szelídség",G5012;G4236;H6038;H6035,,G20468;G20510;H8253;H7946;H6193,0,0.0,126
+en+def,M1 (bge-m3),WT_EN44,en,"humility, meekness, gentleness",G5012;G4236;H6038;H6035,term,G20510;H2617;H8253;H8218;G20468,0,0.0,11
+en+def,M1 (bge-m3),WT_HU45,hu,"harag, felindulás",H639;H2534;G3709;G2372,,H2197;H2195;H4780;H2121;H2750,0,0.0,
+en+def,M1 (bge-m3),WT_EN45,en,"wrath, anger, indignation",H639;H2534;G3709;G2372,term,H2195;H7109;H2197;H4895;H2198,0,0.0,81
+en+def,M1 (bge-m3),WT_HU46,hu,"félelem, istenfélelem",H3374;H6343;G5401,,H4034;H4032;H2844;H2847;H3373,0,0.0,82
+en+def,M1 (bge-m3),WT_EN46,en,"fear, reverence, terror",H3374;H6343;G5401,term,H3373;H4034;H2844;H4032;H2847,0,0.0,52
+en+def,M1 (bge-m3),WT_HU47,hu,"öröm, vigasság",G5479;H8057;H1524,,H4885;H2861;H837;H7959;H1524,1,0.3333,5
+en+def,M1 (bge-m3),WT_EN47,en,"joy, gladness, rejoicing",G5479;H8057;H1524,term,H4885;H1525;H1524;H1906;H5539,1,0.3333,3
+en+def,M1 (bge-m3),WT_HU48,hu,"türelem, állhatatosság",G5281;G3115,,G20758;H530;H7011;G20616;H7190,0,0.0,106
+en+def,M1 (bge-m3),WT_EN48,en,"patience, endurance, steadfastness",G5281;G3115,term,H530;G20758;H8307;H7190;H7011,0,0.0,54
+en+def,M1 (bge-m3),WT_HU49,hu,"angyal, hírnök",G32;H4397,,H6735;H5894;H7203;G7064;H7400,0,0.0,12
+en+def,M1 (bge-m3),WT_EN49,en,"angel, heavenly messenger",G32;H4397,term,H6735;H5894;H4398;H4397;H7203,1,0.5,4
+en+def,M1 (bge-m3),WT_HU50,hu,"örök, örökkévalóság",H5769;G166;G165,,H6783;H5865;G7219;H8502;H4357,0,0.0,
+en+def,M1 (bge-m3),WT_EN50,en,"eternal, everlasting, forever",H5769;G166;G165,term,H5865;G7220;H6783;G7219;H7011,0,0.0,20
+en+hu+def,M1 (bge-m3),WT_HU01,hu,szeretet,G26;G25;H160;H157,full,G6113;G26;G20510;G8618;G21349,1,0.25,2
+en+hu+def,M1 (bge-m3),WT_EN01,en,love,G26;G25;H160;H157,full,G6113;G21308;G7493;G20946;H157,1,0.25,5
+en+hu+def,M1 (bge-m3),WT_HU02,hu,"hit, bizalom",G4102;G4100;H530;H539,full,G21263;G20584;H6767;G20056;G9470,0,0.0,
+en+hu+def,M1 (bge-m3),WT_EN02,en,"faith, belief",G4102;G4100;H530;H539,full,G7841;H7295;H544;G7896;H8540,0,0.0,25
+en+hu+def,M1 (bge-m3),WT_HU03,hu,"kegyelem, jóindulat",G5485;H2580,full,G20510;G20004;G21349;G20053;G20468,0,0.0,42
+en+hu+def,M1 (bge-m3),WT_EN03,en,"grace, unmerited favor",G5485;H2580,term,G20534;G6631;G6198;G6639;G6331,0,0.0,65
+en+hu+def,M1 (bge-m3),WT_HU04,hu,"békesség, jólét",H7965;G1515,term,H7959;G6504;H1409;G7542;H7011,0,0.0,9
+en+hu+def,M1 (bge-m3),WT_EN04,en,"peace, wholeness",H7965;G1515,term,G8618;G9705;H7959;G20141;G6121,0,0.0,13
+en+hu+def,M1 (bge-m3),WT_HU05,hu,szövetség,H1285;G1242,full,G9300;G9234;G7277;G21156;G8913,0,0.0,73
+en+hu+def,M1 (bge-m3),WT_EN05,en,"covenant, treaty",H1285;G1242,term,H4562;G8548;H1285;H4378;G9323,1,0.5,3
+en+hu+def,M1 (bge-m3),WT_HU06,hu,"törvény, tanítás",H8451;G3551,term,G20784;H4000;G21149;H8451;H7010,1,0.5,4
+en+hu+def,M1 (bge-m3),WT_EN06,en,"law, Torah, instruction",H8451;G3551,term,H8451;H607;G3548;G21149;H6544,1,0.5,1
+en+hu+def,M1 (bge-m3),WT_HU07,hu,"irgalom, hűséges szeretet",H2617;H7356;G1656,full,G6113;G20468;G21349;G20510;H2617,1,0.3333,5
+en+hu+def,M1 (bge-m3),WT_EN07,en,"steadfast love, mercy, kindness",H2617;H7356;G1656,term,H7011;G20758;G20510;G20468;G6113,0,0.0,20
+en+hu+def,M1 (bge-m3),WT_HU08,hu,"igazságosság, megigazulás",G1343;H6664;H6666,full,H7959;H1252;G6114;H5758;G21005,0,0.0,13
+en+hu+def,M1 (bge-m3),WT_EN08,en,"righteousness, justice",G1343;H6664;H6666,term,G20250;G6121;H5758;H7959;H2136,0,0.0,9
+en+hu+def,M1 (bge-m3),WT_HU09,hu,"bűn, vétek",G266;H2403;H5771;H6588,full,H5758;G20056;G7771;G20154;H3979,0,0.0,6
+en+hu+def,M1 (bge-m3),WT_EN09,en,"sin, transgression, iniquity",G266;H2403;H5771;H6588,term,H5758;G7578;G6257;G9633;G20154,0,0.0,6
+en+hu+def,M1 (bge-m3),WT_HU10,hu,"megbocsátás, bűnbocsánat",G859;H5547;H5375,full,G20053;H5547;H5546;G859;G8299,1,0.6667,2
+en+hu+def,M1 (bge-m3),WT_EN10,en,"forgiveness, pardon, remission",G859;H5547;H5375,term,G20053;G8299;H5546;G859;H4190,1,0.3333,4
+en+hu+def,M1 (bge-m3),WT_HU11,hu,reménység,G1680;H8615;H4009,full,H8431;G21402;H7664;H3175;G20503,0,0.0,7
+en+hu+def,M1 (bge-m3),WT_EN11,en,"hope, expectation",G1680;H8615;H4009,term,H8431;H3175;G21402;H4007;H7664,0,0.0,13
+en+hu+def,M1 (bge-m3),WT_HU12,hu,bölcsesség,H2451;G4678,full,G4678;H2451;H1947;H5094;G20510,1,1.0,1
+en+hu+def,M1 (bge-m3),WT_EN12,en,"wisdom, prudence",H2451;G4678,full,H6195;H6193;G9132;G20468;G20758,0,0.0,18
+en+hu+def,M1 (bge-m3),WT_HU13,hu,"dicsőség, fenség",H3519;G1391,full,H7295;H5131;G20586;G20678;G20007,0,0.0,18
+en+hu+def,M1 (bge-m3),WT_EN13,en,"glory, majesty, splendor",H3519;G1391,term,G20678;H7295;H2122;G9044;H2626,0,0.0,63
+en+hu+def,M1 (bge-m3),WT_HU14,hu,"szentség, megszentelődés",H6944;G38;G42,term,G6114;G20010;G20517;G20529;H4190,0,0.0,7
+en+hu+def,M1 (bge-m3),WT_EN14,en,"holiness, sanctification",H6944;G38;G42,term,G6114;G20010;G20529;G20528;G20517,0,0.0,11
+en+hu+def,M1 (bge-m3),WT_HU15,hu,"lélek, szellem",H7307;G4151,full,G20528;G20490;H1200;H2158;G20405,0,0.0,6
+en+hu+def,M1 (bge-m3),WT_EN15,en,"spirit, breath, wind",H7307;G4151,term,H7307;G4151;G20490;H4073;H1900,1,1.0,1
+en+hu+def,M1 (bge-m3),WT_HU16,hu,"szív, belső ember",H3820;H3824;G2588,full,H3826;G20375;G20608;H3820;G7520,1,0.3333,4
+en+hu+def,M1 (bge-m3),WT_EN16,en,"heart, inner mind",H3820;H3824;G2588,term,G20375;G7520;H3826;G20608;G7519,0,0.0,8
+en+hu+def,M1 (bge-m3),WT_HU17,hu,"élet, élőlény",G2222;H2416;H5315,term,G20490;G20489;H1165;H2309;G20027,0,0.0,8
+en+hu+def,M1 (bge-m3),WT_EN17,en,"life, living soul",G2222;H2416;H5315,term,G20490;G20489;G20528;G7610;G20656,0,0.0,27
+en+hu+def,M1 (bge-m3),WT_HU18,hu,"halál, elmúlás",G2288;H4194,full,H8557;G21319;H5388;H1962;H4155,0,0.0,10
+en+hu+def,M1 (bge-m3),WT_EN18,en,"death, mortality",G2288;H4194,term,G21319;H4463;H1962;G9470;H19,0,0.0,47
+en+hu+def,M1 (bge-m3),WT_HU19,hu,feltámadás,G386;G1454,full,G386;G21400;G1454;G6853;G4891,1,1.0,1
+en+hu+def,M1 (bge-m3),WT_EN19,en,"resurrection, rising from the dead",G386;G1454,term,G386;G1454;G1815;H4190;G21400,1,1.0,1
+en+hu+def,M1 (bge-m3),WT_HU20,hu,"keresztség, bemerítés",G908;G907,full,G20517;G907;G908;G6114;G20944,1,1.0,2
+en+hu+def,M1 (bge-m3),WT_EN20,en,"baptism, immersion",G908;G907,term,G20517;G907;G7901;G908;G21223,1,1.0,2
+en+hu+def,M1 (bge-m3),WT_HU21,hu,"evangélium, örömhír",G2098;G2097;H1309,full,G7527;H2158;G2098;H7959;H1409,1,0.3333,3
+en+hu+def,M1 (bge-m3),WT_EN21,en,"gospel, good news",G2098;G2097;H1309,term,G7527;G20004;H2158;H1409;G2098,1,0.3333,5
+en+hu+def,M1 (bge-m3),WT_HU22,hu,"apostol, küldött",G652;H4397,full,G652;H6735;G20529;H2158;G20517,1,0.5,1
+en+hu+def,M1 (bge-m3),WT_EN22,en,"apostle, messenger",G652;H4397,term,H6735;H2158;G652;H4378;G21005,1,0.5,3
+en+hu+def,M1 (bge-m3),WT_HU23,hu,"próféta, látnok",H5030;G4396,term,H7203;G4397;H2158;H5894;H1409,0,0.0,21
+en+hu+def,M1 (bge-m3),WT_EN23,en,"prophet, seer",H5030;G4396,term,H7203;H5894;G7064;H5632;H3121,0,0.0,37
+en+hu+def,M1 (bge-m3),WT_HU24,hu,"főpap, pap",H3548;G749;G2409,term,G6557;H5632;H6496;H2158;H3548,1,0.3333,5
+en+hu+def,M1 (bge-m3),WT_EN24,en,"priest, high priest",H3548;G749;G2409,term,G20149;G20148;G20147;H4701;G20528,0,0.0,15
+en+hu+def,M1 (bge-m3),WT_HU25,hu,"király, uralkodó",H4428;G935,full,H4951;H3804;H4410;H2122;H7333,0,0.0,9
+en+hu+def,M1 (bge-m3),WT_EN25,en,"king, sovereign ruler",H4428;G935,term,H4951;H4410;H5632;H7333;H7336,0,0.0,15
+en+hu+def,M1 (bge-m3),WT_HU26,hu,"királyság, Isten országa",G932;H4467;H4438,full,H4410;H4951;G932;H4467;H2158,1,0.6667,3
+en+hu+def,M1 (bge-m3),WT_EN26,en,"kingdom, reign",G932;H4467;H4438,term,H4951;H4410;H2633;H3804;H2484,0,0.0,15
+en+hu+def,M1 (bge-m3),WT_HU27,hu,pásztor,H7462;G4166,full,H7471;G20147;G9783;G20533;G21100,0,0.0,9
+en+hu+def,M1 (bge-m3),WT_EN27,en,"shepherd, pastor",H7462;G4166,term,G8420;H5349;G4166;H1165;H2158,1,0.5,3
+en+hu+def,M1 (bge-m3),WT_HU28,hu,bárány,G721;G286;H3532;H7716,full,G721;H3532;G286;G21123;H7716,1,1.0,1
+en+hu+def,M1 (bge-m3),WT_EN28,en,lamb,G721;G286;H3532;H7716,full,G6261;H563;G704;H3776;H2922,0,0.0,7
+en+hu+def,M1 (bge-m3),WT_HU29,hu,"áldozat, égőáldozat",H2077;H5930;G2378,term,H1200;G9470;H563;H1798;G8928,0,0.0,20
+en+hu+def,M1 (bge-m3),WT_EN29,en,"sacrifice, burnt offering",H2077;H5930;G2378,term,G7701;G20529;G7700;G7412;G7207,0,0.0,11
+en+hu+def,M1 (bge-m3),WT_HU30,hu,"templom, szentély",H1964;H4908;G2411;G3485,full,H2158;H741;G6114;G20405;G6115,0,0.0,8
+en+hu+def,M1 (bge-m3),WT_EN30,en,"temple, sanctuary, tabernacle",H1964;H4908;G2411;G3485,term,G6115;G20524;G6114;G21347;G20529,0,0.0,9
+en+hu+def,M1 (bge-m3),WT_HU31,hu,oltár,H4196;G2379,full,H741;H4196;G6529;G2379;G20524,1,1.0,2
+en+hu+def,M1 (bge-m3),WT_EN31,en,altar,H4196;G2379,full,H741;G6529;G2379;H2025;H4196,1,1.0,3
+en+hu+def,M1 (bge-m3),WT_HU32,hu,"imádság, könyörgés",G4335;H8605;G1162,full,H2158;H782;G20406;H5093;G4335,1,0.3333,5
+en+hu+def,M1 (bge-m3),WT_EN32,en,"prayer, supplication",G4335;H8605;G1162,term,H782;H2158;H8469;G20406;H8467,0,0.0,9
+en+hu+def,M1 (bge-m3),WT_HU33,hu,"böjt, böjtölés",H6685;G3521;G3522,full,H6685;H6684;H1480;H8563;G21412,1,0.3333,1
+en+hu+def,M1 (bge-m3),WT_EN33,en,"fasting, fast",H6685;G3521;G3522,term,H2908;G7402;G7515;G6119;G9362,0,0.0,7
+en+hu+def,M1 (bge-m3),WT_HU34,hu,"megtérés, bűnbánat",G3341;G3340;H7725,full,G8299;G3341;H5164;G3340;G20053,1,0.6667,2
+en+hu+def,M1 (bge-m3),WT_EN34,en,"repentance, turning back",G3341;G3340;H7725,term,G8299;H5164;G20082;H7729;G6455,0,0.0,15
+en+hu+def,M1 (bge-m3),WT_HU35,hu,"üdvösség, szabadítás",G4991;H3444;H8668,full,H4190;H7959;G20004;H2176;G6114,0,0.0,7
+en+hu+def,M1 (bge-m3),WT_EN35,en,"salvation, deliverance",G4991;H3444;H8668,full,H4190;G21080;H2020;H6405;H8668,1,0.3333,5
+en+hu+def,M1 (bge-m3),WT_HU36,hu,"megváltó, kiváltó",H1350;G3083;G629,full,G20379;G20420;G20944;G21291;H8545,0,0.0,81
+en+hu+def,M1 (bge-m3),WT_EN36,en,"redeemer, kinsman-redeemer, ransom",H1350;G3083;G629,term,G7118;H6304;G20646;G20056;H1350,1,0.3333,5
+en+hu+def,M1 (bge-m3),WT_HU37,hu,"kereszt, megfeszítés",G4716;G4717,term,G20771;G4717;G5417;H6125;H4808,1,0.5,2
+en+hu+def,M1 (bge-m3),WT_EN37,en,"cross, crucifixion",G4716;G4717,term,H5948;H19;G6114;G20529;H2002,0,0.0,35
+en+hu+def,M1 (bge-m3),WT_HU38,hu,vér,H1818;G129,full,H3979;G20252;G129;H1818;G6769,1,1.0,3
+en+hu+def,M1 (bge-m3),WT_EN38,en,blood,H1818;G129,full,G20033;G129;H19;G6699;G9470,1,0.5,2
+en+hu+def,M1 (bge-m3),WT_HU39,hu,"világosság, fény",H216;G5457,full,G20629;H5054;H5105;H6703;G6597,0,0.0,24
+en+hu+def,M1 (bge-m3),WT_EN39,en,"light, illumination",H216;G5457,term,G6903;G9630;G20629;H6703;G6597,0,0.0,106
+en+hu+def,M1 (bge-m3),WT_HU40,hu,"sötétség, homály",H2822;G4655;G4653,full,H4155;H4003;H5468;H5054;G20051,0,0.0,9
+en+hu+def,M1 (bge-m3),WT_EN40,en,"darkness, gloom",H2822;G4655;G4653,term,H4155;G20051;G20050;G21107;H4003,0,0.0,52
+en+hu+def,M1 (bge-m3),WT_HU41,hu,"igazság, valóság",G225;H571,full,H8540;G225;G21291;H7295;G20971,1,0.5,2
+en+hu+def,M1 (bge-m3),WT_EN41,en,"truth, faithfulness",G225;H571,term,H544;H7011;H530;H571;G20025,1,0.5,4
+en+hu+def,M1 (bge-m3),WT_HU42,hu,"hazugság, csalás",G5579;H8267;H4820,full,H3577;G20485;H4820;H6350;G6957,1,0.3333,3
+en+hu+def,M1 (bge-m3),WT_EN42,en,"lie, falsehood, deceit",G5579;H8267;H4820,term,H3577;G6957;H7423;H907;H3585,0,0.0,6
+en+hu+def,M1 (bge-m3),WT_HU43,hu,"büszkeség, kevélység",H1347;H1346;G5243,full,H1343;H7295;H1344;H2149;H2087,0,0.0,7
+en+hu+def,M1 (bge-m3),WT_EN43,en,"pride, arrogance, haughtiness",H1347;H1346;G5243,term,H7295;G7371;H1365;H2197;H1344,0,0.0,21
+en+hu+def,M1 (bge-m3),WT_HU44,hu,"alázat, szelídség",G5012;G4236;H6038;H6035,term,G20468;G20510;G4236;H6193;H6195,1,0.25,3
+en+hu+def,M1 (bge-m3),WT_EN44,en,"humility, meekness, gentleness",G5012;G4236;H6038;H6035,term,G20510;G20468;H6037;H6193;H6195,0,0.0,6
+en+hu+def,M1 (bge-m3),WT_HU45,hu,"harag, felindulás",H639;H2534;G3709;G2372,term,H2197;H2195;H2750;H7295;H8399,0,0.0,33
+en+hu+def,M1 (bge-m3),WT_EN45,en,"wrath, anger, indignation",H639;H2534;G3709;G2372,term,H2197;H2750;H2195;H7109;G8318,0,0.0,28
+en+hu+def,M1 (bge-m3),WT_HU46,hu,"félelem, istenfélelem",H3374;H6343;G5401,full,G7949;H3373;H4034;G5401;G9652,1,0.3333,4
+en+hu+def,M1 (bge-m3),WT_EN46,en,"fear, reverence, terror",H3374;H6343;G5401,term,G7949;H3373;H4034;H4032;H2847,0,0.0,26
+en+hu+def,M1 (bge-m3),WT_HU47,hu,"öröm, vigasság",G5479;H8057;H1524,full,H7959;H1524;G9424;H4885;G9705,1,0.3333,2
+en+hu+def,M1 (bge-m3),WT_EN47,en,"joy, gladness, rejoicing",G5479;H8057;H1524,term,H4885;G9705;H1525;G6155;G9562,0,0.0,9
+en+hu+def,M1 (bge-m3),WT_HU48,hu,"türelem, állhatatosság",G5281;G3115,full,G20758;H7011;G20616;H6195;H1747,0,0.0,7
+en+hu+def,M1 (bge-m3),WT_EN48,en,"patience, endurance, steadfastness",G5281;G3115,term,G20758;H7011;H6195;G20616;H6193,0,0.0,6
+en+hu+def,M1 (bge-m3),WT_HU49,hu,"angyal, hírnök",G32;H4397,full,H5894;G32;G7064;H4397;G7368,1,1.0,2
+en+hu+def,M1 (bge-m3),WT_EN49,en,"angel, heavenly messenger",G32;H4397,term,H5894;G32;H4397;H2158;H4398,1,1.0,2
+en+hu+def,M1 (bge-m3),WT_HU50,hu,"örök, örökkévalóság",H5769;G166;G165,term,G7219;G7220;H7011;H8540;G20678,0,0.0,22
+en+hu+def,M1 (bge-m3),WT_EN50,en,"eternal, everlasting, forever",H5769;G166;G165,term,G7220;G7219;H7011;G20661;H5957,0,0.0,11

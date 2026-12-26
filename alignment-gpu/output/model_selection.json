@@ -1,0 +1,118 @@
+{
+  "selected": {
+    "model": "sentence-transformers/LaBSE",
+    "layer": 8,
+    "agreement": 0.8962,
+    "words": 11580
+  },
+  "all": [
+    {
+      "model": "bert-base-multilingual-cased",
+      "layer": 6,
+      "agreement": 0.7394,
+      "words": 11580
+    },
+    {
+      "model": "bert-base-multilingual-cased",
+      "layer": 7,
+      "agreement": 0.7937,
+      "words": 11580
+    },
+    {
+      "model": "bert-base-multilingual-cased",
+      "layer": 8,
+      "agreement": 0.8108,
+      "words": 11580
+    },
+    {
+      "model": "bert-base-multilingual-cased",
+      "layer": 9,
+      "agreement": 0.7984,
+      "words": 11580
+    },
+    {
+      "model": "bert-base-multilingual-cased",
+      "layer": 10,
+      "agreement": 0.7664,
+      "words": 11580
+    },
+    {
+      "model": "sentence-transformers/LaBSE",
+      "layer": 7,
+      "agreement": 0.893,
+      "words": 11580
+    },
+    {
+      "model": "sentence-transformers/LaBSE",
+      "layer": 8,
+      "agreement": 0.8962,
+      "words": 11580
+    },
+    {
+      "model": "sentence-transformers/LaBSE",
+      "layer": 9,
+      "agreement": 0.8925,
+      "words": 11580
+    },
+    {
+      "model": "sentence-transformers/LaBSE",
+      "layer": 10,
+      "agreement": 0.8808,
+      "words": 11580
+    },
+    {
+      "model": "sentence-transformers/LaBSE",
+      "layer": 11,
+      "agreement": 0.851,
+      "words": 11580
+    },
+    {
+      "model": "sentence-transformers/LaBSE",
+      "layer": 12,
+      "agreement": 0.8358,
+      "words": 11580
+    },
+    {
+      "model": "xlm-roberta-large",
+      "layer": 6,
+      "agreement": 0.6277,
+      "words": 11580
+    },
+    {
+      "model": "xlm-roberta-large",
+      "layer": 8,
+      "agreement": 0.7291,
+      "words": 11580
+    },
+    {
+      "model": "xlm-roberta-large",
+      "layer": 10,
+      "agreement": 0.8214,
+      "words": 11580
+    },
+    {
+      "model": "xlm-roberta-large",
+      "layer": 12,
+      "agreement": 0.8158,
+      "words": 11580
+    },
+    {
+      "model": "xlm-roberta-large",
+      "layer": 14,
+      "agreement": 0.8164,
+      "words": 11580
+    },
+    {
+      "model": "xlm-roberta-large",
+      "layer": 16,
+      "agreement": 0.7902,
+      "words": 11580
+    },
+    {
+      "model": "xlm-roberta-large",
+      "layer": 18,
+      "agreement": 0.7701,
+      "words": 11580
+    }
+  ]
+}

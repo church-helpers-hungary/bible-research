@@ -1,0 +1,464 @@
+[
+  {
+    "ord": 1,
+    "osis": "Gen",
+    "name_hu": "1Mózes",
+    "name_en": "Genesis",
+    "testament": "OT"
+  },
+  {
+    "ord": 2,
+    "osis": "Exod",
+    "name_hu": "2Mózes",
+    "name_en": "Exodus",
+    "testament": "OT"
+  },
+  {
+    "ord": 3,
+    "osis": "Lev",
+    "name_hu": "3Mózes",
+    "name_en": "Leviticus",
+    "testament": "OT"
+  },
+  {
+    "ord": 4,
+    "osis": "Num",
+    "name_hu": "4Mózes",
+    "name_en": "Numbers",
+    "testament": "OT"
+  },
+  {
+    "ord": 5,
+    "osis": "Deut",
+    "name_hu": "5Mózes",
+    "name_en": "Deuteronomy",
+    "testament": "OT"
+  },
+  {
+    "ord": 6,
+    "osis": "Josh",
+    "name_hu": "Józsué",
+    "name_en": "Joshua",
+    "testament": "OT"
+  },
+  {
+    "ord": 7,
+    "osis": "Judg",
+    "name_hu": "Bírák",
+    "name_en": "Judges",
+    "testament": "OT"
+  },
+  {
+    "ord": 8,
+    "osis": "Ruth",
+    "name_hu": "Ruth",
+    "name_en": "Ruth",
+    "testament": "OT"
+  },
+  {
+    "ord": 9,
+    "osis": "1Sam",
+    "name_hu": "1Sámuel",
+    "name_en": "1 Samuel",
+    "testament": "OT"
+  },
+  {
+    "ord": 10,
+    "osis": "2Sam",
+    "name_hu": "2Sámuel",
+    "name_en": "2 Samuel",
+    "testament": "OT"
+  },
+  {
+    "ord": 11,
+    "osis": "1Kgs",
+    "name_hu": "1Királyok",
+    "name_en": "1 Kings",
+    "testament": "OT"
+  },
+  {
+    "ord": 12,
+    "osis": "2Kgs",
+    "name_hu": "2Királyok",
+    "name_en": "2 Kings",
+    "testament": "OT"
+  },
+  {
+    "ord": 13,
+    "osis": "1Chr",
+    "name_hu": "1Krónika",
+    "name_en": "1 Chronicles",
+    "testament": "OT"
+  },
+  {
+    "ord": 14,
+    "osis": "2Chr",
+    "name_hu": "2Krónika",
+    "name_en": "2 Chronicles",
+    "testament": "OT"
+  },
+  {
+    "ord": 15,
+    "osis": "Ezra",
+    "name_hu": "Ezsdrás",
+    "name_en": "Ezra",
+    "testament": "OT"
+  },
+  {
+    "ord": 16,
+    "osis": "Neh",
+    "name_hu": "Nehémiás",
+    "name_en": "Nehemiah",
+    "testament": "OT"
+  },
+  {
+    "ord": 17,
+    "osis": "Esth",
+    "name_hu": "Eszter",
+    "name_en": "Esther",
+    "testament": "OT"
+  },
+  {
+    "ord": 18,
+    "osis": "Job",
+    "name_hu": "Jób",
+    "name_en": "Job",
+    "testament": "OT"
+  },
+  {
+    "ord": 19,
+    "osis": "Ps",
+    "name_hu": "Zsoltárok",
+    "name_en": "Psalms",
+    "testament": "OT"
+  },
+  {
+    "ord": 20,
+    "osis": "Prov",
+    "name_hu": "Példabeszédek",
+    "name_en": "Proverbs",
+    "testament": "OT"
+  },
+  {
+    "ord": 21,
+    "osis": "Eccl",
+    "name_hu": "Prédikátor",
+    "name_en": "Ecclesiastes",
+    "testament": "OT"
+  },
+  {
+    "ord": 22,
+    "osis": "Song",
+    "name_hu": "Énekek éneke",
+    "name_en": "Song of Songs",
+    "testament": "OT"
+  },
+  {
+    "ord": 23,
+    "osis": "Isa",
+    "name_hu": "Ézsaiás",
+    "name_en": "Isaiah",
+    "testament": "OT"
+  },
+  {
+    "ord": 24,
+    "osis": "Jer",
+    "name_hu": "Jeremiás",
+    "name_en": "Jeremiah",
+    "testament": "OT"
+  },
+  {
+    "ord": 25,
+    "osis": "Lam",
+    "name_hu": "Jeremiás siralmai",
+    "name_en": "Lamentations",
+    "testament": "OT"
+  },
+  {
+    "ord": 26,
+    "osis": "Ezek",
+    "name_hu": "Ezékiel",
+    "name_en": "Ezekiel",
+    "testament": "OT"
+  },
+  {
+    "ord": 27,
+    "osis": "Dan",
+    "name_hu": "Dániel",
+    "name_en": "Daniel",
+    "testament": "OT"
+  },
+  {
+    "ord": 28,
+    "osis": "Hos",
+    "name_hu": "Hóseás",
+    "name_en": "Hosea",
+    "testament": "OT"
+  },
+  {
+    "ord": 29,
+    "osis": "Joel",
+    "name_hu": "Jóel",
+    "name_en": "Joel",
+    "testament": "OT"
+  },
+  {
+    "ord": 30,
+    "osis": "Amos",
+    "name_hu": "Ámósz",
+    "name_en": "Amos",
+    "testament": "OT"
+  },
+  {
+    "ord": 31,
+    "osis": "Obad",
+    "name_hu": "Abdiás",
+    "name_en": "Obadiah",
+    "testament": "OT"
+  },
+  {
+    "ord": 32,
+    "osis": "Jonah",
+    "name_hu": "Jónás",
+    "name_en": "Jonah",
+    "testament": "OT"
+  },
+  {
+    "ord": 33,
+    "osis": "Mic",
+    "name_hu": "Mikeás",
+    "name_en": "Micah",
+    "testament": "OT"
+  },
+  {
+    "ord": 34,
+    "osis": "Nah",
+    "name_hu": "Náhum",
+    "name_en": "Nahum",
+    "testament": "OT"
+  },
+  {
+    "ord": 35,
+    "osis": "Hab",
+    "name_hu": "Habakuk",
+    "name_en": "Habakkuk",
+    "testament": "OT"
+  },
+  {
+    "ord": 36,
+    "osis": "Zeph",
+    "name_hu": "Sofóniás",
+    "name_en": "Zephaniah",
+    "testament": "OT"
+  },
+  {
+    "ord": 37,
+    "osis": "Hag",
+    "name_hu": "Haggeus",
+    "name_en": "Haggai",
+    "testament": "OT"
+  },
+  {
+    "ord": 38,
+    "osis": "Zech",
+    "name_hu": "Zakariás",
+    "name_en": "Zechariah",
+    "testament": "OT"
+  },
+  {
+    "ord": 39,
+    "osis": "Mal",
+    "name_hu": "Malakiás",
+    "name_en": "Malachi",
+    "testament": "OT"
+  },
+  {
+    "ord": 40,
+    "osis": "Matt",
+    "name_hu": "Máté",
+    "name_en": "Matthew",
+    "testament": "NT"
+  },
+  {
+    "ord": 41,
+    "osis": "Mark",
+    "name_hu": "Márk",
+    "name_en": "Mark",
+    "testament": "NT"
+  },
+  {
+    "ord": 42,
+    "osis": "Luke",
+    "name_hu": "Lukács",
+    "name_en": "Luke",
+    "testament": "NT"
+  },
+  {
+    "ord": 43,
+    "osis": "John",
+    "name_hu": "János",
+    "name_en": "John",
+    "testament": "NT"
+  },
+  {
+    "ord": 44,
+    "osis": "Acts",
+    "name_hu": "Apostolok cselekedetei",
+    "name_en": "Acts",
+    "testament": "NT"
+  },
+  {
+    "ord": 45,
+    "osis": "Rom",
+    "name_hu": "Róma",
+    "name_en": "Romans",
+    "testament": "NT"
+  },
+  {
+    "ord": 46,
+    "osis": "1Cor",
+    "name_hu": "1Korinthus",
+    "name_en": "1 Corinthians",
+    "testament": "NT"
+  },
+  {
+    "ord": 47,
+    "osis": "2Cor",
+    "name_hu": "2Korinthus",
+    "name_en": "2 Corinthians",
+    "testament": "NT"
+  },
+  {
+    "ord": 48,
+    "osis": "Gal",
+    "name_hu": "Galata",
+    "name_en": "Galatians",
+    "testament": "NT"
+  },
+  {
+    "ord": 49,
+    "osis": "Eph",
+    "name_hu": "Efezus",
+    "name_en": "Ephesians",
+    "testament": "NT"
+  },
+  {
+    "ord": 50,
+    "osis": "Phil",
+    "name_hu": "Filippi",
+    "name_en": "Philippians",
+    "testament": "NT"
+  },
+  {
+    "ord": 51,
+    "osis": "Col",
+    "name_hu": "Kolossé",
+    "name_en": "Colossians",
+    "testament": "NT"
+  },
+  {
+    "ord": 52,
+    "osis": "1Thess",
+    "name_hu": "1Thesszalonika",
+    "name_en": "1 Thessalonians",
+    "testament": "NT"
+  },
+  {
+    "ord": 53,
+    "osis": "2Thess",
+    "name_hu": "2Thesszalonika",
+    "name_en": "2 Thessalonians",
+    "testament": "NT"
+  },
+  {
+    "ord": 54,
+    "osis": "1Tim",
+    "name_hu": "1Timóteus",
+    "name_en": "1 Timothy",
+    "testament": "NT"
+  },
+  {
+    "ord": 55,
+    "osis": "2Tim",
+    "name_hu": "2Timóteus",
+    "name_en": "2 Timothy",
+    "testament": "NT"
+  },
+  {
+    "ord": 56,
+    "osis": "Titus",
+    "name_hu": "Titusz",
+    "name_en": "Titus",
+    "testament": "NT"
+  },
+  {
+    "ord": 57,
+    "osis": "Phlm",
+    "name_hu": "Filemon",
+    "name_en": "Philemon",
+    "testament": "NT"
+  },
+  {
+    "ord": 58,
+    "osis": "Heb",
+    "name_hu": "Zsidók",
+    "name_en": "Hebrews",
+    "testament": "NT"
+  },
+  {
+    "ord": 59,
+    "osis": "Jas",
+    "name_hu": "Jakab",
+    "name_en": "James",
+    "testament": "NT"
+  },
+  {
+    "ord": 60,
+    "osis": "1Pet",
+    "name_hu": "1Péter",
+    "name_en": "1 Peter",
+    "testament": "NT"
+  },
+  {
+    "ord": 61,
+    "osis": "2Pet",
+    "name_hu": "2Péter",
+    "name_en": "2 Peter",
+    "testament": "NT"
+  },
+  {
+    "ord": 62,
+    "osis": "1John",
+    "name_hu": "1János",
+    "name_en": "1 John",
+    "testament": "NT"
+  },
+  {
+    "ord": 63,
+    "osis": "2John",
+    "name_hu": "2János",
+    "name_en": "2 John",
+    "testament": "NT"
+  },
+  {
+    "ord": 64,
+    "osis": "3John",
+    "name_hu": "3János",
+    "name_en": "3 John",
+    "testament": "NT"
+  },
+  {
+    "ord": 65,
+    "osis": "Jude",
+    "name_hu": "Júdás",
+    "name_en": "Jude",
+    "testament": "NT"
+  },
+  {
+    "ord": 66,
+    "osis": "Rev",
+    "name_hu": "Jelenések",
+    "name_en": "Revelation",
+    "testament": "NT"
+  }
+]

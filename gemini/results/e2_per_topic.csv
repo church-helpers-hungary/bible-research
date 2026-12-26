@@ -1,0 +1,351 @@
+direction,model,topic_en,topic_hu,n_topic_verses,hits_at_20,recall_at_20,recall_at_20_capped
+en->en,M1,ADOPTION,"örökbefogadás, istenfiúság",75,2,0.0267,0.1
+en->en,M1,ASCENSION,Jézus mennybemenetele,29,0,0.0,0.0
+en->en,M1,ATHEISM,"ateizmus, istentagadás",23,0,0.0,0.0
+en->en,M1,AVENGER OF BLOOD,vérbosszuló,43,8,0.186,0.4
+en->en,M1,BAPTISM,keresztség,93,17,0.1828,0.85
+en->en,M1,BARRENNESS,meddőség,50,0,0.0,0.0
+en->en,M1,BETROTHAL,eljegyzés,16,0,0.0,0.0
+en->en,M1,BIRTHRIGHT,elsőszülöttségi jog,32,7,0.2188,0.35
+en->en,M1,BOASTING,dicsekvés,70,4,0.0571,0.2
+en->en,M1,BORROWING,kölcsönkérés,21,6,0.2857,0.3
+en->en,M1,BREAD,kenyér,73,5,0.0685,0.25
+en->en,M1,BRIBERY,megvesztegetés,50,12,0.24,0.6
+en->en,M1,BURIAL,temetés,71,3,0.0423,0.15
+en->en,M1,CHASTISEMENT,"fenyítés, isteni fegyelmezés",68,2,0.0294,0.1
+en->en,M1,CHASTITY,"tisztaság, szüzesség",60,0,0.0,0.0
+en->en,M1,CIRCUMCISION,körülmetélés,113,17,0.1504,0.85
+en->en,M1,CONFESSION,"bűnvallás, megvallás",44,0,0.0,0.0
+en->en,M1,CONTENTMENT,megelégedettség,38,2,0.0526,0.1
+en->en,M1,CROSS,kereszt,23,6,0.2609,0.3
+en->en,M1,CRUELTY,kegyetlenség,34,0,0.0,0.0
+en->en,M1,DARKNESS,sötétség,72,2,0.0278,0.1
+en->en,M1,DEBT,adósság,16,2,0.125,0.125
+en->en,M1,DEDICATION,"odaszánás, felszentelés",39,0,0.0,0.0
+en->en,M1,DIVORCE,"válás, házasság felbontása",74,11,0.1486,0.55
+en->en,M1,DRUNKENNESS,részegség,98,11,0.1122,0.55
+en->en,M1,ENVY,irigység,87,9,0.1034,0.45
+en->en,M1,FAITHFULNESS,hűség,101,1,0.0099,0.05
+en->en,M1,FALL OF MAN,az ember bűnesete,33,0,0.0,0.0
+en->en,M1,FASTING,böjtölés,80,15,0.1875,0.75
+en->en,M1,FLATTERY,hízelgés,60,4,0.0667,0.2
+en->en,M1,FOOL,"bolond, ostoba ember",83,11,0.1325,0.55
+en->en,M1,FORGIVENESS,megbocsátás,118,5,0.0424,0.25
+en->en,M1,GLORY,dicsőség,75,5,0.0667,0.25
+en->en,M1,GLUTTONY,"falánkság, torkosság",42,2,0.0476,0.1
+en->en,M1,GODLESSNESS,istentelenség,61,3,0.0492,0.15
+en->en,M1,GOOD FOR EVIL,jóval fizetni a gonoszért,27,1,0.037,0.05
+en->en,M1,GUEST,vendég,19,1,0.0526,0.0526
+en->en,M1,HATRED,gyűlölet,34,7,0.2059,0.35
+en->en,M1,HOPE,reménység,77,13,0.1688,0.65
+en->en,M1,HUNGER,éhség,23,3,0.1304,0.15
+en->en,M1,INHERITANCE,örökség,87,6,0.069,0.3
+en->en,M1,INSPIRATION,"ihletettség, sugalmazás",22,0,0.0,0.0
+en->en,M1,JUSTICE,igazságosság,56,7,0.125,0.35
+en->en,M1,LEPROSY,"lepra, poklosság",43,10,0.2326,0.5
+en->en,M1,LIGHT,világosság,48,7,0.1458,0.35
+en->en,M1,LONGEVITY,hosszú élet,62,3,0.0484,0.15
+en->en,M1,MARTYRDOM,"mártíromság, vértanúság",62,0,0.0,0.0
+en->en,M1,MERCY,"irgalmasság, könyörület",37,1,0.027,0.05
+en->en,M1,ORPHAN,árva,76,5,0.0658,0.25
+en->en,M1,PATIENCE,"türelem, állhatatosság",72,7,0.0972,0.35
+en->en,M2,ADOPTION,"örökbefogadás, istenfiúság",75,0,0.0,0.0
+en->en,M2,ASCENSION,Jézus mennybemenetele,29,0,0.0,0.0
+en->en,M2,ATHEISM,"ateizmus, istentagadás",23,0,0.0,0.0
+en->en,M2,AVENGER OF BLOOD,vérbosszuló,43,3,0.0698,0.15
+en->en,M2,BAPTISM,keresztség,93,10,0.1075,0.5
+en->en,M2,BARRENNESS,meddőség,50,0,0.0,0.0
+en->en,M2,BETROTHAL,eljegyzés,16,0,0.0,0.0
+en->en,M2,BIRTHRIGHT,elsőszülöttségi jog,32,0,0.0,0.0
+en->en,M2,BOASTING,dicsekvés,70,2,0.0286,0.1
+en->en,M2,BORROWING,kölcsönkérés,21,0,0.0,0.0
+en->en,M2,BREAD,kenyér,73,5,0.0685,0.25
+en->en,M2,BRIBERY,megvesztegetés,50,0,0.0,0.0
+en->en,M2,BURIAL,temetés,71,0,0.0,0.0
+en->en,M2,CHASTISEMENT,"fenyítés, isteni fegyelmezés",68,1,0.0147,0.05
+en->en,M2,CHASTITY,"tisztaság, szüzesség",60,0,0.0,0.0
+en->en,M2,CIRCUMCISION,körülmetélés,113,16,0.1416,0.8
+en->en,M2,CONFESSION,"bűnvallás, megvallás",44,0,0.0,0.0
+en->en,M2,CONTENTMENT,megelégedettség,38,1,0.0263,0.05
+en->en,M2,CROSS,kereszt,23,0,0.0,0.0
+en->en,M2,CRUELTY,kegyetlenség,34,0,0.0,0.0
+en->en,M2,DARKNESS,sötétség,72,3,0.0417,0.15
+en->en,M2,DEBT,adósság,16,0,0.0,0.0
+en->en,M2,DEDICATION,"odaszánás, felszentelés",39,0,0.0,0.0
+en->en,M2,DIVORCE,"válás, házasság felbontása",74,0,0.0,0.0
+en->en,M2,DRUNKENNESS,részegség,98,14,0.1429,0.7
+en->en,M2,ENVY,irigység,87,2,0.023,0.1
+en->en,M2,FAITHFULNESS,hűség,101,1,0.0099,0.05
+en->en,M2,FALL OF MAN,az ember bűnesete,33,0,0.0,0.0
+en->en,M2,FASTING,böjtölés,80,0,0.0,0.0
+en->en,M2,FLATTERY,hízelgés,60,2,0.0333,0.1
+en->en,M2,FOOL,"bolond, ostoba ember",83,7,0.0843,0.35
+en->en,M2,FORGIVENESS,megbocsátás,118,0,0.0,0.0
+en->en,M2,GLORY,dicsőség,75,1,0.0133,0.05
+en->en,M2,GLUTTONY,"falánkság, torkosság",42,0,0.0,0.0
+en->en,M2,GODLESSNESS,istentelenség,61,0,0.0,0.0
+en->en,M2,GOOD FOR EVIL,jóval fizetni a gonoszért,27,0,0.0,0.0
+en->en,M2,GUEST,vendég,19,0,0.0,0.0
+en->en,M2,HATRED,gyűlölet,34,7,0.2059,0.35
+en->en,M2,HOPE,reménység,77,11,0.1429,0.55
+en->en,M2,HUNGER,éhség,23,0,0.0,0.0
+en->en,M2,INHERITANCE,örökség,87,1,0.0115,0.05
+en->en,M2,INSPIRATION,"ihletettség, sugalmazás",22,0,0.0,0.0
+en->en,M2,JUSTICE,igazságosság,56,4,0.0714,0.2
+en->en,M2,LEPROSY,"lepra, poklosság",43,0,0.0,0.0
+en->en,M2,LIGHT,világosság,48,0,0.0,0.0
+en->en,M2,LONGEVITY,hosszú élet,62,1,0.0161,0.05
+en->en,M2,MARTYRDOM,"mártíromság, vértanúság",62,0,0.0,0.0
+en->en,M2,MERCY,"irgalmasság, könyörület",37,0,0.0,0.0
+en->en,M2,ORPHAN,árva,76,0,0.0,0.0
+en->en,M2,PATIENCE,"türelem, állhatatosság",72,3,0.0417,0.15
+en->en,M4,ADOPTION,"örökbefogadás, istenfiúság",75,2,0.0267,0.1
+en->en,M4,ASCENSION,Jézus mennybemenetele,29,0,0.0,0.0
+en->en,M4,ATHEISM,"ateizmus, istentagadás",23,0,0.0,0.0
+en->en,M4,AVENGER OF BLOOD,vérbosszuló,43,9,0.2093,0.45
+en->en,M4,BAPTISM,keresztség,93,17,0.1828,0.85
+en->en,M4,BARRENNESS,meddőség,50,0,0.0,0.0
+en->en,M4,BETROTHAL,eljegyzés,16,0,0.0,0.0
+en->en,M4,BIRTHRIGHT,elsőszülöttségi jog,32,8,0.25,0.4
+en->en,M4,BOASTING,dicsekvés,70,7,0.1,0.35
+en->en,M4,BORROWING,kölcsönkérés,21,4,0.1905,0.2
+en->en,M4,BREAD,kenyér,73,9,0.1233,0.45
+en->en,M4,BRIBERY,megvesztegetés,50,11,0.22,0.55
+en->en,M4,BURIAL,temetés,71,4,0.0563,0.2
+en->en,M4,CHASTISEMENT,"fenyítés, isteni fegyelmezés",68,1,0.0147,0.05
+en->en,M4,CHASTITY,"tisztaság, szüzesség",60,1,0.0167,0.05
+en->en,M4,CIRCUMCISION,körülmetélés,113,15,0.1327,0.75
+en->en,M4,CONFESSION,"bűnvallás, megvallás",44,1,0.0227,0.05
+en->en,M4,CONTENTMENT,megelégedettség,38,2,0.0526,0.1
+en->en,M4,CROSS,kereszt,23,4,0.1739,0.2
+en->en,M4,CRUELTY,kegyetlenség,34,0,0.0,0.0
+en->en,M4,DARKNESS,sötétség,72,11,0.1528,0.55
+en->en,M4,DEBT,adósság,16,2,0.125,0.125
+en->en,M4,DEDICATION,"odaszánás, felszentelés",39,1,0.0256,0.05
+en->en,M4,DIVORCE,"válás, házasság felbontása",74,13,0.1757,0.65
+en->en,M4,DRUNKENNESS,részegség,98,11,0.1122,0.55
+en->en,M4,ENVY,irigység,87,8,0.092,0.4
+en->en,M4,FAITHFULNESS,hűség,101,0,0.0,0.0
+en->en,M4,FALL OF MAN,az ember bűnesete,33,0,0.0,0.0
+en->en,M4,FASTING,böjtölés,80,13,0.1625,0.65
+en->en,M4,FLATTERY,hízelgés,60,0,0.0,0.0
+en->en,M4,FOOL,"bolond, ostoba ember",83,9,0.1084,0.45
+en->en,M4,FORGIVENESS,megbocsátás,118,4,0.0339,0.2
+en->en,M4,GLORY,dicsőség,75,5,0.0667,0.25
+en->en,M4,GLUTTONY,"falánkság, torkosság",42,2,0.0476,0.1
+en->en,M4,GODLESSNESS,istentelenség,61,1,0.0164,0.05
+en->en,M4,GOOD FOR EVIL,jóval fizetni a gonoszért,27,0,0.0,0.0
+en->en,M4,GUEST,vendég,19,1,0.0526,0.0526
+en->en,M4,HATRED,gyűlölet,34,2,0.0588,0.1
+en->en,M4,HOPE,reménység,77,10,0.1299,0.5
+en->en,M4,HUNGER,éhség,23,4,0.1739,0.2
+en->en,M4,INHERITANCE,örökség,87,4,0.046,0.2
+en->en,M4,INSPIRATION,"ihletettség, sugalmazás",22,0,0.0,0.0
+en->en,M4,JUSTICE,igazságosság,56,6,0.1071,0.3
+en->en,M4,LEPROSY,"lepra, poklosság",43,11,0.2558,0.55
+en->en,M4,LIGHT,világosság,48,8,0.1667,0.4
+en->en,M4,LONGEVITY,hosszú élet,62,4,0.0645,0.2
+en->en,M4,MARTYRDOM,"mártíromság, vértanúság",62,1,0.0161,0.05
+en->en,M4,MERCY,"irgalmasság, könyörület",37,1,0.027,0.05
+en->en,M4,ORPHAN,árva,76,5,0.0658,0.25
+en->en,M4,PATIENCE,"türelem, állhatatosság",72,8,0.1111,0.4
+hu->hu,M1,ADOPTION,"örökbefogadás, istenfiúság",75,4,0.0533,0.2
+hu->hu,M1,ASCENSION,Jézus mennybemenetele,29,2,0.069,0.1
+hu->hu,M1,ATHEISM,"ateizmus, istentagadás",23,0,0.0,0.0
+hu->hu,M1,AVENGER OF BLOOD,vérbosszuló,43,4,0.093,0.2
+hu->hu,M1,BAPTISM,keresztség,93,9,0.0968,0.45
+hu->hu,M1,BARRENNESS,meddőség,50,1,0.02,0.05
+hu->hu,M1,BETROTHAL,eljegyzés,16,1,0.0625,0.0625
+hu->hu,M1,BIRTHRIGHT,elsőszülöttségi jog,32,5,0.1562,0.25
+hu->hu,M1,BOASTING,dicsekvés,69,0,0.0,0.0
+hu->hu,M1,BORROWING,kölcsönkérés,21,3,0.1429,0.15
+hu->hu,M1,BREAD,kenyér,73,3,0.0411,0.15
+hu->hu,M1,BRIBERY,megvesztegetés,50,1,0.02,0.05
+hu->hu,M1,BURIAL,temetés,71,0,0.0,0.0
+hu->hu,M1,CHASTISEMENT,"fenyítés, isteni fegyelmezés",68,2,0.0294,0.1
+hu->hu,M1,CHASTITY,"tisztaság, szüzesség",60,0,0.0,0.0
+hu->hu,M1,CIRCUMCISION,körülmetélés,112,13,0.1161,0.65
+hu->hu,M1,CONFESSION,"bűnvallás, megvallás",44,0,0.0,0.0
+hu->hu,M1,CONTENTMENT,megelégedettség,38,2,0.0526,0.1
+hu->hu,M1,CROSS,kereszt,23,2,0.087,0.1
+hu->hu,M1,CRUELTY,kegyetlenség,34,0,0.0,0.0
+hu->hu,M1,DARKNESS,sötétség,72,3,0.0417,0.15
+hu->hu,M1,DEBT,adósság,16,2,0.125,0.125
+hu->hu,M1,DEDICATION,"odaszánás, felszentelés",39,0,0.0,0.0
+hu->hu,M1,DIVORCE,"válás, házasság felbontása",74,4,0.0541,0.2
+hu->hu,M1,DRUNKENNESS,részegség,98,13,0.1327,0.65
+hu->hu,M1,ENVY,irigység,87,9,0.1034,0.45
+hu->hu,M1,FAITHFULNESS,hűség,101,1,0.0099,0.05
+hu->hu,M1,FALL OF MAN,az ember bűnesete,33,1,0.0303,0.05
+hu->hu,M1,FASTING,böjtölés,80,6,0.075,0.3
+hu->hu,M1,FLATTERY,hízelgés,60,1,0.0167,0.05
+hu->hu,M1,FOOL,"bolond, ostoba ember",83,9,0.1084,0.45
+hu->hu,M1,FORGIVENESS,megbocsátás,118,3,0.0254,0.15
+hu->hu,M1,GLORY,dicsőség,75,1,0.0133,0.05
+hu->hu,M1,GLUTTONY,"falánkság, torkosság",42,0,0.0,0.0
+hu->hu,M1,GODLESSNESS,istentelenség,61,0,0.0,0.0
+hu->hu,M1,GOOD FOR EVIL,jóval fizetni a gonoszért,27,1,0.037,0.05
+hu->hu,M1,GUEST,vendég,19,0,0.0,0.0
+hu->hu,M1,HATRED,gyűlölet,34,7,0.2059,0.35
+hu->hu,M1,HOPE,reménység,77,10,0.1299,0.5
+hu->hu,M1,HUNGER,éhség,23,2,0.087,0.1
+hu->hu,M1,INHERITANCE,örökség,87,2,0.023,0.1
+hu->hu,M1,INSPIRATION,"ihletettség, sugalmazás",22,0,0.0,0.0
+hu->hu,M1,JUSTICE,igazságosság,56,0,0.0,0.0
+hu->hu,M1,LEPROSY,"lepra, poklosság",43,1,0.0233,0.05
+hu->hu,M1,LIGHT,világosság,48,2,0.0417,0.1
+hu->hu,M1,LONGEVITY,hosszú élet,62,5,0.0806,0.25
+hu->hu,M1,MARTYRDOM,"mártíromság, vértanúság",62,0,0.0,0.0
+hu->hu,M1,MERCY,"irgalmasság, könyörület",37,2,0.0541,0.1
+hu->hu,M1,ORPHAN,árva,76,7,0.0921,0.35
+hu->hu,M1,PATIENCE,"türelem, állhatatosság",72,10,0.1389,0.5
+hu->hu,M4,ADOPTION,"örökbefogadás, istenfiúság",75,3,0.04,0.15
+hu->hu,M4,ASCENSION,Jézus mennybemenetele,29,2,0.069,0.1
+hu->hu,M4,ATHEISM,"ateizmus, istentagadás",23,0,0.0,0.0
+hu->hu,M4,AVENGER OF BLOOD,vérbosszuló,43,6,0.1395,0.3
+hu->hu,M4,BAPTISM,keresztség,93,13,0.1398,0.65
+hu->hu,M4,BARRENNESS,meddőség,50,1,0.02,0.05
+hu->hu,M4,BETROTHAL,eljegyzés,16,0,0.0,0.0
+hu->hu,M4,BIRTHRIGHT,elsőszülöttségi jog,32,8,0.25,0.4
+hu->hu,M4,BOASTING,dicsekvés,69,2,0.029,0.1
+hu->hu,M4,BORROWING,kölcsönkérés,21,5,0.2381,0.25
+hu->hu,M4,BREAD,kenyér,73,5,0.0685,0.25
+hu->hu,M4,BRIBERY,megvesztegetés,50,1,0.02,0.05
+hu->hu,M4,BURIAL,temetés,71,0,0.0,0.0
+hu->hu,M4,CHASTISEMENT,"fenyítés, isteni fegyelmezés",68,3,0.0441,0.15
+hu->hu,M4,CHASTITY,"tisztaság, szüzesség",60,0,0.0,0.0
+hu->hu,M4,CIRCUMCISION,körülmetélés,112,15,0.1339,0.75
+hu->hu,M4,CONFESSION,"bűnvallás, megvallás",44,0,0.0,0.0
+hu->hu,M4,CONTENTMENT,megelégedettség,38,1,0.0263,0.05
+hu->hu,M4,CROSS,kereszt,23,2,0.087,0.1
+hu->hu,M4,CRUELTY,kegyetlenség,34,0,0.0,0.0
+hu->hu,M4,DARKNESS,sötétség,72,7,0.0972,0.35
+hu->hu,M4,DEBT,adósság,16,2,0.125,0.125
+hu->hu,M4,DEDICATION,"odaszánás, felszentelés",39,0,0.0,0.0
+hu->hu,M4,DIVORCE,"válás, házasság felbontása",74,6,0.0811,0.3
+hu->hu,M4,DRUNKENNESS,részegség,98,13,0.1327,0.65
+hu->hu,M4,ENVY,irigység,87,12,0.1379,0.6
+hu->hu,M4,FAITHFULNESS,hűség,101,2,0.0198,0.1
+hu->hu,M4,FALL OF MAN,az ember bűnesete,33,2,0.0606,0.1
+hu->hu,M4,FASTING,böjtölés,80,3,0.0375,0.15
+hu->hu,M4,FLATTERY,hízelgés,60,2,0.0333,0.1
+hu->hu,M4,FOOL,"bolond, ostoba ember",83,8,0.0964,0.4
+hu->hu,M4,FORGIVENESS,megbocsátás,118,2,0.0169,0.1
+hu->hu,M4,GLORY,dicsőség,75,3,0.04,0.15
+hu->hu,M4,GLUTTONY,"falánkság, torkosság",42,0,0.0,0.0
+hu->hu,M4,GODLESSNESS,istentelenség,61,1,0.0164,0.05
+hu->hu,M4,GOOD FOR EVIL,jóval fizetni a gonoszért,27,1,0.037,0.05
+hu->hu,M4,GUEST,vendég,19,0,0.0,0.0
+hu->hu,M4,HATRED,gyűlölet,34,7,0.2059,0.35
+hu->hu,M4,HOPE,reménység,77,12,0.1558,0.6
+hu->hu,M4,HUNGER,éhség,23,2,0.087,0.1
+hu->hu,M4,INHERITANCE,örökség,87,3,0.0345,0.15
+hu->hu,M4,INSPIRATION,"ihletettség, sugalmazás",22,0,0.0,0.0
+hu->hu,M4,JUSTICE,igazságosság,56,2,0.0357,0.1
+hu->hu,M4,LEPROSY,"lepra, poklosság",43,2,0.0465,0.1
+hu->hu,M4,LIGHT,világosság,48,7,0.1458,0.35
+hu->hu,M4,LONGEVITY,hosszú élet,62,4,0.0645,0.2
+hu->hu,M4,MARTYRDOM,"mártíromság, vértanúság",62,0,0.0,0.0
+hu->hu,M4,MERCY,"irgalmasság, könyörület",37,0,0.0,0.0
+hu->hu,M4,ORPHAN,árva,76,0,0.0,0.0
+hu->hu,M4,PATIENCE,"türelem, állhatatosság",72,11,0.1528,0.55
+hu->en,M1,ADOPTION,"örökbefogadás, istenfiúság",75,2,0.0267,0.1
+hu->en,M1,ASCENSION,Jézus mennybemenetele,29,0,0.0,0.0
+hu->en,M1,ATHEISM,"ateizmus, istentagadás",23,0,0.0,0.0
+hu->en,M1,AVENGER OF BLOOD,vérbosszuló,43,2,0.0465,0.1
+hu->en,M1,BAPTISM,keresztség,93,1,0.0108,0.05
+hu->en,M1,BARRENNESS,meddőség,50,0,0.0,0.0
+hu->en,M1,BETROTHAL,eljegyzés,16,0,0.0,0.0
+hu->en,M1,BIRTHRIGHT,elsőszülöttségi jog,32,5,0.1562,0.25
+hu->en,M1,BOASTING,dicsekvés,70,0,0.0,0.0
+hu->en,M1,BORROWING,kölcsönkérés,21,2,0.0952,0.1
+hu->en,M1,BREAD,kenyér,73,4,0.0548,0.2
+hu->en,M1,BRIBERY,megvesztegetés,50,0,0.0,0.0
+hu->en,M1,BURIAL,temetés,71,0,0.0,0.0
+hu->en,M1,CHASTISEMENT,"fenyítés, isteni fegyelmezés",68,0,0.0,0.0
+hu->en,M1,CHASTITY,"tisztaság, szüzesség",60,0,0.0,0.0
+hu->en,M1,CIRCUMCISION,körülmetélés,113,3,0.0265,0.15
+hu->en,M1,CONFESSION,"bűnvallás, megvallás",44,0,0.0,0.0
+hu->en,M1,CONTENTMENT,megelégedettség,38,2,0.0526,0.1
+hu->en,M1,CROSS,kereszt,23,0,0.0,0.0
+hu->en,M1,CRUELTY,kegyetlenség,34,0,0.0,0.0
+hu->en,M1,DARKNESS,sötétség,72,2,0.0278,0.1
+hu->en,M1,DEBT,adósság,16,3,0.1875,0.1875
+hu->en,M1,DEDICATION,"odaszánás, felszentelés",39,0,0.0,0.0
+hu->en,M1,DIVORCE,"válás, házasság felbontása",74,6,0.0811,0.3
+hu->en,M1,DRUNKENNESS,részegség,98,10,0.102,0.5
+hu->en,M1,ENVY,irigység,87,7,0.0805,0.35
+hu->en,M1,FAITHFULNESS,hűség,101,1,0.0099,0.05
+hu->en,M1,FALL OF MAN,az ember bűnesete,33,0,0.0,0.0
+hu->en,M1,FASTING,böjtölés,80,0,0.0,0.0
+hu->en,M1,FLATTERY,hízelgés,60,0,0.0,0.0
+hu->en,M1,FOOL,"bolond, ostoba ember",83,1,0.012,0.05
+hu->en,M1,FORGIVENESS,megbocsátás,118,4,0.0339,0.2
+hu->en,M1,GLORY,dicsőség,75,1,0.0133,0.05
+hu->en,M1,GLUTTONY,"falánkság, torkosság",42,0,0.0,0.0
+hu->en,M1,GODLESSNESS,istentelenség,61,2,0.0328,0.1
+hu->en,M1,GOOD FOR EVIL,jóval fizetni a gonoszért,27,1,0.037,0.05
+hu->en,M1,GUEST,vendég,19,0,0.0,0.0
+hu->en,M1,HATRED,gyűlölet,34,5,0.1471,0.25
+hu->en,M1,HOPE,reménység,77,12,0.1558,0.6
+hu->en,M1,HUNGER,éhség,23,4,0.1739,0.2
+hu->en,M1,INHERITANCE,örökség,87,4,0.046,0.2
+hu->en,M1,INSPIRATION,"ihletettség, sugalmazás",22,0,0.0,0.0
+hu->en,M1,JUSTICE,igazságosság,56,2,0.0357,0.1
+hu->en,M1,LEPROSY,"lepra, poklosság",43,0,0.0,0.0
+hu->en,M1,LIGHT,világosság,48,6,0.125,0.3
+hu->en,M1,LONGEVITY,hosszú élet,62,4,0.0645,0.2
+hu->en,M1,MARTYRDOM,"mártíromság, vértanúság",62,0,0.0,0.0
+hu->en,M1,MERCY,"irgalmasság, könyörület",37,4,0.1081,0.2
+hu->en,M1,ORPHAN,árva,76,0,0.0,0.0
+hu->en,M1,PATIENCE,"türelem, állhatatosság",72,6,0.0833,0.3
+hu->en,M4,ADOPTION,"örökbefogadás, istenfiúság",75,1,0.0133,0.05
+hu->en,M4,ASCENSION,Jézus mennybemenetele,29,0,0.0,0.0
+hu->en,M4,ATHEISM,"ateizmus, istentagadás",23,0,0.0,0.0
+hu->en,M4,AVENGER OF BLOOD,vérbosszuló,43,3,0.0698,0.15
+hu->en,M4,BAPTISM,keresztség,93,1,0.0108,0.05
+hu->en,M4,BARRENNESS,meddőség,50,0,0.0,0.0
+hu->en,M4,BETROTHAL,eljegyzés,16,0,0.0,0.0
+hu->en,M4,BIRTHRIGHT,elsőszülöttségi jog,32,7,0.2188,0.35
+hu->en,M4,BOASTING,dicsekvés,70,0,0.0,0.0
+hu->en,M4,BORROWING,kölcsönkérés,21,2,0.0952,0.1
+hu->en,M4,BREAD,kenyér,73,2,0.0274,0.1
+hu->en,M4,BRIBERY,megvesztegetés,50,2,0.04,0.1
+hu->en,M4,BURIAL,temetés,71,0,0.0,0.0
+hu->en,M4,CHASTISEMENT,"fenyítés, isteni fegyelmezés",68,1,0.0147,0.05
+hu->en,M4,CHASTITY,"tisztaság, szüzesség",60,1,0.0167,0.05
+hu->en,M4,CIRCUMCISION,körülmetélés,113,0,0.0,0.0
+hu->en,M4,CONFESSION,"bűnvallás, megvallás",44,0,0.0,0.0
+hu->en,M4,CONTENTMENT,megelégedettség,38,1,0.0263,0.05
+hu->en,M4,CROSS,kereszt,23,2,0.087,0.1
+hu->en,M4,CRUELTY,kegyetlenség,34,0,0.0,0.0
+hu->en,M4,DARKNESS,sötétség,72,7,0.0972,0.35
+hu->en,M4,DEBT,adósság,16,2,0.125,0.125
+hu->en,M4,DEDICATION,"odaszánás, felszentelés",39,0,0.0,0.0
+hu->en,M4,DIVORCE,"válás, házasság felbontása",74,4,0.0541,0.2
+hu->en,M4,DRUNKENNESS,részegség,98,11,0.1122,0.55
+hu->en,M4,ENVY,irigység,87,3,0.0345,0.15
+hu->en,M4,FAITHFULNESS,hűség,101,1,0.0099,0.05
+hu->en,M4,FALL OF MAN,az ember bűnesete,33,0,0.0,0.0
+hu->en,M4,FASTING,böjtölés,80,0,0.0,0.0
+hu->en,M4,FLATTERY,hízelgés,60,0,0.0,0.0
+hu->en,M4,FOOL,"bolond, ostoba ember",83,0,0.0,0.0
+hu->en,M4,FORGIVENESS,megbocsátás,118,2,0.0169,0.1
+hu->en,M4,GLORY,dicsőség,75,2,0.0267,0.1
+hu->en,M4,GLUTTONY,"falánkság, torkosság",42,0,0.0,0.0
+hu->en,M4,GODLESSNESS,istentelenség,61,0,0.0,0.0
+hu->en,M4,GOOD FOR EVIL,jóval fizetni a gonoszért,27,2,0.0741,0.1
+hu->en,M4,GUEST,vendég,19,0,0.0,0.0
+hu->en,M4,HATRED,gyűlölet,34,2,0.0588,0.1
+hu->en,M4,HOPE,reménység,77,9,0.1169,0.45
+hu->en,M4,HUNGER,éhség,23,4,0.1739,0.2
+hu->en,M4,INHERITANCE,örökség,87,1,0.0115,0.05
+hu->en,M4,INSPIRATION,"ihletettség, sugalmazás",22,0,0.0,0.0
+hu->en,M4,JUSTICE,igazságosság,56,2,0.0357,0.1
+hu->en,M4,LEPROSY,"lepra, poklosság",43,0,0.0,0.0
+hu->en,M4,LIGHT,világosság,48,8,0.1667,0.4
+hu->en,M4,LONGEVITY,hosszú élet,62,6,0.0968,0.3
+hu->en,M4,MARTYRDOM,"mártíromság, vértanúság",62,0,0.0,0.0
+hu->en,M4,MERCY,"irgalmasság, könyörület",37,2,0.0541,0.1
+hu->en,M4,ORPHAN,árva,76,0,0.0,0.0
+hu->en,M4,PATIENCE,"türelem, állhatatosság",72,6,0.0833,0.3

@@ -1,0 +1,36 @@
+lexicon 19570 entries, 13324 with a Hungarian gloss; 100 meaning tests
+W1107 21:51:52.206000 50530 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+loading BAAI/bge-m3 on mps
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 28538.14it/s]
+  encoded queries (100, 1024) in 22.8s
+
+[en] 19569 non-empty texts, mean 9 chars
+  encoded en (19570, 1024) in 155.3s
+  M1 (bge-m3)      hu: R@5=0.4083 cap=0.4083 hit=0.6200 MRR=0.4278
+  M1 (bge-m3)      en: R@5=0.6150 cap=0.6150 hit=0.9000 MRR=0.5811
+  L (char TF-IDF)  hu: R@5=0.0200 cap=0.0200 hit=0.0400 MRR=0.0193
+  L (char TF-IDF)  en: R@5=0.4933 cap=0.4933 hit=0.8200 MRR=0.5575
+
+[en+hu] 19569 non-empty texts, mean 42 chars
+  encoded en_hu (19570, 1024) in 389.0s
+  M1 (bge-m3)      hu: R@5=0.4150 cap=0.4150 hit=0.7200 MRR=0.4029
+  M1 (bge-m3)      en: R@5=0.2233 cap=0.2233 hit=0.3800 MRR=0.2209
+  L (char TF-IDF)  hu: R@5=0.8700 cap=0.8700 hit=1.0000 MRR=1.0000
+  L (char TF-IDF)  en: R@5=0.0367 cap=0.0367 hit=0.1000 MRR=0.0850
+
+[en+def] 19570 non-empty texts, mean 137 chars
+  encoded en_def (19570, 1024) in 1975.9s
+  M1 (bge-m3)      hu: R@5=0.0417 cap=0.0417 hit=0.1200 MRR=0.0922
+  M1 (bge-m3)      en: R@5=0.1033 cap=0.1033 hit=0.2600 MRR=0.1727
+  L (char TF-IDF)  hu: R@5=0.0050 cap=0.0050 hit=0.0200 MRR=0.0085
+  L (char TF-IDF)  en: R@5=0.4250 cap=0.4250 hit=0.8400 MRR=0.5453
+
+[en+hu+def] 19570 non-empty texts, mean 170 chars
+  encoded en_hu_def (19570, 1024) in 1484.5s
+  M1 (bge-m3)      hu: R@5=0.2900 cap=0.2900 hit=0.5000 MRR=0.2951
+  M1 (bge-m3)      en: R@5=0.1917 cap=0.1917 hit=0.3200 MRR=0.1958
+  L (char TF-IDF)  hu: R@5=0.8317 cap=0.8317 hit=1.0000 MRR=0.9367
+  L (char TF-IDF)  en: R@5=0.3450 cap=0.3450 hit=0.6800 MRR=0.4197
+
+done in 4067.1s -> claude/results/e9_meaning*.csv

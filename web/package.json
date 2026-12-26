@@ -1,0 +1,28 @@
+{
+  "name": "bible-search-web",
+  "version": "2.0.0-beta",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-kit sync"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-static": "^4.0.1",
+    "@sveltejs/kit": "^3.1.1",
+    "@sveltejs/vite-plugin-svelte": "^7.3.1",
+    "@tailwindcss/typography": "^0.5.20",
+    "@tailwindcss/vite": "^4.3.5",
+    "autoprefixer": "^10.6.2",
+    "lucide-svelte": "^1.0.1",
+    "postcss": "^8.5.32",
+    "svelte": "^5.57.3",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.3.7"
+  },
+  "dependencies": {
+    "svelte-bottom-sheet": "^3.0.0-rc.1"
+  }
+}

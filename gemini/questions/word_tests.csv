@@ -1,0 +1,121 @@
+test_id,test_type,query_lang,query,lemma,translit,expected_strongs,notes
+WT_C01,concordance_count,grc,G26,ἀγάπη,agape,G26,love
+WT_C02,concordance_count,grc,G4102,πίστις,pistis,G4102,faith
+WT_C03,concordance_count,grc,G5485,χάρις,charis,G5485,grace
+WT_C04,concordance_count,grc,G3056,λόγος,logos,G3056,word
+WT_C05,concordance_count,grc,G4151,πνεῦμα,pneuma,G4151,spirit
+WT_C06,concordance_count,grc,G1515,εἰρήνη,eirene,G1515,peace
+WT_C07,concordance_count,grc,G2222,ζωή,zoe,G2222,life
+WT_C08,concordance_count,grc,G225,ἀλήθεια,aletheia,G225,truth
+WT_C09,concordance_count,grc,G1343,δικαιοσύνη,dikaiosyne,G1343,righteousness
+WT_C10,concordance_count,grc,G266,ἁμαρτία,hamartia,G266,sin
+WT_C11,concordance_count,hbo,H2617,חֶסֶד,chesed,H2617,steadfast love / mercy
+WT_C12,concordance_count,hbo,H7965,שָׁלוֹם,shalom,H7965,peace
+WT_C13,concordance_count,hbo,H8451,תּוֹרָה,torah,H8451,law / instruction
+WT_C14,concordance_count,hbo,H1285,בְּרִית,berit,H1285,covenant
+WT_C15,concordance_count,hbo,H3820,לֵב,lev,H3820,heart
+WT_C16,concordance_count,hbo,H5315,נֶפֶשׁ,nephesh,H5315,soul / life
+WT_C17,concordance_count,hbo,H7307,רוּחַ,ruach,H7307,spirit / breath
+WT_C18,concordance_count,hbo,H6664,צֶדֶק,tsedeq,H6664,righteousness / justice
+WT_C19,concordance_count,hbo,H3519,כָּבוֹד,kavod,H3519,glory / honor
+WT_C20,concordance_count,hbo,H6944,קֹדֶשׁ,qodesh,H6944,holiness / sanctuary
+WT_HU01,meaning_lookup,hu,szeretet,,,G26;G25;H160;H157,target_lang=both; en_equiv=love
+WT_EN01,meaning_lookup,en,love,,,G26;G25;H160;H157,target_lang=both; hu_equiv=szeretet
+WT_HU02,meaning_lookup,hu,"hit, bizalom",,,G4102;G4100;H530;H539,"target_lang=both; en_equiv=faith, belief"
+WT_EN02,meaning_lookup,en,"faith, belief",,,G4102;G4100;H530;H539,"target_lang=both; hu_equiv=hit, bizalom"
+WT_HU03,meaning_lookup,hu,"kegyelem, jóindulat",,,G5485;H2580,"target_lang=both; en_equiv=grace, unmerited favor"
+WT_EN03,meaning_lookup,en,"grace, unmerited favor",,,G5485;H2580,"target_lang=both; hu_equiv=kegyelem, jóindulat"
+WT_HU04,meaning_lookup,hu,"békesség, jólét",,,H7965;G1515,"target_lang=both; en_equiv=peace, wholeness"
+WT_EN04,meaning_lookup,en,"peace, wholeness",,,H7965;G1515,"target_lang=both; hu_equiv=békesség, jólét"
+WT_HU05,meaning_lookup,hu,szövetség,,,H1285;G1242,"target_lang=both; en_equiv=covenant, treaty"
+WT_EN05,meaning_lookup,en,"covenant, treaty",,,H1285;G1242,target_lang=both; hu_equiv=szövetség
+WT_HU06,meaning_lookup,hu,"törvény, tanítás",,,H8451;G3551,"target_lang=both; en_equiv=law, Torah, instruction"
+WT_EN06,meaning_lookup,en,"law, Torah, instruction",,,H8451;G3551,"target_lang=both; hu_equiv=törvény, tanítás"
+WT_HU07,meaning_lookup,hu,"irgalom, hűséges szeretet",,,H2617;H7356;G1656,"target_lang=both; en_equiv=steadfast love, mercy, kindness"
+WT_EN07,meaning_lookup,en,"steadfast love, mercy, kindness",,,H2617;H7356;G1656,"target_lang=both; hu_equiv=irgalom, hűséges szeretet"
+WT_HU08,meaning_lookup,hu,"igazságosság, megigazulás",,,G1343;H6664;H6666,"target_lang=both; en_equiv=righteousness, justice"
+WT_EN08,meaning_lookup,en,"righteousness, justice",,,G1343;H6664;H6666,"target_lang=both; hu_equiv=igazságosság, megigazulás"
+WT_HU09,meaning_lookup,hu,"bűn, vétek",,,G266;H2403;H5771;H6588,"target_lang=both; en_equiv=sin, transgression, iniquity"
+WT_EN09,meaning_lookup,en,"sin, transgression, iniquity",,,G266;H2403;H5771;H6588,"target_lang=both; hu_equiv=bűn, vétek"
+WT_HU10,meaning_lookup,hu,"megbocsátás, bűnbocsánat",,,G859;H5547;H5375,"target_lang=both; en_equiv=forgiveness, pardon, remission"
+WT_EN10,meaning_lookup,en,"forgiveness, pardon, remission",,,G859;H5547;H5375,"target_lang=both; hu_equiv=megbocsátás, bűnbocsánat"
+WT_HU11,meaning_lookup,hu,reménység,,,G1680;H8615;H4009,"target_lang=both; en_equiv=hope, expectation"
+WT_EN11,meaning_lookup,en,"hope, expectation",,,G1680;H8615;H4009,target_lang=both; hu_equiv=reménység
+WT_HU12,meaning_lookup,hu,bölcsesség,,,H2451;G4678,"target_lang=both; en_equiv=wisdom, prudence"
+WT_EN12,meaning_lookup,en,"wisdom, prudence",,,H2451;G4678,target_lang=both; hu_equiv=bölcsesség
+WT_HU13,meaning_lookup,hu,"dicsőség, fenség",,,H3519;G1391,"target_lang=both; en_equiv=glory, majesty, splendor"
+WT_EN13,meaning_lookup,en,"glory, majesty, splendor",,,H3519;G1391,"target_lang=both; hu_equiv=dicsőség, fenség"
+WT_HU14,meaning_lookup,hu,"szentség, megszentelődés",,,H6944;G38;G42,"target_lang=both; en_equiv=holiness, sanctification"
+WT_EN14,meaning_lookup,en,"holiness, sanctification",,,H6944;G38;G42,"target_lang=both; hu_equiv=szentség, megszentelődés"
+WT_HU15,meaning_lookup,hu,"lélek, szellem",,,H7307;G4151,"target_lang=both; en_equiv=spirit, breath, wind"
+WT_EN15,meaning_lookup,en,"spirit, breath, wind",,,H7307;G4151,"target_lang=both; hu_equiv=lélek, szellem"
+WT_HU16,meaning_lookup,hu,"szív, belső ember",,,H3820;H3824;G2588,"target_lang=both; en_equiv=heart, inner mind"
+WT_EN16,meaning_lookup,en,"heart, inner mind",,,H3820;H3824;G2588,"target_lang=both; hu_equiv=szív, belső ember"
+WT_HU17,meaning_lookup,hu,"élet, élőlény",,,G2222;H2416;H5315,"target_lang=both; en_equiv=life, living soul"
+WT_EN17,meaning_lookup,en,"life, living soul",,,G2222;H2416;H5315,"target_lang=both; hu_equiv=élet, élőlény"
+WT_HU18,meaning_lookup,hu,"halál, elmúlás",,,G2288;H4194,"target_lang=both; en_equiv=death, mortality"
+WT_EN18,meaning_lookup,en,"death, mortality",,,G2288;H4194,"target_lang=both; hu_equiv=halál, elmúlás"
+WT_HU19,meaning_lookup,hu,feltámadás,,,G386;G1454,"target_lang=grc; en_equiv=resurrection, rising from the dead"
+WT_EN19,meaning_lookup,en,"resurrection, rising from the dead",,,G386;G1454,target_lang=grc; hu_equiv=feltámadás
+WT_HU20,meaning_lookup,hu,"keresztség, bemerítés",,,G908;G907,"target_lang=grc; en_equiv=baptism, immersion"
+WT_EN20,meaning_lookup,en,"baptism, immersion",,,G908;G907,"target_lang=grc; hu_equiv=keresztség, bemerítés"
+WT_HU21,meaning_lookup,hu,"evangélium, örömhír",,,G2098;G2097;H1309,"target_lang=both; en_equiv=gospel, good news"
+WT_EN21,meaning_lookup,en,"gospel, good news",,,G2098;G2097;H1309,"target_lang=both; hu_equiv=evangélium, örömhír"
+WT_HU22,meaning_lookup,hu,"apostol, küldött",,,G652;H4397,"target_lang=both; en_equiv=apostle, messenger"
+WT_EN22,meaning_lookup,en,"apostle, messenger",,,G652;H4397,"target_lang=both; hu_equiv=apostol, küldött"
+WT_HU23,meaning_lookup,hu,"próféta, látnok",,,H5030;G4396,"target_lang=both; en_equiv=prophet, seer"
+WT_EN23,meaning_lookup,en,"prophet, seer",,,H5030;G4396,"target_lang=both; hu_equiv=próféta, látnok"
+WT_HU24,meaning_lookup,hu,"főpap, pap",,,H3548;G749;G2409,"target_lang=both; en_equiv=priest, high priest"
+WT_EN24,meaning_lookup,en,"priest, high priest",,,H3548;G749;G2409,"target_lang=both; hu_equiv=főpap, pap"
+WT_HU25,meaning_lookup,hu,"király, uralkodó",,,H4428;G935,"target_lang=both; en_equiv=king, sovereign ruler"
+WT_EN25,meaning_lookup,en,"king, sovereign ruler",,,H4428;G935,"target_lang=both; hu_equiv=király, uralkodó"
+WT_HU26,meaning_lookup,hu,"királyság, Isten országa",,,G932;H4467;H4438,"target_lang=both; en_equiv=kingdom, reign"
+WT_EN26,meaning_lookup,en,"kingdom, reign",,,G932;H4467;H4438,"target_lang=both; hu_equiv=királyság, Isten országa"
+WT_HU27,meaning_lookup,hu,pásztor,,,H7462;G4166,"target_lang=both; en_equiv=shepherd, pastor"
+WT_EN27,meaning_lookup,en,"shepherd, pastor",,,H7462;G4166,target_lang=both; hu_equiv=pásztor
+WT_HU28,meaning_lookup,hu,bárány,,,G721;G286;H3532;H7716,target_lang=both; en_equiv=lamb
+WT_EN28,meaning_lookup,en,lamb,,,G721;G286;H3532;H7716,target_lang=both; hu_equiv=bárány
+WT_HU29,meaning_lookup,hu,"áldozat, égőáldozat",,,H2077;H5930;G2378,"target_lang=both; en_equiv=sacrifice, burnt offering"
+WT_EN29,meaning_lookup,en,"sacrifice, burnt offering",,,H2077;H5930;G2378,"target_lang=both; hu_equiv=áldozat, égőáldozat"
+WT_HU30,meaning_lookup,hu,"templom, szentély",,,H1964;H4908;G2411;G3485,"target_lang=both; en_equiv=temple, sanctuary, tabernacle"
+WT_EN30,meaning_lookup,en,"temple, sanctuary, tabernacle",,,H1964;H4908;G2411;G3485,"target_lang=both; hu_equiv=templom, szentély"
+WT_HU31,meaning_lookup,hu,oltár,,,H4196;G2379,target_lang=both; en_equiv=altar
+WT_EN31,meaning_lookup,en,altar,,,H4196;G2379,target_lang=both; hu_equiv=oltár
+WT_HU32,meaning_lookup,hu,"imádság, könyörgés",,,G4335;H8605;G1162,"target_lang=both; en_equiv=prayer, supplication"
+WT_EN32,meaning_lookup,en,"prayer, supplication",,,G4335;H8605;G1162,"target_lang=both; hu_equiv=imádság, könyörgés"
+WT_HU33,meaning_lookup,hu,"böjt, böjtölés",,,H6685;G3521;G3522,"target_lang=both; en_equiv=fasting, fast"
+WT_EN33,meaning_lookup,en,"fasting, fast",,,H6685;G3521;G3522,"target_lang=both; hu_equiv=böjt, böjtölés"
+WT_HU34,meaning_lookup,hu,"megtérés, bűnbánat",,,G3341;G3340;H7725,"target_lang=both; en_equiv=repentance, turning back"
+WT_EN34,meaning_lookup,en,"repentance, turning back",,,G3341;G3340;H7725,"target_lang=both; hu_equiv=megtérés, bűnbánat"
+WT_HU35,meaning_lookup,hu,"üdvösség, szabadítás",,,G4991;H3444;H8668,"target_lang=both; en_equiv=salvation, deliverance"
+WT_EN35,meaning_lookup,en,"salvation, deliverance",,,G4991;H3444;H8668,"target_lang=both; hu_equiv=üdvösség, szabadítás"
+WT_HU36,meaning_lookup,hu,"megváltó, kiváltó",,,H1350;G3083;G629,"target_lang=both; en_equiv=redeemer, kinsman-redeemer, ransom"
+WT_EN36,meaning_lookup,en,"redeemer, kinsman-redeemer, ransom",,,H1350;G3083;G629,"target_lang=both; hu_equiv=megváltó, kiváltó"
+WT_HU37,meaning_lookup,hu,"kereszt, megfeszítés",,,G4716;G4717,"target_lang=grc; en_equiv=cross, crucifixion"
+WT_EN37,meaning_lookup,en,"cross, crucifixion",,,G4716;G4717,"target_lang=grc; hu_equiv=kereszt, megfeszítés"
+WT_HU38,meaning_lookup,hu,vér,,,H1818;G129,target_lang=both; en_equiv=blood
+WT_EN38,meaning_lookup,en,blood,,,H1818;G129,target_lang=both; hu_equiv=vér
+WT_HU39,meaning_lookup,hu,"világosság, fény",,,H216;G5457,"target_lang=both; en_equiv=light, illumination"
+WT_EN39,meaning_lookup,en,"light, illumination",,,H216;G5457,"target_lang=both; hu_equiv=világosság, fény"
+WT_HU40,meaning_lookup,hu,"sötétség, homály",,,H2822;G4655;G4653,"target_lang=both; en_equiv=darkness, gloom"
+WT_EN40,meaning_lookup,en,"darkness, gloom",,,H2822;G4655;G4653,"target_lang=both; hu_equiv=sötétség, homály"
+WT_HU41,meaning_lookup,hu,"igazság, valóság",,,G225;H571,"target_lang=both; en_equiv=truth, faithfulness"
+WT_EN41,meaning_lookup,en,"truth, faithfulness",,,G225;H571,"target_lang=both; hu_equiv=igazság, valóság"
+WT_HU42,meaning_lookup,hu,"hazugság, csalás",,,G5579;H8267;H4820,"target_lang=both; en_equiv=lie, falsehood, deceit"
+WT_EN42,meaning_lookup,en,"lie, falsehood, deceit",,,G5579;H8267;H4820,"target_lang=both; hu_equiv=hazugság, csalás"
+WT_HU43,meaning_lookup,hu,"büszkeség, kevélység",,,H1347;H1346;G5243,"target_lang=both; en_equiv=pride, arrogance, haughtiness"
+WT_EN43,meaning_lookup,en,"pride, arrogance, haughtiness",,,H1347;H1346;G5243,"target_lang=both; hu_equiv=büszkeség, kevélység"
+WT_HU44,meaning_lookup,hu,"alázat, szelídség",,,G5012;G4236;H6038;H6035,"target_lang=both; en_equiv=humility, meekness, gentleness"
+WT_EN44,meaning_lookup,en,"humility, meekness, gentleness",,,G5012;G4236;H6038;H6035,"target_lang=both; hu_equiv=alázat, szelídség"
+WT_HU45,meaning_lookup,hu,"harag, felindulás",,,H639;H2534;G3709;G2372,"target_lang=both; en_equiv=wrath, anger, indignation"
+WT_EN45,meaning_lookup,en,"wrath, anger, indignation",,,H639;H2534;G3709;G2372,"target_lang=both; hu_equiv=harag, felindulás"
+WT_HU46,meaning_lookup,hu,"félelem, istenfélelem",,,H3374;H6343;G5401,"target_lang=both; en_equiv=fear, reverence, terror"
+WT_EN46,meaning_lookup,en,"fear, reverence, terror",,,H3374;H6343;G5401,"target_lang=both; hu_equiv=félelem, istenfélelem"
+WT_HU47,meaning_lookup,hu,"öröm, vigasság",,,G5479;H8057;H1524,"target_lang=both; en_equiv=joy, gladness, rejoicing"
+WT_EN47,meaning_lookup,en,"joy, gladness, rejoicing",,,G5479;H8057;H1524,"target_lang=both; hu_equiv=öröm, vigasság"
+WT_HU48,meaning_lookup,hu,"türelem, állhatatosság",,,G5281;G3115,"target_lang=grc; en_equiv=patience, endurance, steadfastness"
+WT_EN48,meaning_lookup,en,"patience, endurance, steadfastness",,,G5281;G3115,"target_lang=grc; hu_equiv=türelem, állhatatosság"
+WT_HU49,meaning_lookup,hu,"angyal, hírnök",,,G32;H4397,"target_lang=both; en_equiv=angel, heavenly messenger"
+WT_EN49,meaning_lookup,en,"angel, heavenly messenger",,,G32;H4397,"target_lang=both; hu_equiv=angyal, hírnök"
+WT_HU50,meaning_lookup,hu,"örök, örökkévalóság",,,H5769;G166;G165,"target_lang=both; en_equiv=eternal, everlasting, forever"
+WT_EN50,meaning_lookup,en,"eternal, everlasting, forever",,,H5769;G166;G165,"target_lang=both; hu_equiv=örök, örökkévalóság"

@@ -1,0 +1,35 @@
+#cloud-config
+package_update: false
+package_upgrade: false
+
+write_files:
+  - path: /root/boot_embed.sh
+    permissions: "0755"
+    content: |
+      #!/usr/bin/env bash
+      set -euo pipefail
+      exec > >(tee -a /var/log/bible-sermons.log) 2>&1
+      echo "[$(date -Is)] cloud-init setup on $(hostname)"
+      mkdir -p /data/in /data/out
+      if ! command -v uv >/dev/null 2>&1; then
+        curl -LsSf https://astral.sh/uv/install.sh | env UV_INSTALL_DIR=/usr/local/bin sh
+      fi
+      if ! command -v rsync >/dev/null 2>&1; then
+        apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq rsync
+      fi
+      /usr/local/bin/uv venv /opt/venv --python /usr/bin/python3 || /usr/local/bin/uv venv /opt/venv
+      /usr/local/bin/uv pip install --python /opt/venv/bin/python \
+        --extra-index-url https://download.pytorch.org/whl/cu124 \
+        torch "transformers>=4.44" numpy hf_transfer
+      /opt/venv/bin/python -c "import torch; assert torch.cuda.is_available(), 'CUDA is not available!'; print(torch.cuda.get_device_name(0))"
+      echo "[$(date -Is)] environment ready, waiting for /data/in/READY"
+      until [ -f /data/in/READY ]; do sleep 2; done
+      export HF_HUB_ENABLE_HF_TRANSFER=1 TOKENIZERS_PARALLELISM=false
+      if /opt/venv/bin/python /data/in/embed_sermons.py --in /data/in/embed_in.jsonl.gz --out-dir /data/out 2>&1 | tee /data/out/run.log; then
+        echo "[$(date -Is)] job finished"
+      else
+        echo "[$(date -Is)] job FAILED" | tee /data/out/FAILED
+      fi
+
+runcmd:
+  - [ bash, -c, "nohup /root/boot_embed.sh >/dev/null 2>&1 &" ]

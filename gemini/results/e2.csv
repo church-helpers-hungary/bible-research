@@ -1,0 +1,8 @@
+direction,query_lang,corpus_lang,model,n_topics,recall_at_20,recall_at_20_capped,hit_rate_at_20,mean_hits_at_20
+en->en,en,en,M1,50,0.0865,0.2436,0.78,4.86
+en->en,en,en,M2,50,0.0259,0.095,0.4,1.9
+en->en,en,en,M4,50,0.0833,0.2406,0.8,4.8
+hu->hu,hu,hu,M1,50,0.0538,0.1547,0.74,3.08
+hu->hu,hu,hu,M4,50,0.0633,0.1815,0.74,3.62
+hu->en,hu,en,M1,50,0.0405,0.1067,0.56,2.12
+hu->en,hu,en,M4,50,0.0394,0.0975,0.58,1.94

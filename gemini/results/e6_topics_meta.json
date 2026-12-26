@@ -1,0 +1,37 @@
+{
+  "seed": 42,
+  "n_boot": 1000,
+  "rrf_k": 60,
+  "top_n": 20,
+  "max_per_pericope": 3,
+  "n_topics": 50,
+  "expected_per_topic": {
+    "min": 16,
+    "max": 118,
+    "median": 58
+  },
+  "primary_metric": "CappedRecall@20 = hits / min(len(expected), 20)",
+  "baseline": "M1 verse_only on the same topics",
+  "models": [
+    "M1",
+    "M4",
+    "M5",
+    "M6 (2560d)",
+    "M6 (1536d)",
+    "M6 (1024d)",
+    "M7"
+  ],
+  "variants": [
+    "verse_only",
+    "window_only",
+    "pericope_only",
+    "pericope_noheading",
+    "verse_window_rrf",
+    "verse_pericope_rrf",
+    "all_three_rrf",
+    "all_three_weighted_rrf",
+    "all_three_weighted_tuned"
+  ],
+  "rows": 189,
+  "elapsed_sec": 31.5
+}

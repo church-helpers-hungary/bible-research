@@ -1,0 +1,43 @@
+{
+  "translations": {
+    "kjv": {
+      "words": 791690,
+      "neural": 649460,
+      "statistical": 399514,
+      "same_strong": 424879
+    },
+    "rk2011": {
+      "words": 553594,
+      "neural": 458756,
+      "statistical": 343141,
+      "same_strong": 329723
+    },
+    "karoli1908": {
+      "words": 596937,
+      "neural": 461009,
+      "statistical": 349294,
+      "same_strong": 336815
+    }
+  },
+  "statistical_vs_bsb_gold_content_words": {
+    "0.3": {
+      "precision": 0.861,
+      "recall": 0.4164
+    },
+    "0.5": {
+      "precision": 0.9185,
+      "recall": 0.3872
+    },
+    "0.8": {
+      "precision": 0.9584,
+      "recall": 0.3056
+    }
+  },
+  "encoder": {
+    "model": "sentence-transformers/LaBSE",
+    "layer": 8,
+    "agreement": 0.8962,
+    "words": 11580
+  },
+  "elapsed_seconds": 153.7
+}

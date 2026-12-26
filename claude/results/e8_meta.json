@@ -1,0 +1,60 @@
+{
+  "seed": 42,
+  "n_queries": 1000,
+  "k": 10,
+  "rrf_k": 60,
+  "n_bootstrap": 1000,
+  "min_votes": 5,
+  "corpora": {
+    "Hebrew OT (WLC)": {
+      "index_slugs": [
+        "wlc"
+      ],
+      "n_candidate_queries": 12730,
+      "n_queries": 1000,
+      "index_verses": 23213,
+      "mean_targets_per_query": 5.627
+    },
+    "Greek NT (SBLGNT)": {
+      "index_slugs": [
+        "sblgnt"
+      ],
+      "n_candidate_queries": 6297,
+      "n_queries": 1000,
+      "index_verses": 7911,
+      "mean_targets_per_query": 11.299
+    },
+    "Greek NT+LXX (SBLGNT+Swete)": {
+      "index_slugs": [
+        "sblgnt",
+        "lxx-swete"
+      ],
+      "n_candidate_queries": 6600,
+      "n_queries": 1000,
+      "index_verses": 30602,
+      "mean_targets_per_query": 13.194
+    }
+  },
+  "thematic": {
+    "n": 30,
+    "hitrate10": {
+      "L_hit10": 0.0,
+      "neural_hit10": 0.0667,
+      "m1_hit10": 0.0333,
+      "fused_hit10": 0.0333,
+      "neural_pericope_hit10": 0.1
+    }
+  },
+  "lxx_quotations": {
+    "sphilberta_top10": 5,
+    "bge_m3_top10": 5,
+    "n": 5
+  },
+  "elapsed_sec": 68.7,
+  "chunk_file_per_model": {
+    "L": "xlmr",
+    "bge-m3": "xlmr",
+    "sphilberta": "sphilberta",
+    "berel-3.0": "berel"
+  }
+}

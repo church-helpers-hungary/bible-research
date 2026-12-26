@@ -1,0 +1,371 @@
+# Curated named passages (vectorizer step V0). One per line:
+#   id | Hungarian names; ... | English names; ... | ranges; ...
+# Range forms (OSIS book codes, English/OSIS verse numbering as in the database):
+#   Matt.5-7 (whole chapters) · 1Cor.13 (whole chapter) · Matt.5.3-5.12 · Matt.7.12 (one verse)
+# Written by Claude from well-known names; ranges are checked by build_named_passages.py and
+# REVIEWED BY ARON before use. Lines starting with # are ignored.
+
+# --- Genesis ---
+creation | A teremtés; A világ teremtése; Teremtéstörténet | Creation; The creation of the world | Gen.1.1-2.3
+eden | Az Édenkert; Ádám és Éva az Édenben | The Garden of Eden; Adam and Eve | Gen.2.4-2.25
+fall | A bűneset; Az első bűn; A kígyó és Éva | The Fall; The first sin | Gen.3
+cain-abel | Kain és Ábel; Az első gyilkosság | Cain and Abel | Gen.4.1-4.16
+flood | Az özönvíz; Nóé bárkája | The Flood; Noah's ark | Gen.6.5-9.17
+rainbow | A szivárvány; Isten szövetsége Nóéval | The rainbow; God's covenant with Noah | Gen.9.8-9.17
+babel | Bábel tornya; A nyelvek összezavarása | The Tower of Babel | Gen.11.1-11.9
+abraham-call | Ábrahám elhívása; Abrám elhívása | The call of Abraham | Gen.12.1-12.9
+abraham-covenant | Isten szövetsége Ábrahámmal | God's covenant with Abraham | Gen.15; Gen.17.1-17.14
+sodom | Sodoma és Gomora pusztulása; Lót felesége | The destruction of Sodom and Gomorrah | Gen.18.16-19.29
+isaac-sacrifice | Izsák feláldozása; Ábrahám próbatétele | The binding of Isaac; Abraham tested | Gen.22.1-22.19
+birthright | Ézsau eladja elsőszülöttségi jogát; Egy tál lencse | Esau sells his birthright | Gen.25.27-25.34
+jacob-blessing-stolen | Jákób megszerzi az atyai áldást | Jacob takes Esau's blessing | Gen.27.1-27.40
+jacobs-ladder | Jákób létrája; Jákób álma Bételben | Jacob's ladder; Jacob's dream at Bethel | Gen.28.10-28.22
+jacob-wrestles | Jákób tusakodása; Jákób küzdelme az angyallal | Jacob wrestles with God | Gen.32.22-32.32
+joseph-dreams | József álmai; József tarka ruhája | Joseph's dreams; The coat of many colours | Gen.37.1-37.11
+joseph-sold | Józsefet eladják testvérei | Joseph sold by his brothers | Gen.37.12-37.36
+potiphar | József és Potifár felesége | Joseph and Potiphar's wife | Gen.39
+pharaoh-dreams | A fáraó álmai; Hét bő és hét szűk esztendő | Pharaoh's dreams; Seven years of plenty and famine | Gen.41.1-41.40
+joseph-reveals | József felfedi magát testvéreinek | Joseph makes himself known to his brothers | Gen.45.1-45.15
+jacob-blesses-sons | Jákób áldása; Jákób megáldja fiait | Jacob blesses his sons | Gen.49.1-49.28
+
+# --- Exodus to Deuteronomy ---
+moses-birth | Mózes születése; Mózes a gyékénykosárban | The birth of Moses; Moses in the basket | Exod.2.1-2.10
+burning-bush | Az égő csipkebokor; Mózes elhívása | The burning bush; The call of Moses | Exod.3.1-4.17
+plagues | A tíz csapás; Az egyiptomi csapások | The ten plagues of Egypt | Exod.7.14-12.30
+passover | A páska szereztetése; Az első páska; A páskabárány | The first Passover | Exod.12.1-12.28
+red-sea | Átkelés a Vörös-tengeren; Átkelés a Sás-tengeren | Crossing the Red Sea | Exod.14
+song-of-the-sea | Mózes éneke a tengernél; Mirjám éneke | The Song of the Sea; The song of Moses and Miriam | Exod.15.1-15.21
+manna | A manna és a fürjek; Mennyei kenyér | Manna and quail | Exod.16
+water-from-rock | Víz a sziklából; Massza és Meríba | Water from the rock | Exod.17.1-17.7; Num.20.1-20.13
+ten-commandments | Tízparancsolat; Tíz parancsolat; A tíz ige; A két kőtábla | The Ten Commandments; The Decalogue | Exod.20.1-20.17; Deut.5.6-5.21
+golden-calf | Az aranyborjú | The golden calf | Exod.32
+day-of-atonement | Az engesztelés napja | The Day of Atonement | Lev.16
+jubilee | Az örömünnep éve; A jubileumi év | The Year of Jubilee | Lev.25.8-25.55
+aaronic-blessing | Az ároni áldás; A papi áldás | The Aaronic blessing; The priestly blessing | Num.6.22-6.27
+twelve-spies | A tizenkét kém; Kánaán kikémlelése | The twelve spies | Num.13-14
+bronze-serpent | A rézkígyó | The bronze serpent | Num.21.4-21.9
+balaam-donkey | Bálám szamara | Balaam's donkey | Num.22.21-22.35
+shema | Halld, Izráel; A Sema; A főparancsolat | The Shema; Hear, O Israel | Deut.6.4-6.9
+blessings-curses | Áldás és átok | Blessings and curses | Deut.28
+song-of-moses | Mózes búcsúéneke | The Song of Moses | Deut.32.1-32.43
+moses-death | Mózes halála | The death of Moses | Deut.34
+
+# --- Joshua to Esther ---
+rahab | Ráháb és a kémek | Rahab and the spies | Josh.2
+jordan-crossing | Átkelés a Jordánon | Crossing the Jordan | Josh.3-4
+jericho | Jerikó elfoglalása; Jerikó falainak leomlása | The fall of Jericho | Josh.6
+sun-stands-still | Megáll a nap Gibeónban; Józsué megállítja a napot | The sun stands still | Josh.10.1-10.15
+joshua-farewell | Józsué búcsúbeszéde; Én és az én házam az Úrnak szolgálunk | Joshua's farewell; As for me and my house | Josh.24.1-24.28
+deborah | Debóra és Bárák; Debóra éneke | Deborah and Barak; The Song of Deborah | Judg.4-5
+gideon-fleece | Gedeon gyapja; Gedeon jelet kér | Gideon's fleece | Judg.6.36-6.40
+gideon-300 | Gedeon háromszáz embere; Gedeon győzelme a midjániak felett | Gideon's three hundred | Judg.7
+jephthah | Jefte fogadalma | Jephthah's vow | Judg.11.29-11.40
+samson-delilah | Sámson és Delila | Samson and Delilah | Judg.16.4-16.22
+samson-death | Sámson halála | The death of Samson | Judg.16.23-16.31
+ruth-naomi | Ruth és Naomi; Ruth hűsége; Néped az én népem | Ruth and Naomi; Where you go I will go | Ruth.1
+hannah-song | Anna hálaéneke; Anna imádsága | Hannah's song; Hannah's prayer | 1Sam.2.1-2.10
+samuel-call | Sámuel elhívása; Szólj, Uram, mert hallja a te szolgád | The call of Samuel | 1Sam.3
+david-anointed | Dávid felkenése | David anointed king | 1Sam.16.1-16.13
+david-goliath | Dávid és Góliát | David and Goliath | 1Sam.17
+david-jonathan | Dávid és Jónátán barátsága | David and Jonathan | 1Sam.18.1-18.4; 1Sam.20
+david-spares-saul | Dávid megkíméli Saul életét | David spares Saul | 1Sam.24; 1Sam.26
+endor | Az éndóri halottidéző asszony | The witch of Endor | 1Sam.28.3-28.25
+david-lament | Dávid gyászéneke Saul és Jónátán felett | David's lament for Saul and Jonathan | 2Sam.1.17-1.27
+nathan-promise | Nátán próféciája; Isten ígérete Dávidnak; A dávidi szövetség | God's covenant with David; Nathan's prophecy | 2Sam.7.1-7.17
+david-bathsheba | Dávid és Betsabé; Dávid bűne | David and Bathsheba | 2Sam.11
+nathan-parable | Nátán példázata; A szegény ember báránya; Te vagy az az ember | Nathan's parable; You are the man | 2Sam.12.1-12.15
+absalom | Absolon lázadása | Absalom's rebellion | 2Sam.15-18
+solomon-wisdom | Salamon bölcsességet kér | Solomon asks for wisdom | 1Kgs.3.1-3.15
+solomon-judgment | Salamon ítélete; A salamoni ítélet; A két anya | The judgment of Solomon | 1Kgs.3.16-3.28
+temple-prayer | Salamon templomszentelési imája | Solomon's prayer of dedication | 1Kgs.8.22-8.53
+queen-of-sheba | Sába királynője | The Queen of Sheba | 1Kgs.10.1-10.13
+kingdom-divided | Az ország kettészakadása | The kingdom divided | 1Kgs.12.1-12.24
+zarephath | Illés a Kerít-pataknál; A sareptai özvegy | Elijah fed by ravens; The widow of Zarephath | 1Kgs.17
+carmel | Illés a Karmel-hegyen; Illés és a Baal prófétái | Elijah on Mount Carmel | 1Kgs.18.20-18.40
+elijah-horeb | Illés a Hóreben; A halk és szelíd hang | Elijah at Horeb; The still small voice | 1Kgs.19.1-19.18
+naboth | Nábót szőlője | Naboth's vineyard | 1Kgs.21
+elijah-taken | Illés elragadtatása; A tüzes szekér | Elijah taken up to heaven; The chariot of fire | 2Kgs.2.1-2.18
+naaman | Naamán meggyógyítása | Naaman healed of leprosy | 2Kgs.5
+sennacherib | Jeruzsálem megszabadul Szanhéribtől; Ezékiás imádsága | Jerusalem delivered from Sennacherib | 2Kgs.18.13-19.37
+josiah | Jósiás reformja; A törvénykönyv megtalálása | Josiah's reform; The book of the law found | 2Kgs.22.1-23.30
+jerusalem-falls | Jeruzsálem pusztulása; A babiloni fogság kezdete | The fall of Jerusalem; The exile to Babylon | 2Kgs.25
+cyrus | Círus rendelete; Hazatérés a fogságból | The decree of Cyrus | Ezra.1
+nehemiah-wall | Jeruzsálem falainak újjáépítése | Nehemiah rebuilds the wall | Neh.2.11-6.19
+ezra-reads-law | Ezsdrás felolvassa a törvényt | Ezra reads the law | Neh.8
+esther | Eszter közbenjár népéért; Ki tudja, nem éppen ilyen időért | Esther intercedes; For such a time as this | Esth.4
+
+# --- Job, Psalms, wisdom ---
+job-trials | Jób megpróbáltatása; Az Úr adta, az Úr vette el | The testing of Job | Job.1-2
+job-redeemer | Tudom, hogy az én megváltóm él | I know that my Redeemer lives | Job.19.23-19.27
+job-whirlwind | Az Úr válasza a viharból | The Lord answers Job out of the whirlwind | Job.38-41
+ps1 | A két út; Boldog ember, aki nem jár a bűnösök tanácsa szerint | The two ways; Blessed is the man | Ps.1
+ps2 | Az Úr felkentje; Miért háborognak a népek | The Lord's anointed | Ps.2
+ps8 | Mily felséges a te neved; Micsoda az ember | How majestic is your name | Ps.8
+ps19 | Az egek hirdetik Isten dicsőségét | The heavens declare the glory of God | Ps.19
+ps22 | Én Istenem, miért hagytál el engem | My God, why have you forsaken me | Ps.22
+ps23 | Az Úr az én pásztorom; A jó pásztor zsoltára; 23. zsoltár | The Lord is my shepherd; Psalm 23 | Ps.23
+ps24 | Emeljétek fel fejeteket, ti kapuk; A dicsőség királya | The King of glory | Ps.24
+ps27 | Az Úr az én világosságom és üdvösségem | The Lord is my light and my salvation | Ps.27
+ps32 | Boldog, akinek bűne megbocsáttatott | Blessed is the one whose sin is forgiven | Ps.32
+ps42 | Mint a szarvas kívánkozik a folyóvizekhez | As the deer pants for water | Ps.42
+ps46 | Isten a mi oltalmunk és erősségünk; Erős vár a mi Istenünk | God is our refuge and strength; A mighty fortress | Ps.46
+ps51 | Dávid bűnbánati zsoltára; Könyörülj rajtam, Istenem; Tiszta szívet teremts bennem | David's psalm of repentance; Create in me a clean heart | Ps.51
+ps84 | Mily kedvesek a te hajlékaid | How lovely is your dwelling place | Ps.84
+ps90 | Mózes imádsága; Uram, te voltál hajlékunk | The prayer of Moses; Lord, you have been our dwelling place | Ps.90
+ps91 | A Felséges oltalmában; Aki a Felséges rejtekében lakik | In the shelter of the Most High | Ps.91
+ps100 | Ujjongjatok az Úrnak | Make a joyful noise to the Lord | Ps.100
+ps103 | Áldjad, lelkem, az Urat | Bless the Lord, O my soul | Ps.103
+ps110 | Ülj az én jobbomra; Pap Melkisédek rendje szerint | Sit at my right hand; A priest for ever after the order of Melchizedek | Ps.110
+ps119 | Az Úr törvényének dicsérete; A leghosszabb zsoltár | In praise of God's law; The longest psalm | Ps.119
+pilgrim-songs | Zarándokénekek; Grádicsok éneke | The Songs of Ascents | Ps.120-134
+ps121 | Szemeimet a hegyekre emelem; Honnan jön segítségem | I lift up my eyes to the hills | Ps.121
+ps127 | Ha az Úr nem építi a házat | Unless the Lord builds the house | Ps.127
+ps130 | A mélységből kiáltok hozzád, Uram | Out of the depths | Ps.130
+ps133 | Mily szép és gyönyörűséges, ha a testvérek egyetértésben élnek | How good it is when brothers dwell in unity | Ps.133
+ps136 | Mert örökké tart szeretete | His love endures for ever | Ps.136
+ps137 | Babilon folyóvizei mellett | By the rivers of Babylon | Ps.137
+ps139 | Uram, te megvizsgálsz és ismersz engem | Lord, you have searched me and known me | Ps.139
+ps150 | Dicsérjétek az Urat; Minden lélek dicsérje az Urat | Praise the Lord; Let everything that has breath praise the Lord | Ps.150
+trust-in-lord | Bízzál az Úrban teljes szívedből | Trust in the Lord with all your heart | Prov.3.5-3.6
+wisdom-calls | A bölcsesség szava; A bölcsesség hívása | Wisdom's call | Prov.8
+worthy-woman | A derék asszony dicsérete | The woman of noble character; The Proverbs 31 woman | Prov.31.10-31.31
+vanity | Minden hiábavalóság; Hiábavalóságok hiábavalósága | All is vanity | Eccl.1.1-1.11
+time-for-everything | Mindennek megvan az ideje; Mindennek rendelt ideje van | A time for everything | Eccl.3.1-3.8
+remember-creator | Gondolj Teremtődre ifjúságod idején | Remember your Creator in the days of your youth | Eccl.12.1-12.8
+love-strong-as-death | Erős a szerelem, mint a halál | Love is as strong as death | Song.8.6-8.7
+
+# --- Prophets ---
+isaiah-call | Ézsaiás elhívása; Szent, szent, szent a Seregek Ura | The call of Isaiah; Holy, holy, holy | Isa.6
+swords-ploughshares | Kardokból kapák; A népek zarándoklása a Sionra | Swords into ploughshares | Isa.2.1-2.5; Mic.4.1-4.5
+immanuel | Az Immánuel-jövendölés; A szűz fogan | The sign of Immanuel | Isa.7.10-7.17
+child-is-born | Gyermek születik nekünk; A békesség fejedelme; A nép, amely sötétségben jár | For to us a child is born; The Prince of Peace | Isa.9.1-9.7
+jesse-branch | Vessző sarjad Isai törzsökéről; A Messiás békeországa | The branch from Jesse; The peaceable kingdom | Isa.11.1-11.10
+comfort-my-people | Vigasztaljátok népemet | Comfort, comfort my people | Isa.40.1-40.11
+eagles-wings | Szárnyra kelnek, mint a sasok; Akik az Úrban bíznak, erejük megújul | They shall mount up with wings like eagles | Isa.40.27-40.31
+servant-songs | Az Úr szolgájáról szóló énekek; Ebed-Jahve énekek | The Servant Songs | Isa.42.1-42.9; Isa.49.1-49.7; Isa.50.4-50.11; Isa.52.13-53.12
+suffering-servant | A szenvedő szolga; Az Úr szenvedő szolgája; Fájdalmak férfia | The Suffering Servant; Man of sorrows | Isa.52.13-53.12
+come-thirsty | Ti szomjazók mind, jöjjetek a vízhez | Come, all you who are thirsty | Isa.55
+year-of-favour | Az Úr kegyelmének esztendeje; Az Úr lelke nyugszik rajtam | The year of the Lord's favour; The Spirit of the Lord is upon me | Isa.61.1-61.3
+new-heavens-isaiah | Új eget és új földet teremtek | New heavens and a new earth | Isa.65.17-65.25
+jeremiah-call | Jeremiás elhívása | The call of Jeremiah | Jer.1.4-1.19
+potter | A fazekas háza; A fazekas és az agyag | The potter's house | Jer.18.1-18.12
+letter-to-exiles | Jeremiás levele a foglyoknak; Békességet és nem romlást tervezek | Jeremiah's letter to the exiles; Plans to prosper you | Jer.29.1-29.14
+new-covenant | Az új szövetség ígérete | The new covenant | Jer.31.31-31.34
+mercies-new | Az Úr irgalma minden reggel megújul; Nagy a te hűséged | His mercies are new every morning; Great is your faithfulness | Lam.3.22-3.33
+ezekiel-vision | Ezékiel látomása az Úr dicsőségéről; A négy élőlény és a kerekek | Ezekiel's vision of God's glory | Ezek.1
+shepherds-of-israel | Izráel pásztorai; Az Úr a jó pásztor | The shepherds of Israel | Ezek.34
+new-heart | Új szívet és új lelket adok | A new heart and a new spirit | Ezek.36.22-36.32
+dry-bones | A száraz csontok völgye; A csontok megelevenedése | The valley of dry bones | Ezek.37.1-37.14
+daniel-court | Dániel a babiloni udvarban | Daniel at the court of Babylon | Dan.1
+statue-dream | Nebukadneccar álma; A nagy szobor | Nebuchadnezzar's dream; The great statue | Dan.2
+fiery-furnace | A tüzes kemence; Sadrak, Mésak és Abéd-Negó | The fiery furnace; Shadrach, Meshach and Abednego | Dan.3
+writing-on-wall | Bélsaccar lakomája; Írás a falon; Mené, tekél | Belshazzar's feast; The writing on the wall | Dan.5
+lions-den | Dániel az oroszlánok vermében | Daniel in the lions' den | Dan.6
+four-beasts | A négy vadállat; Az Emberfia látomása | The four beasts; The Son of Man | Dan.7
+seventy-weeks | A hetven hét | The seventy weeks | Dan.9.20-9.27
+hosea-gomer | Hóseás házassága; Hóseás és Gómer | Hosea and Gomer | Hos.1-3
+spirit-poured | A Lélek kitöltésének ígérete; Kitöltöm lelkemet minden emberre | I will pour out my Spirit | Joel.2.28-2.32
+justice-roll | Áradjon a törvény, mint a víz | Let justice roll down like waters | Amos.5.21-5.24
+jonah-fish | Jónás és a nagy hal; Jónás a hal gyomrában | Jonah and the great fish | Jonah.1-2
+jonah-nineveh | Jónás Ninivében; Ninive megtérése | Jonah in Nineveh | Jonah.3-4
+bethlehem-prophecy | Betlehemből származik az uralkodó | The ruler from Bethlehem | Mic.5.2-5.5
+what-lord-requires | Mit kíván tőled az Úr | What does the Lord require of you | Mic.6.6-6.8
+righteous-by-faith | Az igaz ember hite által él | The righteous shall live by faith | Hab.2.1-2.4
+fig-tree-no-blossom | Ha a fügefa nem virágzik; Habakuk imádsága | Though the fig tree does not blossom | Hab.3.17-3.19
+king-on-donkey | Királyod érkezik szamárháton | Your king comes riding on a donkey | Zech.9.9-9.10
+tithe | A tized; Meglopja-e az ember Istent | Tithes; Will a man rob God | Mal.3.6-3.12
+sun-of-righteousness | Az igazság napja; Illés eljövetele | The sun of righteousness; Elijah will come | Mal.4
+
+# --- Gospels: birth and early ministry ---
+genealogy | Jézus nemzetségtáblázata; Jézus családfája | The genealogy of Jesus | Matt.1.1-1.17; Luke.3.23-3.38
+annunciation | Az angyali üdvözlet; Jézus születésének ígérete | The Annunciation | Luke.1.26-1.38
+magnificat | Mária éneke; Magnificat | Mary's song; The Magnificat | Luke.1.46-1.55
+benedictus | Zakariás éneke; Benedictus | Zechariah's song; The Benedictus | Luke.1.67-1.79
+nativity | Jézus születése; A karácsonyi történet | The birth of Jesus; The Christmas story | Luke.2.1-2.20; Matt.1.18-1.25
+shepherds | A betlehemi pásztorok; Az angyalok éneke | The shepherds and the angels | Luke.2.8-2.20
+simeon | Simeon éneke; Jézus bemutatása a templomban; Simeon és Anna | Simeon's song; The presentation in the temple | Luke.2.22-2.40
+magi | A napkeleti bölcsek; A háromkirályok | The wise men; The Magi | Matt.2.1-2.12
+flight-to-egypt | Menekülés Egyiptomba; A betlehemi gyermekgyilkosság | The flight to Egypt; The massacre of the innocents | Matt.2.13-2.23
+boy-jesus | A tizenkét éves Jézus a templomban | The boy Jesus in the temple | Luke.2.41-2.52
+john-baptist | Keresztelő János fellépése; Keresztelő János prédikálása | John the Baptist prepares the way | Matt.3.1-3.12; Mark.1.1-1.8; Luke.3.1-3.20
+baptism | Jézus megkeresztelése; Jézus megkeresztelkedése | The baptism of Jesus | Matt.3.13-3.17; Mark.1.9-1.11; Luke.3.21-3.22
+temptation | Jézus megkísértése; Megkísértés a pusztában | The temptation of Jesus | Matt.4.1-4.11; Mark.1.12-1.13; Luke.4.1-4.13
+prologue | János evangéliumának prológusa; Kezdetben volt az Ige; Az Ige testté lett | The prologue of John; In the beginning was the Word | John.1.1-1.18
+first-disciples | Az első tanítványok elhívása; Emberhalászok; A csodálatos halfogás | The calling of the first disciples; Fishers of men | Matt.4.18-4.22; Mark.1.16-1.20; Luke.5.1-5.11
+cana | A kánai menyegző; A víz borrá változtatása | The wedding at Cana; Water into wine | John.2.1-2.11
+temple-cleansing | A templom megtisztítása; Jézus kiűzi a kereskedőket | The cleansing of the temple | John.2.13-2.22; Matt.21.12-21.17; Mark.11.15-11.19; Luke.19.45-19.48
+nicodemus | Jézus és Nikodémus; Az újjászületés | Jesus and Nicodemus; Born again | John.3.1-3.21
+john-3-16 | Úgy szerette Isten a világot | For God so loved the world | John.3.16
+samaritan-woman | A samáriai asszony; Jézus Jákób kútjánál | The Samaritan woman at the well | John.4.1-4.42
+nazareth | Jézus Názáretben; Jézus a názáreti zsinagógában | Jesus rejected at Nazareth | Luke.4.16-4.30
+
+# --- Gospels: teaching ---
+sermon-on-mount | A Hegyi beszéd; Jézus hegyi beszéde; Hegyi beszéd | The Sermon on the Mount | Matt.5-7
+beatitudes | A boldogmondások; Boldogok a lelki szegények | The Beatitudes | Matt.5.3-5.12; Luke.6.20-6.23
+salt-light | A föld sója és a világ világossága | Salt and light | Matt.5.13-5.16
+love-enemies | Az ellenség szeretete; Szeressétek ellenségeiteket | Love your enemies | Matt.5.43-5.48; Luke.6.27-6.36
+lords-prayer | A Miatyánk; Miatyánk; Mi Atyánk; Az Úr imádsága; Az Úri ima | The Lord's Prayer; Our Father | Matt.6.9-6.13; Luke.11.2-11.4
+do-not-worry | Ne aggódjatok; Az aggodalmaskodásról; A mező liliomai | Do not worry; The lilies of the field | Matt.6.25-6.34; Luke.12.22-12.34
+golden-rule | Az aranyszabály | The Golden Rule | Matt.7.12; Luke.6.31
+narrow-gate | A szoros kapu; A keskeny út | The narrow gate | Matt.7.13-7.14
+house-on-rock | A sziklára épített ház; A bölcs és a bolond építő | The house on the rock; The wise and foolish builders | Matt.7.24-7.27; Luke.6.46-6.49
+sermon-on-plain | A mezei beszéd; A síksági beszéd | The Sermon on the Plain | Luke.6.17-6.49
+come-to-me | Jöjjetek énhozzám mindnyájan, akik megfáradtatok; Az én igám boldogító | Come to me, all who are weary; My yoke is easy | Matt.11.25-11.30
+sending-twelve | A tizenkét tanítvány kiküldése | The sending of the Twelve | Matt.10; Mark.6.7-6.13; Luke.9.1-9.6
+greatest-commandment | A nagy parancsolat; A legfőbb parancsolat; A szeretet kettős parancsa | The greatest commandment | Matt.22.34-22.40; Mark.12.28-12.34
+tribute-caesar | Az adópénz; Adjátok meg a császárnak, ami a császáré | Paying taxes to Caesar; Render to Caesar | Matt.22.15-22.22; Mark.12.13-12.17; Luke.20.20-20.26
+woes | Jajok a farizeusokra; Jézus beszéde az írástudók és farizeusok ellen | The seven woes | Matt.23
+widows-mite | Az özvegyasszony két fillérje | The widow's mite; The widow's offering | Mark.12.41-12.44; Luke.21.1-21.4
+olivet | Jézus beszéde a végső időkről; Az Olajfák hegyi beszéd; Az utolsó idők jelei | The Olivet Discourse; Signs of the end of the age | Matt.24-25; Mark.13; Luke.21.5-21.36
+take-up-cross | Jézus követése; Vegye fel a keresztjét | Take up your cross | Matt.16.24-16.28; Mark.8.34-9.1; Luke.9.23-9.27
+children | Jézus megáldja a gyermekeket; Engedjétek hozzám a kisgyermekeket | Jesus blesses the children; Let the little children come to me | Matt.19.13-19.15; Mark.10.13-10.16; Luke.18.15-18.17
+rich-young-man | A gazdag ifjú | The rich young ruler | Matt.19.16-19.30; Mark.10.17-10.31; Luke.18.18-18.30
+bread-of-life | Az élet kenyere | The bread of life | John.6.22-6.59
+adulterous-woman | A házasságtörő asszony; Aki bűntelen közületek, az vessen rá először követ | The woman caught in adultery; Let him who is without sin cast the first stone | John.7.53-8.11
+light-of-world | Én vagyok a világ világossága | I am the light of the world | John.8.12-8.20
+good-shepherd | A jó pásztor; Én vagyok a jó pásztor | The good shepherd | John.10.1-10.21
+foot-washing | A lábmosás; Jézus megmossa tanítványai lábát | Jesus washes the disciples' feet | John.13.1-13.17
+new-commandment | Az új parancsolat; Szeressétek egymást | The new commandment; Love one another | John.13.31-13.35
+farewell-discourse | Jézus búcsúbeszédei | The farewell discourse | John.14-16
+way-truth-life | Én vagyok az út, az igazság és az élet | I am the way, the truth and the life | John.14.1-14.14
+true-vine | Az igazi szőlőtő; Én vagyok a szőlőtő, ti a szőlővesszők | The true vine; I am the vine, you are the branches | John.15.1-15.17
+high-priestly-prayer | Jézus főpapi imája | The high priestly prayer | John.17
+
+# --- Gospels: parables ---
+sower | A magvető példázata | The parable of the sower | Matt.13.1-13.23; Mark.4.1-4.20; Luke.8.4-8.15
+wheat-tares | A búza és a konkoly | The wheat and the weeds; The wheat and the tares | Matt.13.24-13.30; Matt.13.36-13.43
+mustard-seed | A mustármag példázata | The mustard seed | Matt.13.31-13.32; Mark.4.30-4.32; Luke.13.18-13.19
+leaven | A kovász példázata | The leaven; The yeast | Matt.13.33; Luke.13.20-13.21
+treasure-pearl | Az elrejtett kincs és az igazgyöngy | The hidden treasure and the pearl | Matt.13.44-13.46
+net | A háló példázata | The net | Matt.13.47-13.50
+lost-sheep | Az elveszett juh | The lost sheep | Luke.15.1-15.7; Matt.18.10-18.14
+lost-coin | Az elveszett drachma | The lost coin | Luke.15.8-15.10
+prodigal-son | A tékozló fiú | The prodigal son; The lost son | Luke.15.11-15.32
+unforgiving-servant | A gonosz szolga; Az adós szolga; Hányszor kell megbocsátani | The unforgiving servant; The unmerciful servant | Matt.18.21-18.35
+good-samaritan | Az irgalmas samaritánus | The good Samaritan | Luke.10.25-10.37
+friend-at-midnight | A kitartó kérés; A barát éjfélkor; Kérjetek, és adatik nektek | The friend at midnight; Ask and it will be given | Luke.11.5-11.13
+rich-fool | A bolond gazdag | The rich fool | Luke.12.13-12.21
+barren-fig-tree | A terméketlen fügefa | The barren fig tree | Luke.13.6-13.9
+great-banquet | A nagy vacsora | The great banquet | Luke.14.15-14.24
+wedding-banquet | A királyi menyegző | The wedding banquet | Matt.22.1-22.14
+dishonest-manager | A hamis sáfár | The dishonest manager; The shrewd manager | Luke.16.1-16.13
+rich-man-lazarus | A gazdag és Lázár | The rich man and Lazarus | Luke.16.19-16.31
+persistent-widow | A hamis bíró; Az özvegyasszony és a bíró | The persistent widow; The unjust judge | Luke.18.1-18.8
+pharisee-tax-collector | A farizeus és a vámszedő | The Pharisee and the tax collector | Luke.18.9-18.14
+workers-vineyard | A szőlőmunkások példázata | The workers in the vineyard | Matt.20.1-20.16
+two-sons | A két fiú példázata | The two sons | Matt.21.28-21.32
+wicked-tenants | A gonosz szőlőmunkások | The wicked tenants | Matt.21.33-21.46; Mark.12.1-12.12; Luke.20.9-20.19
+ten-virgins | A tíz szűz példázata; Az okos és a balga szüzek | The ten virgins; The wise and foolish virgins | Matt.25.1-25.13
+talents | A talentumok példázata | The parable of the talents | Matt.25.14-25.30
+minas | A minák példázata | The parable of the minas | Luke.19.11-19.27
+sheep-goats | Az utolsó ítélet; A juhok és a kecskék | The sheep and the goats; The final judgment | Matt.25.31-25.46
+
+# --- Gospels: miracles and encounters ---
+centurion | A kapernaumi százados | The centurion's servant | Matt.8.5-8.13; Luke.7.1-7.10
+storm | A vihar lecsendesítése | Jesus calms the storm | Matt.8.23-8.27; Mark.4.35-4.41; Luke.8.22-8.25
+demoniac | A gadarai megszállott; A gerázai megszállott; Légió | The Gerasene demoniac; Legion | Mark.5.1-5.20; Matt.8.28-8.34; Luke.8.26-8.39
+paralytic | A béna meggyógyítása; A tetőn át leeresztett béna | The healing of the paralytic | Mark.2.1-2.12; Matt.9.1-9.8; Luke.5.17-5.26
+matthew-call | Máté elhívása; Lévi elhívása | The calling of Matthew | Matt.9.9-9.13; Mark.2.13-2.17; Luke.5.27-5.32
+jairus | Jairus leánya; A vérfolyásos asszony | Jairus' daughter; The woman with the issue of blood | Mark.5.21-5.43; Matt.9.18-9.26; Luke.8.40-8.56
+nain | A naini ifjú feltámasztása | The widow's son at Nain | Luke.7.11-7.17
+sinful-woman | A bűnös asszony megkeni Jézus lábát | Jesus anointed by a sinful woman | Luke.7.36-7.50
+john-baptist-death | Keresztelő János halála; Keresztelő János lefejezése | The death of John the Baptist | Matt.14.1-14.12; Mark.6.14-6.29
+five-thousand | Az ötezer ember megvendégelése; A kenyérszaporítás; Öt kenyér és két hal | The feeding of the five thousand | Matt.14.13-14.21; Mark.6.30-6.44; Luke.9.10-9.17; John.6.1-6.15
+walking-on-water | Jézus a tengeren jár; A vízen járás | Jesus walks on water | Matt.14.22-14.33; Mark.6.45-6.52; John.6.16-6.21
+canaanite-woman | A kánaáni asszony hite | The faith of the Canaanite woman | Matt.15.21-15.28; Mark.7.24-7.30
+four-thousand | A négyezer ember megvendégelése | The feeding of the four thousand | Matt.15.32-15.39; Mark.8.1-8.10
+peter-confession | Péter vallástétele; Te vagy a Krisztus | Peter's confession; You are the Christ | Matt.16.13-16.20; Mark.8.27-8.30; Luke.9.18-9.21
+transfiguration | Jézus megdicsőülése; A megdicsőülés hegye | The Transfiguration | Matt.17.1-17.13; Mark.9.2-9.13; Luke.9.28-9.36
+mary-martha | Mária és Márta | Mary and Martha | Luke.10.38-10.42
+ten-lepers | A tíz leprás | The ten lepers | Luke.17.11-17.19
+bartimaeus | A vak Bartimeus; A jerikói vak | Blind Bartimaeus | Mark.10.46-10.52; Matt.20.29-20.34; Luke.18.35-18.43
+zacchaeus | Zákeus; A vámszedő, aki fára mászott | Zacchaeus | Luke.19.1-19.10
+man-born-blind | A vakon született meggyógyítása | The man born blind | John.9
+lazarus | Lázár feltámasztása | The raising of Lazarus | John.11.1-11.44
+
+# --- Gospels: passion and resurrection ---
+bethany-anointing | A betániai megkenetés | The anointing at Bethany | John.12.1-12.8; Matt.26.6-26.13; Mark.14.3-14.9
+triumphal-entry | Bevonulás Jeruzsálembe; Virágvasárnap | The triumphal entry; Palm Sunday | Matt.21.1-21.11; Mark.11.1-11.11; Luke.19.28-19.40; John.12.12-12.19
+fig-tree-cursed | A fügefa megátkozása | The cursing of the fig tree | Matt.21.18-21.22; Mark.11.12-11.14; Mark.11.20-11.25
+last-supper | Az utolsó vacsora; Az úrvacsora szereztetése | The Last Supper; The Lord's Supper | Matt.26.17-26.30; Mark.14.12-14.26; Luke.22.7-22.23; 1Cor.11.23-11.26
+gethsemane | Jézus a Gecsemáné-kertben; Gecsemáné | Gethsemane | Matt.26.36-26.46; Mark.14.32-14.42; Luke.22.39-22.46
+arrest | Jézus elfogatása; Júdás csókja | The arrest of Jesus; The kiss of Judas | Matt.26.47-26.56; Mark.14.43-14.52; Luke.22.47-22.53; John.18.1-18.11
+peter-denial | Péter tagadása; Péter megtagadja Jézust | Peter's denial | Matt.26.69-26.75; Mark.14.66-14.72; Luke.22.54-22.62; John.18.15-18.27
+pilate | Jézus Pilátus előtt | Jesus before Pilate | Matt.27.11-27.26; Mark.15.1-15.15; Luke.23.1-23.25; John.18.28-19.16
+crucifixion | Jézus keresztre feszítése; Jézus halála; A Golgota; Nagypéntek | The crucifixion; Golgotha; Good Friday | Matt.27.32-27.56; Mark.15.21-15.41; Luke.23.26-23.49; John.19.17-19.37
+penitent-thief | A megtérő lator; Még ma velem leszel a paradicsomban | The penitent thief; Today you will be with me in paradise | Luke.23.39-23.43
+burial | Jézus temetése | The burial of Jesus | Matt.27.57-27.66; Mark.15.42-15.47; Luke.23.50-23.56; John.19.38-19.42
+resurrection | Jézus feltámadása; Az üres sír; Húsvét | The resurrection; The empty tomb; Easter | Matt.28.1-28.10; Mark.16.1-16.8; Luke.24.1-24.12; John.20.1-20.18
+emmaus | Az emmausi tanítványok | The road to Emmaus | Luke.24.13-24.35
+thomas | A hitetlen Tamás | Doubting Thomas | John.20.24-20.29
+sea-of-tiberias | Jézus megjelenik a Tibériás-tengernél; Szeretsz-e engem? | Jesus appears by the Sea of Tiberias; Do you love me? | John.21.1-21.19
+great-commission | A nagy missziói parancs; A missziói parancs | The Great Commission | Matt.28.16-28.20
+ascension | Jézus mennybemenetele | The Ascension | Acts.1.1-1.11; Luke.24.50-24.53
+
+# --- Acts ---
+pentecost | Pünkösd; A Szentlélek kitöltése | Pentecost; The coming of the Holy Spirit | Acts.2.1-2.13
+peter-sermon | Péter pünkösdi beszéde | Peter's sermon at Pentecost | Acts.2.14-2.41
+first-church | Az első gyülekezet élete; A vagyonközösség | The fellowship of the believers | Acts.2.42-2.47; Acts.4.32-4.37
+beautiful-gate | A sánta meggyógyítása az Ékes-kapunál | The lame man healed at the Beautiful Gate | Acts.3.1-3.10
+ananias-sapphira | Anániás és Szafira | Ananias and Sapphira | Acts.5.1-5.11
+stephen | István vértanúsága; István megkövezése; Az első vértanú | The martyrdom of Stephen; The first martyr | Acts.6.8-7.60
+ethiopian | Fülöp és az etióp kincstárnok | Philip and the Ethiopian eunuch | Acts.8.26-8.40
+damascus-road | Saul megtérése; Pál megtérése; A damaszkuszi út | The conversion of Saul; The road to Damascus | Acts.9.1-9.19
+cornelius | Péter és Kornéliusz | Peter and Cornelius | Acts.10
+peter-prison | Péter szabadulása a börtönből | Peter's escape from prison | Acts.12.1-12.19
+jerusalem-council | A jeruzsálemi apostoli gyűlés | The Council of Jerusalem | Acts.15.1-15.35
+philippian-jailer | Pál és Szilász a filippi börtönben; A filippi börtönőr | Paul and Silas in prison; The Philippian jailer | Acts.16.16-16.40
+areopagus | Pál Athénban; Az areopágoszi beszéd; Az ismeretlen isten | Paul in Athens; The Areopagus address; The unknown god | Acts.17.16-17.34
+ephesus-riot | Az efezusi zendülés | The riot in Ephesus | Acts.19.23-19.41
+eutychus | Eutikhosz feltámasztása | Eutychus raised from the dead | Acts.20.7-20.12
+miletus | Pál búcsúja az efezusi vénektől | Paul's farewell to the Ephesian elders | Acts.20.17-20.38
+shipwreck | Pál hajótörése | Paul's shipwreck | Acts.27
+
+# --- Letters ---
+gospel-power | Az evangélium Isten ereje | The gospel is the power of God | Rom.1.16-1.17
+justified-by-faith | Megigazulás hit által | Justification by faith | Rom.3.21-3.31
+peace-with-god | Békességünk van Istennel | Peace with God | Rom.5.1-5.11
+wages-of-sin | A bűn zsoldja a halál | The wages of sin is death | Rom.6.23
+inner-struggle | A bűn és a törvény harca; Nem azt teszem, amit akarok | The struggle with sin | Rom.7.14-7.25
+life-in-spirit | Élet a Lélek szerint; Nincs kárhoztató ítélet | Life in the Spirit; No condemnation | Rom.8.1-8.17
+nothing-separates | Semmi sem választhat el Isten szeretetétől; Ha Isten velünk, ki lehet ellenünk | Nothing can separate us from the love of God | Rom.8.31-8.39
+living-sacrifice | Élő áldozat; Az okos istentisztelet | A living sacrifice | Rom.12.1-12.2
+authorities | A felsőbb hatalmak iránti engedelmesség | Submission to governing authorities | Rom.13.1-13.7
+cross-foolishness | A keresztről szóló beszéd bolondság | The message of the cross is foolishness | 1Cor.1.18-1.31
+spiritual-gifts | A lelki ajándékok; Egy test, sok tag | Spiritual gifts; One body, many members | 1Cor.12
+love-hymn | A szeretet himnusza; Szeretethimnusz | The hymn to love; The love chapter | 1Cor.13
+resurrection-chapter | A halottak feltámadása; Krisztus feltámadása és a mi feltámadásunk | The resurrection chapter; The resurrection of the dead | 1Cor.15
+jars-of-clay | Kincs cserépedényekben | Treasure in jars of clay | 2Cor.4.7-4.18
+new-creation | Új teremtés; A békéltetés szolgálata | A new creation; The ministry of reconciliation | 2Cor.5.11-5.21
+thorn-in-flesh | Tövis a testben; Elég neked az én kegyelmem | The thorn in the flesh; My grace is sufficient for you | 2Cor.12.1-12.10
+fruit-of-spirit | A Lélek gyümölcse | The fruit of the Spirit | Gal.5.22-5.23
+flesh-spirit | A test és a Lélek; Lélek szerint járjatok | Walk by the Spirit | Gal.5.16-5.26
+grace-through-faith | Kegyelemből, hit által | By grace through faith | Eph.2.1-2.10
+unity-of-body | Az egyház egysége; Egy test, egy Lélek | Unity in the body of Christ | Eph.4.1-4.16
+household-code | A házitábla; Férjek és feleségek, szülők és gyermekek | The household code | Eph.5.21-6.9; Col.3.18-4.1
+armour-of-god | Isten fegyverzete; A lelki fegyverzet | The armour of God | Eph.6.10-6.20
+christ-hymn | Krisztus-himnusz; Krisztus megalázkodása és felmagasztaltatása | The Christ hymn; Christ's humility and exaltation | Phil.2.5-2.11
+rejoice | Örüljetek az Úrban mindenkor | Rejoice in the Lord always | Phil.4.4-4.9
+all-things | Mindenre van erőm Krisztusban | I can do all things through Christ | Phil.4.13
+image-of-god | A láthatatlan Isten képe; Krisztus elsősége | The image of the invisible God; The supremacy of Christ | Col.1.15-1.20
+lords-return | Az Úr visszajövetele; Az elragadtatás | The coming of the Lord | 1Thess.4.13-5.11
+scripture-inspired | A teljes Írás Istentől ihletett | All Scripture is God-breathed | 2Tim.3.14-3.17
+good-fight | A nemes harcot megharcoltam | I have fought the good fight | 2Tim.4.6-4.8
+word-living | Isten igéje élő és ható | The word of God is living and active | Heb.4.12-4.13
+heroes-of-faith | A hit hősei; A hit példaképei | The heroes of faith; The hall of faith | Heb.11
+cloud-of-witnesses | A bizonyságtevők fellege; A hit szerzője és beteljesítője | A great cloud of witnesses | Heb.12.1-12.3
+faith-and-works | Hit és cselekedetek | Faith and works | Jas.2.14-2.26
+taming-tongue | A nyelv megfékezése | Taming the tongue | Jas.3.1-3.12
+living-stones | Élő kövek; Királyi papság | Living stones; A royal priesthood | 1Pet.2.4-2.10
+god-is-love | Isten szeretet | God is love | 1John.4.7-4.21
+
+# --- Revelation ---
+patmos-vision | János látomása Patmosz szigetén; A megdicsőült Krisztus látomása | John's vision on Patmos | Rev.1.9-1.20
+seven-churches | A hét gyülekezetnek írt levelek | The letters to the seven churches | Rev.2-3
+throne-room | A mennyei trónterem; A Bárány és a hétpecsétes könyv | The throne in heaven; The Lamb and the scroll | Rev.4-5
+four-horsemen | A négy lovas; Az apokalipszis lovasai | The four horsemen of the Apocalypse | Rev.6.1-6.8
+woman-dragon | A napba öltözött asszony és a sárkány | The woman and the dragon | Rev.12
+two-beasts | A két fenevad; A fenevad száma: 666 | The two beasts; The number of the beast | Rev.13
+lamb-wedding | A Bárány menyegzője | The wedding supper of the Lamb | Rev.19.1-19.10
+millennium | Az ezeréves uralom; A végső ítélet | The thousand years; The last judgment | Rev.20
+new-jerusalem | Új ég és új föld; Az új Jeruzsálem | A new heaven and a new earth; The new Jerusalem | Rev.21.1-22.5

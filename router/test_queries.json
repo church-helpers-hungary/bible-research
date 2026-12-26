@@ -1,0 +1,35 @@
+{
+  "_note": "Held-out test queries, written separately from examples.json (by Claude, not by real users - a first check only; a human-written set is still needed). The 198 benchmark questions are added as 'topic' by the eval script.",
+  "topic": [
+    "Mit mond a Biblia a megbocsátásról?", "Hol olvasható a szeretethimnusz?", "Hogyan legyek türelmes?",
+    "Isten hűsége a nehéz időkben", "Hol mondja Jézus, hogy ő az út, az igazság és az élet?",
+    "Mit tanít Jakab a cselekedetekről?", "Hol imádkozik Jézus a Gecsemáné kertben?", "irgalmas samaritánus",
+    "What does the Bible say about pride?", "Where does Jesus calm the storm?", "comfort for the grieving",
+    "Where does Peter deny Jesus?"
+  ],
+  "name_lookup": [
+    "Ki volt Zákeus?", "Ki volt Rebeka?", "Ki volt Gedeon?", "Názáret", "Ki volt Jóáb?", "Kicsoda Priszcilla?",
+    "Hol volt Emmaus?", "Ki volt Simeon?", "Who was Gideon?", "Who was Zacchaeus?", "Nazareth", "Who was Priscilla?"
+  ],
+  "relation": [
+    "Kik voltak Noé fiai?", "Ki volt Sámuel anyja?", "Ábrahám felesége", "Ki volt Keresztelő János apja?",
+    "Lea gyermekei", "József testvérei", "Dávid nagyapja", "Kik voltak Jézus tanítványai?",
+    "Who was Samuel's mother?", "sons of Noah", "Abraham's wife", "Who were Joseph's brothers?"
+  ],
+  "pair": [
+    "Mózes és Áron", "Dávid és Betsabé kapcsolata", "Milyen rokonságban volt Lót és Ábrahám?", "Pál és Szilász",
+    "Jákób és Ézsau", "Naomi és Ruth", "Hogyan kapcsolódik Izsák és Jákób?", "Mária és Márta",
+    "Moses and Aaron", "How was Lot related to Abraham?", "Jacob and Esau", "Paul and Silas"
+  ],
+  "events": [
+    "Mi történt Kánában?", "Mi történt a Jordánnál?", "Illés életének eseményei", "Mi történt Damaszkuszban?",
+    "Hol járt Mózes?", "Mi történt Betlehemben?", "Ábrahám vándorlásai", "Mi történt a Karmel-hegyen?",
+    "What happened in Cana?", "events in Elijah's life", "What happened at the Jordan?", "Where did Moses go?"
+  ],
+  "word_study": [
+    "Mit jelent a pisztisz?", "Mit jelent az eredetiben a béke?", "A tóra szó jelentése",
+    "Milyen héber szó áll a hűség helyén?", "kharisz jelentése", "Mit jelent görögül a megtérés?", "A diatheké szó",
+    "Mi az ekklészia jelentése?", "What does pistis mean?", "Hebrew word for covenant", "meaning of ekklesia",
+    "What is the Greek word for repentance?"
+  ]
+}

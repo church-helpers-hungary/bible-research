@@ -1,0 +1,33 @@
+#cloud-config
+package_update: false
+package_upgrade: false
+
+write_files:
+  - path: /root/boot_translate.sh
+    permissions: "0755"
+    content: |
+      #!/usr/bin/env bash
+      set -uo pipefail
+      exec > >(tee -a /var/log/bible-translate.log) 2>&1
+      echo "[$(date -Is)] cloud-init setup on $(hostname)"
+      mkdir -p /data/in /data/out
+      nvidia-smi --query-gpu=name,memory.total --format=csv || true
+      curl -fsSL https://ollama.com/install.sh | sh
+      mkdir -p /etc/systemd/system/ollama.service.d
+      printf '[Service]\nEnvironment="OLLAMA_NUM_PARALLEL=4"\nEnvironment="OLLAMA_MAX_LOADED_MODELS=1"\nEnvironment="OLLAMA_SCHED_SPREAD=1"\n' > /etc/systemd/system/ollama.service.d/override.conf
+      systemctl daemon-reload
+      systemctl enable ollama || true
+      systemctl restart ollama
+      # usage log: CPU load (of $(nproc) cores), GPU load and memory, every 30 s
+      ( while true; do echo "$(date +%T) load=$(cut -d' ' -f1 /proc/loadavg)/$(nproc) gpu=$(nvidia-smi --query-gpu=utilization.gpu,memory.used --format=csv,noheader | tr '\n' ' ')"; sleep 30; done >> /data/out/usage.log ) &
+      until curl -sf http://127.0.0.1:11434/api/version >/dev/null; do sleep 2; done
+      echo "[$(date -Is)] Ollama is up. Waiting for /data/in/READY..."
+      until [ -f /data/in/READY ]; do sleep 2; done
+      DEBIAN_FRONTEND=noninteractive apt-get install -y -qq git build-essential python3 >/dev/null 2>&1 || true
+      # hard stop after 2 h 30 min, whatever is running: results.json is written after every model
+      timeout --signal=TERM --kill-after=30 9000 python3 -u /data/in/translate_test.py --items /data/in/test_items.json --out /data/out 2>&1 | tee /data/out/run.log
+      nvcc --version > /data/out/nvcc.txt 2>&1 || true
+      if [ -s /data/out/results.json ]; then touch /data/out/DONE; else touch /data/out/FAILED; fi
+
+runcmd:
+  - [ bash, -c, "nohup /root/boot_translate.sh >/dev/null 2>&1 &" ]

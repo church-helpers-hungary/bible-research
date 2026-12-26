@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-hebrew: 'Noto Serif Hebrew', 'Ezra SIL', 'SBL Hebrew', serif;
+    --font-greek: 'Source Serif 4', 'Gentium Plus', 'Noto Serif Hebrew', serif;
+    --font-title: 'Source Serif 4', Georgia, serif;
+    --font-reading: 'Source Serif 4', 'Iowan Old Style', Georgia, serif;
+  }
+}
+
+.font-hebrew {
+  font-family: var(--font-hebrew);
+  direction: rtl;
+}
+
+.font-greek {
+  font-family: var(--font-greek);
+}
+
+.font-reading {
+  font-family: var(--font-reading);
+}
+
+/* A word that can be clicked: a faint dotted line, nothing more. */
+.word {
+  cursor: pointer;
+  border-radius: 3px;
+  text-decoration: underline dotted rgba(148, 163, 184, 0.8);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+.word:hover {
+  background: rgba(251, 191, 36, 0.18);
+  text-decoration-color: rgb(180, 83, 9);
+}
+.word-on {
+  background: rgba(251, 191, 36, 0.38);
+}
+/* a name (person, place): the same faint line, in a cooler colour */
+.word-name {
+  text-decoration-color: rgba(14, 116, 144, 0.55);
+}
+
+.font-title {
+  font-family: var(--font-title);
+}
+
+/* Custom scrollbars for side panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.4);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.7);
+}
+
+/* Phones: no double-tap zoom, and form fields never under 16px (iOS zooms the page in on focus below that). */
+html {
+  touch-action: manipulation;
+  -webkit-text-size-adjust: 100%;
+}
+/* (Fields that are smaller than 16px on phones carry their own `text-base sm:text-[..]` class.) */

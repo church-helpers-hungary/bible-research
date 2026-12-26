@@ -1,0 +1,7 @@
+# Hand corrections to the automatic Wikidata matching (graph/import_wikipedia.py).
+# entity id | Wikidata id (or - for none) | why
+Jude@Mat.13.55-Jud=G2455I | Q2464332 | the brother of Jesus; the matcher gave him the apostle's page
+Judas@Mat.10.3-Act=G2455G | Q43945 | Jude the Apostle (Judas son of James, Thaddaeus)
+Daniel@Ezk.14.14-Mrk=H1840G | Q171724 | the prophet Daniel; two Wikidata items share the label, so the matcher left it
+Nathan@2Sa.7.2-Psa=H5416H | Q319116 | Nathan the prophet; Wikidata lists a father from a different Nathan
+Caleb@Num.13.6-1Ch=H3612G | Q922184 | Caleb the spy (English page "Caleb")

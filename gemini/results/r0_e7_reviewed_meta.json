@@ -1,0 +1,32 @@
+{
+  "dataset": "data/questions_reviewed.csv",
+  "status": "provisional: owner review pending",
+  "total_questions": 198,
+  "models_evaluated": [
+    "M1",
+    "M4",
+    "M5",
+    "M6 (2560d)",
+    "M6 (1536d)",
+    "M6 (1024d)",
+    "M7"
+  ],
+  "corpora": [
+    "hu_to_karoli_2011",
+    "hu_to_bsb",
+    "en_to_bsb"
+  ],
+  "variants": [
+    "verse_only",
+    "window_only",
+    "pericope_only",
+    "pericope_noheading",
+    "verse_window_rrf",
+    "verse_pericope_rrf",
+    "all_three_rrf",
+    "all_three_weighted_rrf",
+    "all_three_weighted_tuned"
+  ],
+  "elapsed_sec": 294.93,
+  "created_at": "2026-11-08T15:04:12Z"
+}

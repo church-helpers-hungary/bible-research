@@ -1,0 +1,30 @@
+name: Apple
+on:
+  push: { branches: [main], paths: ['apple/**', 'web/src/lib/data/**', '.github/workflows/apple.yml'] }
+  pull_request: { paths: ['apple/**', 'web/src/lib/data/**', '.github/workflows/apple.yml'] }
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  build:
+    name: ${{ matrix.name }}
+    runs-on: macos-26
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: iPhone and iPad, id: ios-simulator, destination: 'generic/platform=iOS Simulator', products: Release-iphonesimulator }
+          - { name: Mac, id: macos, destination: 'generic/platform=macOS', products: Release }
+    steps:
+      - uses: actions/checkout@v4
+      - run: command -v xcodegen || brew install xcodegen
+      - run: xcodegen generate
+        working-directory: apple
+      # unsigned: signing for devices, TestFlight or notarisation needs an Apple Developer team
+      - name: Build
+        run: |
+          xcodebuild -project apple/BibleSearch.xcodeproj -scheme BibleSearch -configuration Release \
+            -destination '${{ matrix.destination }}' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+      - run: ditto -c -k --keepParent build/Build/Products/${{ matrix.products }}/BibleSearch.app BibleSearch-${{ matrix.id }}.zip
+      - uses: actions/upload-artifact@v4
+        with: { name: 'BibleSearch-${{ matrix.id }}', path: 'BibleSearch-${{ matrix.id }}.zip', if-no-files-found: error }

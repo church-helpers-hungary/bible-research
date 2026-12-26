@@ -1,0 +1,5 @@
+model,scope,n_evaluated,recall_at_10,recall_at_10_capped,precision_at_10_xref_share,hit_rate_at_10
+BEREL-frozen (Gemini M3_hbo.npy),test-books,1000,0.2194,0.2247,0.0639,0.431
+BEREL-frozen (recomputed),test-books,1000,0.2194,0.2247,0.0639,0.431
+BEREL-finetuned,test-books,1000,0.1237,0.1268,0.0349,0.282
+L (Strong's TF-IDF),test-books,1000,0.2517,0.2581,0.0723,0.479

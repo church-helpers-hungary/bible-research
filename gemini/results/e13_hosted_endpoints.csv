@@ -1,0 +1,5 @@
+model,provider,endpoint_url,input_price_per_1m_tokens,output_price_per_1m_tokens,date_checked,local_cosine_match,notes
+BAAI/bge-m3,Cloudflare Workers AI,@cf/baai/bge-m3,$0.00 (Workers AI standard),$0.00,2026-11-08,1.000167,Verified in round 1 and 2; serverless edge ready
+Qwen/Qwen3-Embedding-4B,DeepInfra,https://api.deepinfra.com/v1/openai/embeddings,$0.01,$0.00,2026-11-08,pending,OpenAI-compatible embeddings API
+Qwen/Qwen3-Embedding-8B,DeepInfra,https://api.deepinfra.com/v1/openai/embeddings,$0.01,$0.00,2026-11-08,pending,OpenAI-compatible embeddings API
+Qwen/Qwen3-Embedding-8B,Alibaba Cloud Model Studio,https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings,$0.01,$0.00,2026-11-08,pending,First-party API

@@ -1,0 +1,57 @@
+{
+  "seed": 42,
+  "n_boot": 1000,
+  "rrf_k": 60,
+  "top_n": 10,
+  "max_per_pericope": 3,
+  "question_file": "data/questions_reviewed.csv",
+  "n_questions": 198,
+  "n_with_primary": 198,
+  "n_with_groups": 98,
+  "n_mirror_pairs": 99,
+  "owner_review_pending": true,
+  "reviewed_by": [
+    "approved",
+    "edited",
+    "new"
+  ],
+  "models_scored": [
+    "M1",
+    "M4"
+  ],
+  "models_not_scored": [
+    "M5",
+    "M6 (2560d)",
+    "M6 (1536d)",
+    "M6 (1024d)",
+    "M7"
+  ],
+  "why_partial": "the 98 new questions have no round 2 query embeddings and only bge-m3 and multilingual-e5-large are in the local HF cache; the Qwen3 models need the GPU run",
+  "variants": [
+    "verse_only",
+    "window_only",
+    "pericope_only",
+    "pericope_noheading",
+    "verse_window_rrf",
+    "verse_pericope_rrf",
+    "all_three_rrf",
+    "all_three_weighted_rrf",
+    "all_three_weighted_tuned"
+  ],
+  "slices": [
+    "all",
+    "narrow",
+    "broad",
+    "original",
+    "gospel_parallel",
+    "paul_ot",
+    "david",
+    "prophecy_messiah",
+    "prophecy_end",
+    "prophecy_hard",
+    "has_groups"
+  ],
+  "baseline": "M1 verse_only on this same reviewed question set",
+  "rows": 594,
+  "elapsed_sec": 1185.0
+}

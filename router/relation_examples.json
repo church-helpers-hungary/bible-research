@@ -1,0 +1,121 @@
+{
+ "_note": "Example questions per family relation (2026-11-18). Names are written as X: the Worker masks the name in the query the same way. A query naming a person whose wording matches no family word is compared with these by meaning (bge-m3, mean of the 3 best). 'none' holds questions that name a person but ask something else. Written apart from relation_tests.json: the test set's verbs and words (nemzette, szülte, feleségül vett, házasodott, hány gyereke, nevelőapja, származik, nagyapja, édestestvér, házastárs, fathered, gave birth, marry, kids, family tree, dad, mom) are deliberately absent here.",
+ "father": [
+  "Ki volt X apja?",
+  "X édesapja",
+  "Ki X atyja?",
+  "Who was the father of X?",
+  "X's father",
+  "Melyik férfi volt X apja?",
+  "Kit nevezett X apjának?",
+  "Name the father of X"
+ ],
+ "mother": [
+  "Ki volt X anyja?",
+  "X édesanyja",
+  "Hogy hívták X anyját?",
+  "Who was the mother of X?",
+  "X's mother",
+  "Melyik asszony volt X anyja?",
+  "Name the mother of X"
+ ],
+ "parents": [
+  "Kik voltak X szülei?",
+  "X szülei",
+  "Ki volt X apja és anyja?",
+  "Who were X's parents?",
+  "The parents of X",
+  "Kiknek a gyermeke volt X?"
+ ],
+ "siblings": [
+  "Kik voltak X testvérei?",
+  "X fivére",
+  "Ki volt X húga?",
+  "Volt-e X-nek testvére?",
+  "Who were the siblings of X?",
+  "X's brother",
+  "Did X have a sister?",
+  "Ki volt X öccse?"
+ ],
+ "spouse": [
+  "Ki volt X felesége?",
+  "X férje",
+  "Hogy hívták X feleségét?",
+  "Who was the wife of X?",
+  "X's husband",
+  "Hány felesége volt X-nek?",
+  "Who was married to X?"
+ ],
+ "children": [
+  "Kik voltak X gyermekei?",
+  "X gyermekei",
+  "Hány gyermeke volt X-nek?",
+  "Who were the children of X?",
+  "The children of X",
+  "Kik születtek X-nek?",
+  "Did X have children?"
+ ],
+ "sons": [
+  "Kik voltak X fiai?",
+  "X fiai",
+  "Who were the sons of X?",
+  "X's sons",
+  "Hány fia volt X-nek?"
+ ],
+ "daughters": [
+  "Kik voltak X lányai?",
+  "X leányai",
+  "Who were the daughters of X?",
+  "X's daughters"
+ ],
+ "ancestors": [
+  "X ősei",
+  "X felmenői",
+  "X nemzetségtáblája",
+  "Ki volt X nagyatyja?",
+  "The ancestors of X",
+  "Genealogy of X",
+  "X elődei",
+  "X nemzetsége"
+ ],
+ "descendants": [
+  "X leszármazottai",
+  "X utódai",
+  "Kik voltak X unokái?",
+  "The descendants of X",
+  "X's offspring through the generations",
+  "X dédunokái"
+ ],
+ "none": [
+  "Ki volt X?",
+  "X ereje",
+  "X története",
+  "X levelei",
+  "X próféciái",
+  "X hadjáratai",
+  "X csodái",
+  "X tanítványai",
+  "X látomásai",
+  "X szenvedése",
+  "X imája",
+  "X győzelme",
+  "X halála",
+  "X elhívása",
+  "X és Jonatán barátsága",
+  "X megtérése",
+  "X tanítása a pénzről",
+  "X példázatai",
+  "X és Baál prófétái",
+  "X bátorsága",
+  "X hűsége",
+  "Who was X?",
+  "X's strength",
+  "The miracles of X",
+  "X's journeys",
+  "What did X teach about divorce?",
+  "X's denial",
+  "X on Mount Carmel",
+  "X in the lions' den",
+  "Hol született X?"
+ ]
+}

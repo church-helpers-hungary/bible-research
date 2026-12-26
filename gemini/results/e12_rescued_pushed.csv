@@ -1,0 +1,115 @@
+corpus,question_id,question,action,r10_before,r10_after,delta
+hu_to_karoli_2011,Q001,"Mit tanít Jézus arról, hogy ne aggódjunk a holnap és a megélhetés miatt?",pushed_out,0.6667,0.5,-0.1667
+hu_to_karoli_2011,Q006,"Mit mond Pál apostol a szeretet himnuszában arról, hogy a szeretet türelmes és jóságos?",rescued,0.25,0.5,0.25
+hu_to_karoli_2011,Q010,"Hol olvasható a missziói parancs, hogy tegyetek tanítvánnyá minden népet és kereszteljétek meg őket?",pushed_out,0.75,0.5,-0.25
+hu_to_karoli_2011,Q011,"Melyik példabeszéd figyelmeztet arra, hogy bízzál az Úrban teljes szívedből és ne a saját eszedre támaszkodj?",rescued,0.25,0.5,0.25
+hu_to_karoli_2011,Q012,Mit sorol fel a Galata levél a Lélek gyümölcseként?,pushed_out,0.3333,0.0,-0.3333
+hu_to_karoli_2011,Q016,"Melyik ószövetségi prófécia jövendöli meg, hogy a Messiás Betlehemben fog megszületni?",pushed_out,1.0,0.5,-0.5
+hu_to_karoli_2011,Q017,"Hol írja Ézsaiás a szenvedő szolgáról, hogy a mi vétkeink miatt kapott sebeket és békességünk büntetése rajta volt?",pushed_out,0.75,0.5,-0.25
+hu_to_karoli_2011,Q018,"Mit mond a Filippi levél arról, hogy semmiért se aggódjatok, hanem imádságban és hálaadással tárjátok kéréseiteket Isten elé?",rescued,0.25,0.5,0.25
+hu_to_karoli_2011,Q019,"Hol olvasható, hogy az istenszeretőknek minden a javukra szolgál?",rescued,0.0,0.5,0.5
+hu_to_karoli_2011,Q020,"Melyik igehely tanítja, hogy kegyelemből van üdvösségetek hit által, nem cselekedetekből, hogy senki se dicsekedjék?",pushed_out,0.75,0.5,-0.25
+hu_to_karoli_2011,Q021,Hol hasonlítja a zsoltáros Isten igéjét a lábunk előtt világító lámpáshoz és ösvényünk világosságához?,pushed_out,0.75,0.5,-0.25
+hu_to_karoli_2011,Q023,"Mit mond Jézus a Hegyi beszédben azokról, akik békességet teremtenek?",pushed_out,0.25,0.0,-0.25
+hu_to_karoli_2011,Q026,"Hogyan találhatok belső békességet, amikor tele vagyok félelemmel és szorongással?",pushed_out,0.1667,0.0,-0.1667
+hu_to_karoli_2011,Q028,Miért engedi meg Isten a szenvedést és a próbákat a hívő ember életében?,rescued,0.0,0.125,0.125
+hu_to_karoli_2011,Q030,"Mit mond a Szentírás a házasságról, a hűségről és a válásról?",pushed_out,0.4286,0.2857,-0.1429
+hu_to_karoli_2011,Q032,Hogyan győzhetjük le a kísértést és a bűnt a mindennapi életben?,rescued,0.0,0.1667,0.1667
+hu_to_karoli_2011,Q034,"Hogyan imádkozzunk helyesen, hogy Isten meghallgassa a könyörgésünket?",rescued,0.0,0.2,0.2
+hu_to_karoli_2011,Q035,Mit mond a Biblia a szegények segítéséről és az adakozásról?,pushed_out,0.2857,0.1429,-0.1429
+hu_to_karoli_2011,Q036,"Mi történik az emberrel a halál után, és mi a feltámadás reménysége?",pushed_out,0.1429,0.0,-0.1429
+hu_to_karoli_2011,Q037,Mit tanít a Szentírás a nyelv megfékezéséről és a beszédünk erejéről?,rescued,0.0,0.1429,0.1429
+hu_to_karoli_2011,Q038,Hogyan viszonyuljunk a haraghoz és az indulatok kezeléséhez?,rescued,0.0,0.1429,0.1429
+hu_to_karoli_2011,Q039,Mit mond a Biblia a böjtölés valódi céljáról és lelkületéről?,pushed_out,0.4,0.2,-0.2
+hu_to_karoli_2011,Q041,Mit tanít a Biblia a becsületes munkáról és a lustaság elkerüléséről?,pushed_out,0.1667,0.0,-0.1667
+hu_to_karoli_2011,Q042,Milyen vigasztalást nyújt Isten a gyászolóknak és az összetört szívűeknek?,pushed_out,0.5,0.3333,-0.1667
+hu_to_karoli_2011,Q044,"Hogyan óv a Biblia az irigységtől, féltékenységtől és másokkal való összehasonlítgatástól?",pushed_out,0.3333,0.1667,-0.1667
+hu_to_karoli_2011,Q046,Milyen szerepe van a Szentléleknek a hívő ember életében és megújulásában?,pushed_out,0.2857,0.1429,-0.1429
+hu_to_karoli_2011,Q048,Hogyan tanít a Szentírás a türelemről és a kitartásról a nehéz időkben?,pushed_out,0.2857,0.1429,-0.1429
+hu_to_karoli_2011,Q050,Mit jelent Jézust követni és felvenni a keresztünket napról napra?,pushed_out,0.3333,0.1667,-0.1667
+hu_to_karoli_2011,Q102,Melyik példázat hasonlítja Isten országát egy apró magból nagy növénnyé nőtt növényhez?,pushed_out,0.7143,0.1429,-0.5714
+hu_to_karoli_2011,Q103,"Hol tanítja Jézus, hogy ne ítélkezzünk, mert amilyen mértékkel mérünk, úgy mérnek nekünk?",rescued,0.4,0.6,0.2
+hu_to_karoli_2011,Q111,"Hol mondja Jézus, hogy aki meg akarja menteni az életét, elveszíti, aki pedig elveszíti érte, megtalálja?",rescued,0.8333,1.0,0.1667
+hu_to_karoli_2011,Q112,"Hol tanítja Jézus, hogy a mustármagnyi hit is elég ahhoz, hogy hegyet vagy fát parancsszóval elmozdítson?",pushed_out,0.75,0.5,-0.25
+hu_to_karoli_2011,Q114,"Melyik ószövetségi próféta mondja, hogy az igaz ember hitből él, és hol idézi ezt Pál?",rescued,0.75,1.0,0.25
+hu_to_karoli_2011,Q117,"Hol beszél Pál Mózes arcát eltakaró leplről, és hol olvasható ez a Mózes könyveiben?",pushed_out,1.0,0.3333,-0.6667
+hu_to_karoli_2011,Q118,"Hol idézi Pál a törvényt, hogy ne kösd be a nyomtató ökör száját?",rescued,0.6667,1.0,0.3333
+hu_to_karoli_2011,Q119,"Hol írja Pál, hogy Jákóbot szerette Isten, Ézsaut pedig nem, és honnan veszi ezt?",pushed_out,0.6,0.4,-0.2
+hu_to_karoli_2011,Q121,"Hol írja Pál, hogy nincs egy igaz sem, és melyik zsoltárból idézi?",pushed_out,0.5,0.3333,-0.1667
+hu_to_karoli_2011,Q123,"Hol hozza fel Jézus példaként, hogy Dávid megette a szent kenyeret, amikor éhes volt?",pushed_out,0.5714,0.4286,-0.1429
+hu_to_karoli_2011,Q124,"Hol kérdezi Jézus, hogyan lehet a Messiás Dávid fia, ha Dávid Urának nevezi?",pushed_out,0.7,0.6,-0.1
+hu_to_karoli_2011,Q125,"Hol szólítják Jézust Dávid Fiának a vakok, akik gyógyulást kérnek tőle?",pushed_out,0.8,0.2,-0.6
+hu_to_karoli_2011,Q127,"Hol idézi Pál Dávidot arról, hogy boldog az, akinek bűnei meg vannak bocsátva?",pushed_out,1.0,0.8,-0.2
+hu_to_karoli_2011,Q128,"Hol írja Pál, hogy Jézus test szerint Dávid utódai közül származik?",rescued,0.4,0.6,0.2
+hu_to_karoli_2011,Q159,"Hol ígéri Jeremiás az új szövetséget, amelyben Isten a törvényt a szívekbe írja, és hol idézi ezt a Zsidókhoz írt levél?",rescued,0.2,0.4,0.2
+hu_to_karoli_2011,Q163,"Hol szól Ézsaiás a pusztában kiáltó hangról, és melyik evangéliumok vonatkoztatják ezt Keresztelő Jánosra?",pushed_out,1.0,0.8,-0.2
+hu_to_karoli_2011,Q164,"Hol látja Nebukadneccar a kőt, amely emberi kéz nélkül szakad ki és összezúzza a szobrot?",pushed_out,0.75,0.5,-0.25
+hu_to_karoli_2011,Q168,"Hol ígér Isten új eget és új földet, az Ószövetségben és a Jelenések könyvében is?",rescued,0.5,1.0,0.5
+hu_to_karoli_2011,Q169,"Hol jövendöli a próféta, hogy a népek ekevassá kovácsolják a kardjaikat?",pushed_out,1.0,0.6667,-0.3333
+hu_to_karoli_2011,Q170,"Hol mondja a próféta és Jézus is, hogy a nap elsötétedik, a hold nem ad fényt és a csillagok lehullanak?",rescued,0.6,0.8,0.2
+hu_to_karoli_2011,Q171,"Hol szerepel az idő, idők és fél idő kifejezés Dánielnél és a Jelenések könyvében?",pushed_out,0.3333,0.0,-0.3333
+hu_to_karoli_2011,Q174,"Hol van leírva, hogy a Sátánt ezer évre megkötözik és a mélységbe vetik?",pushed_out,0.6667,0.3333,-0.3333
+hu_to_karoli_2011,Q177,"Hol jövendöli Jeremiás a hetven évig tartó babiloni fogságot, és hol olvas erről Dániel?",pushed_out,1.0,0.6667,-0.3333
+hu_to_bsb,Q001,"Mit tanít Jézus arról, hogy ne aggódjunk a holnap és a megélhetés miatt?",pushed_out,0.8333,0.6667,-0.1667
+hu_to_bsb,Q008,"Melyik vers szól arról, hogy mindenre van erőm Krisztusban, aki megerősít engem?",pushed_out,0.5,0.25,-0.25
+hu_to_bsb,Q009,"Mit válaszolt Jézus, amikor megkérdezték tőle, melyik a legnagyobb parancsolat a törvényben?",pushed_out,0.3333,0.2222,-0.1111
+hu_to_bsb,Q027,"Mit tanít a Biblia arról, hogyan kell bánnunk az ellenségeinkkel és azokkal, akik ártanak nekünk?",pushed_out,0.375,0.125,-0.25
+hu_to_bsb,Q104,"Hol beszél Jézus arról, hogy a másik szemében észrevesszük a kis szálkát, a sajátunkban a gerendát nem?",pushed_out,0.5,0.25,-0.25
+hu_to_bsb,Q105,"Melyik példázat szól arról, aki sziklára, és arról, aki fundamentum nélkül épít házat?",pushed_out,0.8,0.6,-0.2
+hu_to_bsb,Q108,"Hol válaszol Jézus az adófizetésről szóló kérdésre, hogy adjuk meg a császárnak, ami a császáré?",pushed_out,1.0,0.6667,-0.3333
+hu_to_bsb,Q112,"Hol tanítja Jézus, hogy a mustármagnyi hit is elég ahhoz, hogy hegyet vagy fát parancsszóval elmozdítson?",pushed_out,1.0,0.75,-0.25
+hu_to_bsb,Q113,"Hol hivatkozik Pál arra, hogy Ábrahám hitt Istennek, és ez igazságul tulajdoníttatott neki?",pushed_out,1.0,0.5,-0.5
+hu_to_bsb,Q124,"Hol kérdezi Jézus, hogyan lehet a Messiás Dávid fia, ha Dávid Urának nevezi?",pushed_out,0.7,0.5,-0.2
+hu_to_bsb,Q127,"Hol idézi Pál Dávidot arról, hogy boldog az, akinek bűnei meg vannak bocsátva?",pushed_out,1.0,0.8,-0.2
+hu_to_bsb,Q128,"Hol írja Pál, hogy Jézus test szerint Dávid utódai közül származik?",pushed_out,0.4,0.2,-0.2
+hu_to_bsb,Q160,"Hol látja Dániel az Emberfiát az ég felhőin eljönni, és hol hivatkozik erre Jézus a főtanács előtt?",pushed_out,0.6,0.2,-0.4
+hu_to_bsb,Q163,"Hol szól Ézsaiás a pusztában kiáltó hangról, és melyik evangéliumok vonatkoztatják ezt Keresztelő Jánosra?",pushed_out,0.8,0.6,-0.2
+hu_to_bsb,Q170,"Hol mondja a próféta és Jézus is, hogy a nap elsötétedik, a hold nem ad fényt és a csillagok lehullanak?",pushed_out,0.6,0.2,-0.4
+hu_to_bsb,Q175,"Hol jelenik meg a falon a titokzatos írás, és mit jelent a mene, tekel, ufarszin?",rescued,0.25,0.75,0.5
+en_to_bsb,Q056,"Where does Paul describe love as patient and kind, never envious or boastful?",pushed_out,0.5,0.25,-0.25
+en_to_bsb,Q058,Where does Paul write that he can do everything through Christ who gives him strength?,pushed_out,0.5,0.25,-0.25
+en_to_bsb,Q059,What did Jesus say when asked which commandment is the greatest in the Law?,pushed_out,0.4444,0.2222,-0.2222
+en_to_bsb,Q060,Where is the Great Commission telling the disciples to make disciples of all nations and baptize them?,pushed_out,0.75,0.5,-0.25
+en_to_bsb,Q062,Where does Paul list the nine qualities that make up the fruit of the Spirit?,pushed_out,0.6667,0.3333,-0.3333
+en_to_bsb,Q063,Where is the commandment to honor your father and mother so that your life may go well?,rescued,0.75,1.0,0.25
+en_to_bsb,Q066,Which Old Testament prophet foretold that the ruler of Israel would come from Bethlehem?,rescued,0.75,1.0,0.25
+en_to_bsb,Q067,Where does Isaiah prophesy that the suffering servant was wounded for our rebellions and healed us by his wounds?,rescued,0.25,0.5,0.25
+en_to_bsb,Q073,"In the Beatitudes, which verse blesses those who work for peace as children of God?",pushed_out,0.5,0.25,-0.25
+en_to_bsb,Q074,Where does Paul write that all Scripture is breathed out by God and useful for teaching and correction?,pushed_out,0.5,0.25,-0.25
+en_to_bsb,Q076,How can I find inner peace when my mind is overwhelmed by fear and anxiety?,rescued,0.1667,0.3333,0.1667
+en_to_bsb,Q077,What does the Bible teach about how to treat our enemies and people who mistreat us?,pushed_out,0.375,0.0,-0.375
+en_to_bsb,Q078,"Why does God allow believers to go through suffering, hardship, and testing?",pushed_out,0.375,0.25,-0.125
+en_to_bsb,Q079,How should I forgive someone who hurt me deeply when I struggle to let go of resentment?,pushed_out,0.4,0.2,-0.2
+en_to_bsb,Q080,What does Scripture say about marriage faithfulness and divorce?,pushed_out,0.5714,0.1429,-0.4286
+en_to_bsb,Q081,"How does God care for orphans, widows, and vulnerable people in society?",pushed_out,0.5714,0.4286,-0.1429
+en_to_bsb,Q083,What does the Bible warn about arrogance and pride versus living humbly?,pushed_out,0.6,0.4,-0.2
+en_to_bsb,Q085,What does the Bible teach about generosity and helping the poor and needy?,pushed_out,0.4286,0.1429,-0.2857
+en_to_bsb,Q087,What does Scripture say about controlling our tongue and the power of our words?,pushed_out,0.2857,0.1429,-0.1429
+en_to_bsb,Q088,How does the Bible advise dealing with anger and a quick temper?,rescued,0.1429,0.2857,0.1429
+en_to_bsb,Q089,What is the true purpose of fasting according to the prophets and Jesus?,pushed_out,0.6,0.4,-0.2
+en_to_bsb,Q090,How can I discern God's will and guidance when making major life decisions?,pushed_out,0.2,0.0,-0.2
+en_to_bsb,Q091,What does the Bible say about working diligently versus laziness?,pushed_out,0.3333,0.1667,-0.1667
+en_to_bsb,Q095,How can we learn contentment instead of chasing wealth and possessions?,rescued,0.1667,0.3333,0.1667
+en_to_bsb,Q097,"What does the Bible say about drunkenness, sobriety, and self-control?",pushed_out,0.25,0.125,-0.125
+en_to_bsb,Q098,How does Scripture encourage patience and perseverance during long waits?,pushed_out,0.4286,0.0,-0.4286
+en_to_bsb,Q099,What does the Bible command regarding fair justice and refusing bribes?,pushed_out,0.4,0.2,-0.2
+en_to_bsb,Q130,Which parable compares the kingdom to a tiny seed that grows into a large plant?,pushed_out,0.8571,0.5714,-0.2857
+en_to_bsb,Q131,"Where does Jesus say not to judge, because the measure we use will be used on us?",rescued,0.4,1.0,0.6
+en_to_bsb,Q132,Where does Jesus talk about seeing a small speck in another's eye but not the beam in our own?,rescued,0.75,1.0,0.25
+en_to_bsb,Q137,Where does Jesus break bread at the Last Supper and say: this is my body?,pushed_out,1.0,0.75,-0.25
+en_to_bsb,Q138,Where does Jesus state the golden rule of treating others as we want to be treated?,rescued,0.0,0.5,0.5
+en_to_bsb,Q142,"Which prophet says the righteous will live by faith, and where does Paul quote it?",rescued,0.25,1.0,0.75
+en_to_bsb,Q148,Where does Paul refer to Elijah and the seven thousand who did not bow to Baal?,rescued,0.4,0.6,0.2
+en_to_bsb,Q151,Where does Jesus use the example of David eating the consecrated bread when he was hungry?,pushed_out,0.7143,0.5714,-0.1429
+en_to_bsb,Q152,Where does Jesus ask how the Messiah can be David's son if David calls him Lord?,pushed_out,0.7,0.6,-0.1
+en_to_bsb,Q153,Where do blind men call Jesus Son of David when asking to be healed?,pushed_out,0.8,0.6,-0.2
+en_to_bsb,Q155,Where does Paul quote David on the blessedness of the one whose sins are forgiven?,pushed_out,1.0,0.8,-0.2
+en_to_bsb,Q156,Where does Paul say Jesus descended from David according to the flesh?,pushed_out,0.6,0.4,-0.2
+en_to_bsb,Q180,"Where does Jeremiah promise a new covenant with the law written on hearts, and where does Hebrews quote it?",rescued,0.0,0.2,0.2
+en_to_bsb,Q181,"Where does Daniel see the Son of Man coming on the clouds, and where does Jesus refer to it before the council?",rescued,0.2,0.6,0.4
+en_to_bsb,Q184,"Where does Isaiah speak of a voice calling in the wilderness, and which gospels apply it to John the Baptist?",rescued,0.8,1.0,0.2
+en_to_bsb,Q187,"Where does Daniel speak of the abomination of desolation, and where does Jesus refer to it?",rescued,0.6,0.8,0.2
+en_to_bsb,Q190,Where does a prophet foretell that nations will beat their swords into plowshares?,rescued,0.6667,1.0,0.3333
+en_to_bsb,Q192,"Where does the phrase time, times and half a time appear in Daniel and Revelation?",rescued,0.3333,0.6667,0.3333
+en_to_bsb,Q196,"Where does the mysterious writing appear on the wall, and what do mene, tekel, parsin mean?",rescued,0.5,0.75,0.25
+en_to_bsb,Q198,"Where does Jeremiah foretell seventy years of Babylonian exile, and where does Daniel read about it?",pushed_out,0.6667,0.3333,-0.3333

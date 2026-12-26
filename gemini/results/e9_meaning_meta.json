@@ -1,0 +1,63 @@
+{
+  "model": "BAAI/bge-m3",
+  "lexicon_entries": 19570,
+  "meaning_tests": 100,
+  "leakage": {
+    "en": {
+      "hu": {
+        "n": 50,
+        "full": 0,
+        "term": 0,
+        "clean": 50
+      },
+      "en": {
+        "n": 50,
+        "full": 4,
+        "term": 46,
+        "clean": 0
+      }
+    },
+    "en+hu": {
+      "hu": {
+        "n": 50,
+        "full": 39,
+        "term": 11,
+        "clean": 0
+      },
+      "en": {
+        "n": 50,
+        "full": 4,
+        "term": 46,
+        "clean": 0
+      }
+    },
+    "en+def": {
+      "hu": {
+        "n": 50,
+        "full": 0,
+        "term": 0,
+        "clean": 50
+      },
+      "en": {
+        "n": 50,
+        "full": 7,
+        "term": 43,
+        "clean": 0
+      }
+    },
+    "en+hu+def": {
+      "hu": {
+        "n": 50,
+        "full": 39,
+        "term": 11,
+        "clean": 0
+      },
+      "en": {
+        "n": 50,
+        "full": 7,
+        "term": 43,
+        "clean": 0
+      }
+    }
+  }
+}

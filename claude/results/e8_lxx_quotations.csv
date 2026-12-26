@@ -1,0 +1,6 @@
+label,nt_verse,expected_lxx,notes,rank_sphilberta,sphilberta_top3,sphilberta_in_top10,rank_bge_m3,bge_m3_top3,bge_m3_in_top10
+Matthew 1:23 -> Isaiah 7:14,Matt.1.23,Isa.7.14,Virgin birth prophecy quotation,1,Isa.7.14;Isa.62.5;Deut.16.11,1,1,Isa.7.14;Num.5.22;Gen.24.14,1
+Romans 4:3 -> Genesis 15:6,Rom.4.3,Gen.15.6,Abraham believed God and it was credited to him as righteousness,4,Gen.23.12;Ps.104.42;Gen.21.24,1,1,Gen.15.6;Gen.22.8;Gen.17.3,1
+Hebrews 10:5-7 -> Psalm 40:6-8 (LXX 39:7-9),Heb.10.5;Heb.10.6;Heb.10.7,Ps.39.7;Ps.39.8;Ps.39.9,"Sacrifice and offering you did not desire; behold, I have come to do your will",7,Ps.115.8;1Sam.15.25;Gen.19.19,1,1,Ps.39.7;Ps.50.18;Ps.39.8,1
+Acts 2:17 -> Joel 3:1 (LXX / Swete Joel 2:28),Acts.2.17,Joel.2.28,I will pour out from my Spirit upon all flesh (numbered Joel.2.28 in Swete LXX; Swete Joel.3.1 is MT 4:1),1,Joel.2.28;Ezek.37.14;Ezek.24.24,1,1,Joel.2.28;Ezek.37.9;1Kgs.22.22,1
+Matthew 4:4 -> Deuteronomy 8:3,Matt.4.4,Deut.8.3,Man shall not live on bread alone,1,Deut.8.3;1Kgs.13.15;Gen.24.33,1,1,Deut.8.3;Ezek.33.15;Num.23.19,1

@@ -1,0 +1,21 @@
+name: Web
+on:
+  push: { branches: [main], paths: ['web/**', '.github/workflows/web.yml'] }
+  pull_request: { paths: ['web/**', '.github/workflows/web.yml'] }
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  build:
+    name: Build the site
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults: { run: { working-directory: web } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm, cache-dependency-path: web/package-lock.json }
+      - run: npm ci
+      - run: npm run build
+        env: { VITE_API_BASE: 'https://api.nyiregyhazimetodista.hu/v2' }
+      - uses: actions/upload-artifact@v4
+        with: { name: web, path: web/build, if-no-files-found: error }

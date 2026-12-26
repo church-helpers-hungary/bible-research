@@ -1,0 +1,319 @@
+[
+ {
+  "q": "aki elárulta Jézust",
+  "ids": [
+   "Judas@Mat.10.4-Act=G2455H",
+   "event:451"
+  ]
+ },
+ {
+  "q": "a vámszedő, aki fára mászott",
+  "ids": [
+   "Zacchaeus@Luk.19.2-=G2195",
+   "event:440"
+  ]
+ },
+ {
+  "q": "az első vértanú",
+  "ids": [
+   "Stephen@Act.6.5-=G4736",
+   "event:322"
+  ]
+ },
+ {
+  "q": "az óriás, akit Dávid legyőzött",
+  "ids": [
+   "Goliath@1Sa.17.4-1Ch=H1555",
+   "event:157"
+  ]
+ },
+ {
+  "q": "a nő, aki elárulta Sámsont",
+  "ids": [
+   "Delilah@Jdg.16.4-=H1807"
+  ]
+ },
+ {
+  "q": "ki élt a legtovább a Bibliában?",
+  "ids": [
+   "Methuselah@Gen.5.21-Luk=H4968"
+  ]
+ },
+ {
+  "q": "a farizeus, aki éjjel ment Jézushoz",
+  "ids": [
+   "Nicodemus@Jhn.3.1-=G3530",
+   "event:274"
+  ]
+ },
+ {
+  "q": "a rab, akit Jézus helyett engedtek szabadon",
+  "ids": [
+   "Barabbas@Mat.27.16-Jhn=G0912"
+  ]
+ },
+ {
+  "q": "a római helytartó, aki elítélte Jézust",
+  "ids": [
+   "Pilate@Mat.27.2-1Ti=G4091"
+  ]
+ },
+ {
+  "q": "Ábrahám unokaöccse, aki Sodomában lakott",
+  "ids": [
+   "Lot@Gen.11.27-2Pe=H3876G"
+  ]
+ },
+ {
+  "q": "az asszony, aki elrejtette a kémeket Jerikóban",
+  "ids": [
+   "Rahab@Jos.2.1-Jas=H7343"
+  ]
+ },
+ {
+  "q": "aki eladta az elsőszülöttségi jogát",
+  "ids": [
+   "Esau@Gen.25.25-Heb=H6215G"
+  ]
+ },
+ {
+  "q": "aki megölte a testvérét, Ábelt",
+  "ids": [
+   "Cain@Gen.4.1-Jud=H7014B",
+   "event:5"
+  ]
+ },
+ {
+  "q": "Aháb király gonosz felesége",
+  "ids": [
+   "Jezebel@1Ki.16.31-Rev=H0348"
+  ]
+ },
+ {
+  "q": "a kételkedő tanítvány",
+  "ids": [
+   "Thomas@Mat.10.3-Act=G2381"
+  ]
+ },
+ {
+  "q": "akit Jézus feltámasztott a halálból Betániában",
+  "ids": [
+   "Lazarus@Jhn.11.1-=G2976H",
+   "event:433"
+  ]
+ },
+ {
+  "q": "az apostol, akit Júdás helyére választottak",
+  "ids": [
+   "Matthias@Act.1.23-=G3159",
+   "event:306"
+  ]
+ },
+ {
+  "q": "a bíborárus asszony Filippiben",
+  "ids": [
+   "Lydia@Act.16.14-=G3070",
+   "event:352"
+  ]
+ },
+ {
+  "q": "az ifjú, aki kiesett az ablakból, amíg Pál prédikált",
+  "ids": [
+   "Eutychus@Act.20.9=G2161",
+   "event:367"
+  ]
+ },
+ {
+  "q": "a leprás szír hadvezér",
+  "ids": [
+   "Naaman@2Ki.5.1-Luk=H5283I"
+  ]
+ },
+ {
+  "q": "Dávid lázadó fia",
+  "ids": [
+   "Absalom@2Sa.3.3-Psa=H0053"
+  ]
+ },
+ {
+  "q": "Sálem királya, a Magasságos Isten papja",
+  "ids": [
+   "Melchizedek@Gen.14.18-Heb=H4442"
+  ]
+ },
+ {
+  "q": "a babiloni király, aki elfoglalta Jeruzsálemet",
+  "ids": [
+   "Nebuchadnezzar@2Ki.24.1-Dan=H5019"
+  ]
+ },
+ {
+  "q": "Pál tanítója, a farizeus törvénytudó",
+  "ids": [
+   "Gamaliel@Act.5.34-=G1059"
+  ]
+ },
+ {
+  "q": "a főpap szolgája, akinek Péter levágta a fülét",
+  "ids": [
+   "Malchus@Jhn.18.10=G3124"
+  ]
+ },
+ {
+  "q": "a zsinagógai elöljáró, akinek a lányát Jézus feltámasztotta",
+  "ids": [
+   "Jairus@Mrk.5.22-Luk=G2383"
+  ]
+ },
+ {
+  "q": "a vak koldus Jerikónál",
+  "ids": [
+   "Bartimaeus@Mrk.10.46=G0924",
+   "event:439"
+  ]
+ },
+ {
+  "q": "az első pogány megtérő, a százados",
+  "ids": [
+   "Cornelius@Act.10.1-=G2883",
+   "event:329"
+  ]
+ },
+ {
+  "q": "aki ki akarta irtani a zsidókat Eszter idejében",
+  "ids": [
+   "Haman@Est.3.1-=H2001"
+  ]
+ },
+ {
+  "q": "Mózes nővére, a prófétanő",
+  "ids": [
+   "Miriam@Exo.15.20-Mic=H4813G"
+  ]
+ },
+ {
+  "q": "a próféta, aki megfeddte Dávidot",
+  "ids": [
+   "Nathan@2Sa.7.2-Psa=H5416H"
+  ]
+ },
+ {
+  "q": "Betsabé első férje",
+  "ids": [
+   "Uriah@2Sa.11.3-Mat=H0223A"
+  ]
+ },
+ {
+  "q": "Saul fia, Dávid barátja",
+  "ids": [
+   "Jonathan@1Sa.13.2-1Ch=H3083H"
+  ]
+ },
+ {
+  "q": "a sziget, ahol János a Jelenéseket kapta",
+  "ids": [
+   "Patmos@Rev.1.9=G3963"
+  ]
+ },
+ {
+  "q": "a hegy, ahol Nóé bárkája megfeneklett",
+  "ids": [
+   "Ararat@Gen.8.4-Jer=H0780"
+  ]
+ },
+ {
+  "q": "a hely, ahol Jézust keresztre feszítették",
+  "ids": [
+   "Golgotha@Mat.27.33-Jhn=G1115",
+   "event:459"
+  ]
+ },
+ {
+  "q": "a kert, ahol Jézus imádkozott az elfogatása előtt",
+  "ids": [
+   "Gethsemane@Mat.26.36-Mrk=G1068"
+  ]
+ },
+ {
+  "q": "a város, ahol Jézus született",
+  "ids": [
+   "Bethlehem@Gen.35.16-Jhn=H1035G"
+  ]
+ },
+ {
+  "q": "amikor a víz borrá változott",
+  "ids": [
+   "event:271"
+  ]
+ },
+ {
+  "q": "amikor Jézus a vízen járt",
+  "ids": [
+   "event:394"
+  ]
+ },
+ {
+  "q": "Pál hajótörése",
+  "ids": [
+   "event:382"
+  ]
+ },
+ {
+  "q": "amikor a nyelvek összezavarodtak",
+  "ids": [
+   "event:53"
+  ]
+ },
+ {
+  "q": "the tax collector who climbed a tree",
+  "ids": [
+   "Zacchaeus@Luk.19.2-=G2195",
+   "event:440"
+  ]
+ },
+ {
+  "q": "the disciple who betrayed Jesus",
+  "ids": [
+   "Judas@Mat.10.4-Act=G2455H",
+   "event:451"
+  ]
+ },
+ {
+  "q": "the oldest man in the Bible",
+  "ids": [
+   "Methuselah@Gen.5.21-Luk=H4968"
+  ]
+ },
+ {
+  "q": "the woman who hid the spies in Jericho",
+  "ids": [
+   "Rahab@Jos.2.1-Jas=H7343"
+  ]
+ },
+ {
+  "q": "the island where John wrote Revelation",
+  "ids": [
+   "Patmos@Rev.1.9=G3963"
+  ]
+ },
+ {
+  "q": "the first Christian martyr",
+  "ids": [
+   "Stephen@Act.6.5-=G4736",
+   "event:322"
+  ]
+ },
+ {
+  "q": "the giant killed by David",
+  "ids": [
+   "Goliath@1Sa.17.4-1Ch=H1555",
+   "event:157"
+  ]
+ },
+ {
+  "q": "the queen who saved the Jews from Haman",
+  "ids": [
+   "Esther"
+  ]
+ }
+]

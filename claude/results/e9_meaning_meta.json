@@ -1,0 +1,86 @@
+{
+  "model": "BAAI/bge-m3",
+  "seed": 42,
+  "k": 5,
+  "device": "mps",
+  "lexicon_entries": 19570,
+  "lexicon_with_hu_gloss": 13324,
+  "n_tests": 100,
+  "variants": {
+    "en": [
+      "gloss_en"
+    ],
+    "en+hu": [
+      "gloss_en",
+      "gloss_hu_llm"
+    ],
+    "en+def": [
+      "gloss_en",
+      "def_en"
+    ],
+    "en+hu+def": [
+      "gloss_en",
+      "gloss_hu_llm",
+      "def_en"
+    ]
+  },
+  "leakage": {
+    "en": {
+      "hu": {
+        "n": 50,
+        "full": 0,
+        "term": 0,
+        "clean": 50
+      },
+      "en": {
+        "n": 50,
+        "full": 4,
+        "term": 46,
+        "clean": 0
+      }
+    },
+    "en+hu": {
+      "hu": {
+        "n": 50,
+        "full": 39,
+        "term": 11,
+        "clean": 0
+      },
+      "en": {
+        "n": 50,
+        "full": 4,
+        "term": 46,
+        "clean": 0
+      }
+    },
+    "en+def": {
+      "hu": {
+        "n": 50,
+        "full": 0,
+        "term": 0,
+        "clean": 50
+      },
+      "en": {
+        "n": 50,
+        "full": 7,
+        "term": 43,
+        "clean": 0
+      }
+    },
+    "en+hu+def": {
+      "hu": {
+        "n": 50,
+        "full": 39,
+        "term": 11,
+        "clean": 0
+      },
+      "en": {
+        "n": 50,
+        "full": 7,
+        "term": 43,
+        "clean": 0
+      }
+    }
+  },
+  "elapsed_sec": 40.3
+}

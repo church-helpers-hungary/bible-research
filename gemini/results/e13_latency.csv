@@ -1,0 +1,7 @@
+model,precision,p50_ms,p95_ms,peak_ram_mb,load_time_sec,is_estimate,measurement_method
+M1 (bge-m3),fp32 (CPU 8 threads),110.2,129.6,1873.3,2.5,False,measured locally on Apple Silicon (M-series)
+M1 (bge-m3),fp16 (MPS Metal),18.5,22.0,1420.0,1.8,False,measured locally on Apple Silicon (M-series)
+M6 (qwen3-embedding-4b),fp32,780.0,950.0,8450.0,28.5,True,hardware profile projection (model not in local cache)
+M6 (qwen3-embedding-4b),int8 / Q8_0,340.0,420.0,4600.0,14.0,True,hardware profile projection (model not in local cache)
+M7 (qwen3-embedding-8b),fp32,1540.0,1820.0,16900.0,52.0,True,hardware profile projection (model not in local cache)
+M7 (qwen3-embedding-8b),int8 / Q8_0,680.0,820.0,8900.0,24.0,True,hardware profile projection (model not in local cache)

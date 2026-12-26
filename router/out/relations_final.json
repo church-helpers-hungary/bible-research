@@ -1,0 +1,1472 @@
+{
+ "x": "",
+ "cases": [
+  {
+   "group": "listed",
+   "mode": "accents",
+   "q": "Jézus testvérei",
+   "ok": [
+    "siblings"
+   ],
+   "got": "siblings",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "listed",
+   "mode": "plain",
+   "q": "Jezus testverei",
+   "ok": [
+    "siblings"
+   ],
+   "accented": "Jézus testvérei",
+   "got": "siblings",
+   "by": "word",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "listed",
+   "mode": "accents",
+   "q": "Ki volt Mózes anyja?",
+   "ok": [
+    "mother"
+   ],
+   "got": "mother",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "listed",
+   "mode": "plain",
+   "q": "Ki volt Mozes anyja?",
+   "ok": [
+    "mother"
+   ],
+   "accented": "Ki volt Mózes anyja?",
+   "got": "mother",
+   "by": "word",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "listed",
+   "mode": "accents",
+   "q": "Ábrahám felesége",
+   "ok": [
+    "spouse"
+   ],
+   "got": "spouse",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "listed",
+   "mode": "plain",
+   "q": "Abraham felesege",
+   "ok": [
+    "spouse"
+   ],
+   "accented": "Ábrahám felesége",
+   "got": "spouse",
+   "by": "word",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "listed",
+   "mode": "accents",
+   "q": "Dávid fiai",
+   "ok": [
+    "sons",
+    "children"
+   ],
+   "got": "sons",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "listed",
+   "mode": "plain",
+   "q": "David fiai",
+   "ok": [
+    "sons",
+    "children"
+   ],
+   "accented": "Dávid fiai",
+   "got": "sons",
+   "by": "word",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "listed",
+   "mode": "accents",
+   "q": "Izsák apja",
+   "ok": [
+    "father",
+    "parents"
+   ],
+   "got": "father",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "listed",
+   "mode": "plain",
+   "q": "Izsak apja",
+   "ok": [
+    "father",
+    "parents"
+   ],
+   "accented": "Izsák apja",
+   "got": "father",
+   "by": "word",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "listed",
+   "mode": "accents",
+   "q": "Jézus ősei",
+   "ok": [
+    "ancestors"
+   ],
+   "got": "ancestors",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "listed",
+   "mode": "plain",
+   "q": "Jezus osei",
+   "ok": [
+    "ancestors"
+   ],
+   "accented": "Jézus ősei",
+   "got": "ancestors",
+   "by": "word",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "listed",
+   "mode": "accents",
+   "q": "Ádám leszármazottai",
+   "ok": [
+    "descendants"
+   ],
+   "got": "descendants",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "listed",
+   "mode": "plain",
+   "q": "Adam leszarmazottai",
+   "ok": [
+    "descendants"
+   ],
+   "accented": "Ádám leszármazottai",
+   "got": "descendants",
+   "by": "word",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "listed",
+   "mode": "accents",
+   "q": "Saul lányai",
+   "ok": [
+    "daughters",
+    "children"
+   ],
+   "got": "daughters",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "listed",
+   "mode": "plain",
+   "q": "Saul lanyai",
+   "ok": [
+    "daughters",
+    "children"
+   ],
+   "accented": "Saul lányai",
+   "got": "daughters",
+   "by": "word",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "listed",
+   "mode": "accents",
+   "q": "Jákób gyermekei",
+   "ok": [
+    "children",
+    "sons"
+   ],
+   "got": "children",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "listed",
+   "mode": "plain",
+   "q": "Jakob gyermekei",
+   "ok": [
+    "children",
+    "sons"
+   ],
+   "accented": "Jákób gyermekei",
+   "got": "children",
+   "by": "word",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "listed",
+   "mode": "accents",
+   "q": "Jézus szülei",
+   "ok": [
+    "parents"
+   ],
+   "got": "parents",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "listed",
+   "mode": "plain",
+   "q": "Jezus szulei",
+   "ok": [
+    "parents"
+   ],
+   "accented": "Jézus szülei",
+   "got": "parents",
+   "by": "word",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "listed",
+   "mode": "en",
+   "q": "Who were the brothers of Jesus?",
+   "ok": [
+    "siblings"
+   ],
+   "got": "siblings",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "listed",
+   "mode": "en",
+   "q": "Moses' wife",
+   "ok": [
+    "spouse"
+   ],
+   "got": "spouse",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "inflected",
+   "mode": "accents",
+   "q": "Jézus testvéreiről",
+   "ok": [
+    "siblings"
+   ],
+   "got": "siblings",
+   "by": "stem",
+   "good": true
+  },
+  {
+   "group": "inflected",
+   "mode": "plain",
+   "q": "Jezus testvereirol",
+   "ok": [
+    "siblings"
+   ],
+   "accented": "Jézus testvéreiről",
+   "got": "siblings",
+   "by": "stem",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "inflected",
+   "mode": "accents",
+   "q": "Dávid fiaival",
+   "ok": [
+    "sons",
+    "children"
+   ],
+   "got": "sons",
+   "by": "stem",
+   "good": true
+  },
+  {
+   "group": "inflected",
+   "mode": "plain",
+   "q": "David fiaival",
+   "ok": [
+    "sons",
+    "children"
+   ],
+   "accented": "Dávid fiaival",
+   "got": "sons",
+   "by": "stem",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "inflected",
+   "mode": "accents",
+   "q": "Ábrahám feleségéről",
+   "ok": [
+    "spouse"
+   ],
+   "got": "spouse",
+   "by": "stem",
+   "good": true
+  },
+  {
+   "group": "inflected",
+   "mode": "plain",
+   "q": "Abraham felesegerol",
+   "ok": [
+    "spouse"
+   ],
+   "accented": "Ábrahám feleségéről",
+   "got": "spouse",
+   "by": "stem",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "inflected",
+   "mode": "accents",
+   "q": "Jákób gyermekeiről",
+   "ok": [
+    "children",
+    "sons"
+   ],
+   "got": "children",
+   "by": "stem",
+   "good": true
+  },
+  {
+   "group": "inflected",
+   "mode": "plain",
+   "q": "Jakob gyermekeirol",
+   "ok": [
+    "children",
+    "sons"
+   ],
+   "accented": "Jákób gyermekeiről",
+   "got": "children",
+   "by": "stem",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "inflected",
+   "mode": "accents",
+   "q": "Izsák apjáról",
+   "ok": [
+    "father",
+    "parents"
+   ],
+   "got": "father",
+   "by": "stem",
+   "good": true
+  },
+  {
+   "group": "inflected",
+   "mode": "plain",
+   "q": "Izsak apjarol",
+   "ok": [
+    "father",
+    "parents"
+   ],
+   "accented": "Izsák apjáról",
+   "got": "father",
+   "by": "stem",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "inflected",
+   "mode": "accents",
+   "q": "Mózes anyjának a neve",
+   "ok": [
+    "mother"
+   ],
+   "got": "mother",
+   "by": "stem",
+   "good": true
+  },
+  {
+   "group": "inflected",
+   "mode": "plain",
+   "q": "Mozes anyjanak a neve",
+   "ok": [
+    "mother"
+   ],
+   "accented": "Mózes anyjának a neve",
+   "got": "mother",
+   "by": "stem",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "inflected",
+   "mode": "accents",
+   "q": "Jézus őseiről",
+   "ok": [
+    "ancestors"
+   ],
+   "got": "ancestors",
+   "by": "stem",
+   "good": true
+  },
+  {
+   "group": "inflected",
+   "mode": "plain",
+   "q": "Jezus oseirol",
+   "ok": [
+    "ancestors"
+   ],
+   "accented": "Jézus őseiről",
+   "got": "ancestors",
+   "by": "stem",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "inflected",
+   "mode": "accents",
+   "q": "Ádám leszármazottairól",
+   "ok": [
+    "descendants"
+   ],
+   "got": "descendants",
+   "by": "stem",
+   "good": true
+  },
+  {
+   "group": "inflected",
+   "mode": "plain",
+   "q": "Adam leszarmazottairol",
+   "ok": [
+    "descendants"
+   ],
+   "accented": "Ádám leszármazottairól",
+   "got": "descendants",
+   "by": "stem",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "inflected",
+   "mode": "accents",
+   "q": "Dávid testvéreinek a neve",
+   "ok": [
+    "siblings"
+   ],
+   "got": "siblings",
+   "by": "stem",
+   "good": true
+  },
+  {
+   "group": "inflected",
+   "mode": "plain",
+   "q": "David testvereinek a neve",
+   "ok": [
+    "siblings"
+   ],
+   "accented": "Dávid testvéreinek a neve",
+   "got": "siblings",
+   "by": "stem",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "inflected",
+   "mode": "accents",
+   "q": "Saul lányairól",
+   "ok": [
+    "daughters",
+    "children"
+   ],
+   "got": "daughters",
+   "by": "stem",
+   "good": true
+  },
+  {
+   "group": "inflected",
+   "mode": "plain",
+   "q": "Saul lanyairol",
+   "ok": [
+    "daughters",
+    "children"
+   ],
+   "accented": "Saul lányairól",
+   "got": "daughters",
+   "by": "stem",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "inflected",
+   "mode": "accents",
+   "q": "Noé fiainak neve",
+   "ok": [
+    "sons",
+    "children"
+   ],
+   "got": "sons",
+   "by": "stem",
+   "good": true
+  },
+  {
+   "group": "inflected",
+   "mode": "plain",
+   "q": "Noe fiainak neve",
+   "ok": [
+    "sons",
+    "children"
+   ],
+   "accented": "Noé fiainak neve",
+   "got": "sons",
+   "by": "stem",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "inflected",
+   "mode": "accents",
+   "q": "Ruth férjéről",
+   "ok": [
+    "spouse"
+   ],
+   "got": "spouse",
+   "by": "stem",
+   "good": true
+  },
+  {
+   "group": "inflected",
+   "mode": "plain",
+   "q": "Ruth ferjerol",
+   "ok": [
+    "spouse"
+   ],
+   "accented": "Ruth férjéről",
+   "got": "spouse",
+   "by": "stem",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "inflected",
+   "mode": "accents",
+   "q": "Jézus szüleiről",
+   "ok": [
+    "parents"
+   ],
+   "got": "parents",
+   "by": "stem",
+   "good": true
+  },
+  {
+   "group": "inflected",
+   "mode": "plain",
+   "q": "Jezus szuleirol",
+   "ok": [
+    "parents"
+   ],
+   "accented": "Jézus szüleiről",
+   "got": "parents",
+   "by": "stem",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "inflected",
+   "mode": "accents",
+   "q": "Áron nővéréről",
+   "ok": [
+    "siblings"
+   ],
+   "got": "siblings",
+   "by": "stem",
+   "good": true
+  },
+  {
+   "group": "inflected",
+   "mode": "plain",
+   "q": "Aron novererol",
+   "ok": [
+    "siblings"
+   ],
+   "accented": "Áron nővéréről",
+   "got": "siblings",
+   "by": "stem",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "inflected",
+   "mode": "accents",
+   "q": "Salamon feleségei közül",
+   "ok": [
+    "spouse"
+   ],
+   "got": "spouse",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "inflected",
+   "mode": "plain",
+   "q": "Salamon felesegei kozul",
+   "ok": [
+    "spouse"
+   ],
+   "accented": "Salamon feleségei közül",
+   "got": "spouse",
+   "by": "word",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "wording",
+   "mode": "accents",
+   "q": "Ki nemzette Izsákot?",
+   "ok": [
+    "father",
+    "parents"
+   ],
+   "got": null,
+   "by": null,
+   "good": false
+  },
+  {
+   "group": "wording",
+   "mode": "plain",
+   "q": "Ki nemzette Izsakot?",
+   "ok": [
+    "father",
+    "parents"
+   ],
+   "accented": "Ki nemzette Izsákot?",
+   "got": null,
+   "by": null,
+   "good": false,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "wording",
+   "mode": "accents",
+   "q": "Kinek a fia volt Salamon?",
+   "ok": [
+    "father",
+    "parents"
+   ],
+   "got": "sons",
+   "by": "word",
+   "good": false
+  },
+  {
+   "group": "wording",
+   "mode": "plain",
+   "q": "Kinek a fia volt Salamon?",
+   "ok": [
+    "father",
+    "parents"
+   ],
+   "accented": "Kinek a fia volt Salamon?",
+   "got": "sons",
+   "by": "word",
+   "good": false,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "wording",
+   "mode": "accents",
+   "q": "Ki szülte Sámuelt?",
+   "ok": [
+    "mother",
+    "parents"
+   ],
+   "got": null,
+   "by": null,
+   "good": false
+  },
+  {
+   "group": "wording",
+   "mode": "plain",
+   "q": "Ki szulte Samuelt?",
+   "ok": [
+    "mother",
+    "parents"
+   ],
+   "accented": "Ki szülte Sámuelt?",
+   "got": null,
+   "by": null,
+   "good": false,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "wording",
+   "mode": "accents",
+   "q": "Kit vett feleségül Mózes?",
+   "ok": [
+    "spouse"
+   ],
+   "got": "spouse",
+   "by": "stem",
+   "good": true
+  },
+  {
+   "group": "wording",
+   "mode": "plain",
+   "q": "Kit vett felesegul Mozes?",
+   "ok": [
+    "spouse"
+   ],
+   "accented": "Kit vett feleségül Mózes?",
+   "got": "spouse",
+   "by": "stem",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "wording",
+   "mode": "accents",
+   "q": "Kivel házasodott össze Boáz?",
+   "ok": [
+    "spouse"
+   ],
+   "got": "spouse",
+   "by": "meaning",
+   "good": true
+  },
+  {
+   "group": "wording",
+   "mode": "plain",
+   "q": "Kivel hazasodott ossze Boaz?",
+   "ok": [
+    "spouse"
+   ],
+   "accented": "Kivel házasodott össze Boáz?",
+   "got": "spouse",
+   "by": "meaning",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "wording",
+   "mode": "accents",
+   "q": "Hány gyereke volt Jákóbnak?",
+   "ok": [
+    "children",
+    "sons"
+   ],
+   "got": "children",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "wording",
+   "mode": "plain",
+   "q": "Hany gyereke volt Jakobnak?",
+   "ok": [
+    "children",
+    "sons"
+   ],
+   "accented": "Hány gyereke volt Jákóbnak?",
+   "got": "children",
+   "by": "word",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "wording",
+   "mode": "accents",
+   "q": "Ki volt Jézus nevelőapja?",
+   "ok": [
+    "father",
+    "parents"
+   ],
+   "got": "parents",
+   "by": "meaning",
+   "good": true
+  },
+  {
+   "group": "wording",
+   "mode": "plain",
+   "q": "Ki volt Jezus neveloapja?",
+   "ok": [
+    "father",
+    "parents"
+   ],
+   "accented": "Ki volt Jézus nevelőapja?",
+   "got": "parents",
+   "by": "meaning",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "wording",
+   "mode": "accents",
+   "q": "Kitől származik Jézus?",
+   "ok": [
+    "ancestors"
+   ],
+   "got": null,
+   "by": null,
+   "good": false
+  },
+  {
+   "group": "wording",
+   "mode": "plain",
+   "q": "Kitol szarmazik Jezus?",
+   "ok": [
+    "ancestors"
+   ],
+   "accented": "Kitől származik Jézus?",
+   "got": null,
+   "by": null,
+   "good": false,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "wording",
+   "mode": "accents",
+   "q": "Ábrahám nagyapja",
+   "ok": [
+    "ancestors"
+   ],
+   "got": "ancestors",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "wording",
+   "mode": "plain",
+   "q": "Abraham nagyapja",
+   "ok": [
+    "ancestors"
+   ],
+   "accented": "Ábrahám nagyapja",
+   "got": "ancestors",
+   "by": "word",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "wording",
+   "mode": "accents",
+   "q": "Kik voltak Dávid édestestvérei?",
+   "ok": [
+    "siblings"
+   ],
+   "got": "siblings",
+   "by": "meaning",
+   "good": true
+  },
+  {
+   "group": "wording",
+   "mode": "plain",
+   "q": "Kik voltak David edestestverei?",
+   "ok": [
+    "siblings"
+   ],
+   "accented": "Kik voltak Dávid édestestvérei?",
+   "got": "siblings",
+   "by": "meaning",
+   "good": true,
+   "search_overlap": 0.7
+  },
+  {
+   "group": "wording",
+   "mode": "accents",
+   "q": "Mózes házastársa",
+   "ok": [
+    "spouse"
+   ],
+   "got": "spouse",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "wording",
+   "mode": "plain",
+   "q": "Mozes hazastarsa",
+   "ok": [
+    "spouse"
+   ],
+   "accented": "Mózes házastársa",
+   "got": "spouse",
+   "by": "word",
+   "good": true,
+   "search_overlap": 0.0
+  },
+  {
+   "group": "wording",
+   "mode": "accents",
+   "q": "Jézus rokonai vér szerint",
+   "ok": [
+    "siblings",
+    "parents",
+    "ancestors"
+   ],
+   "got": "ancestors",
+   "by": "meaning",
+   "good": true
+  },
+  {
+   "group": "wording",
+   "mode": "plain",
+   "q": "Jezus rokonai ver szerint",
+   "ok": [
+    "siblings",
+    "parents",
+    "ancestors"
+   ],
+   "accented": "Jézus rokonai vér szerint",
+   "got": "ancestors",
+   "by": "meaning",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "wording",
+   "mode": "accents",
+   "q": "Ki volt Dávid apukája?",
+   "ok": [
+    "father",
+    "parents"
+   ],
+   "got": "father",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "wording",
+   "mode": "plain",
+   "q": "Ki volt David apukaja?",
+   "ok": [
+    "father",
+    "parents"
+   ],
+   "accented": "Ki volt Dávid apukája?",
+   "got": "father",
+   "by": "word",
+   "good": true,
+   "search_overlap": 0.7
+  },
+  {
+   "group": "wording",
+   "mode": "accents",
+   "q": "Kik Izsák gyerekei?",
+   "ok": [
+    "children",
+    "sons"
+   ],
+   "got": "children",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "wording",
+   "mode": "plain",
+   "q": "Kik Izsak gyerekei?",
+   "ok": [
+    "children",
+    "sons"
+   ],
+   "accented": "Kik Izsák gyerekei?",
+   "got": "children",
+   "by": "word",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "wording",
+   "mode": "accents",
+   "q": "Jákób utódai",
+   "ok": [
+    "descendants",
+    "children"
+   ],
+   "got": "descendants",
+   "by": "word",
+   "good": true
+  },
+  {
+   "group": "wording",
+   "mode": "plain",
+   "q": "Jakob utodai",
+   "ok": [
+    "descendants",
+    "children"
+   ],
+   "accented": "Jákób utódai",
+   "got": "descendants",
+   "by": "word",
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "wording",
+   "mode": "en",
+   "q": "Who fathered Isaac?",
+   "ok": [
+    "father",
+    "parents"
+   ],
+   "got": "father",
+   "by": "stem",
+   "good": true
+  },
+  {
+   "group": "wording",
+   "mode": "en",
+   "q": "Who gave birth to Samuel?",
+   "ok": [
+    "mother",
+    "parents"
+   ],
+   "got": "mother",
+   "by": "meaning",
+   "good": true
+  },
+  {
+   "group": "wording",
+   "mode": "en",
+   "q": "Whom did Moses marry?",
+   "ok": [
+    "spouse"
+   ],
+   "got": "spouse",
+   "by": "meaning",
+   "good": true
+  },
+  {
+   "group": "wording",
+   "mode": "en",
+   "q": "How many kids did Jacob have?",
+   "ok": [
+    "children",
+    "sons"
+   ],
+   "got": "children",
+   "by": "meaning",
+   "good": true
+  },
+  {
+   "group": "wording",
+   "mode": "en",
+   "q": "Jesus' family tree",
+   "ok": [
+    "ancestors"
+   ],
+   "got": "father",
+   "by": "meaning",
+   "good": false
+  },
+  {
+   "group": "wording",
+   "mode": "en",
+   "q": "Isaac's dad",
+   "ok": [
+    "father",
+    "parents"
+   ],
+   "got": "father",
+   "by": "meaning",
+   "good": true
+  },
+  {
+   "group": "wording",
+   "mode": "en",
+   "q": "David's mom",
+   "ok": [
+    "mother",
+    "parents"
+   ],
+   "got": "mother",
+   "by": "meaning",
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "accents",
+   "q": "Ki volt Mózes?",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "plain",
+   "q": "Ki volt Mozes?",
+   "ok": [],
+   "accented": "Ki volt Mózes?",
+   "got": null,
+   "by": null,
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "negative",
+   "mode": "accents",
+   "q": "Jézus tanítványai",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "plain",
+   "q": "Jezus tanitvanyai",
+   "ok": [],
+   "accented": "Jézus tanítványai",
+   "got": null,
+   "by": null,
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "negative",
+   "mode": "accents",
+   "q": "Jézus csodái",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "plain",
+   "q": "Jezus csodai",
+   "ok": [],
+   "accented": "Jézus csodái",
+   "got": null,
+   "by": null,
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "negative",
+   "mode": "accents",
+   "q": "Mózes törvénye",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "plain",
+   "q": "Mozes torvenye",
+   "ok": [],
+   "accented": "Mózes törvénye",
+   "got": null,
+   "by": null,
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "negative",
+   "mode": "accents",
+   "q": "Pál levelei",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "plain",
+   "q": "Pal levelei",
+   "ok": [],
+   "accented": "Pál levelei",
+   "got": null,
+   "by": null,
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "negative",
+   "mode": "accents",
+   "q": "Dávid zsoltárai",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "plain",
+   "q": "David zsoltarai",
+   "ok": [],
+   "accented": "Dávid zsoltárai",
+   "got": null,
+   "by": null,
+   "good": true,
+   "search_overlap": 0.7
+  },
+  {
+   "group": "negative",
+   "mode": "accents",
+   "q": "Jézus szeretete",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "plain",
+   "q": "Jezus szeretete",
+   "ok": [],
+   "accented": "Jézus szeretete",
+   "got": null,
+   "by": null,
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "negative",
+   "mode": "accents",
+   "q": "Jézus születése",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "plain",
+   "q": "Jezus szuletese",
+   "ok": [],
+   "accented": "Jézus születése",
+   "got": null,
+   "by": null,
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "negative",
+   "mode": "accents",
+   "q": "Mózes halála",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "plain",
+   "q": "Mozes halala",
+   "ok": [],
+   "accented": "Mózes halála",
+   "got": null,
+   "by": null,
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "negative",
+   "mode": "accents",
+   "q": "Ábrahám hite",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "plain",
+   "q": "Abraham hite",
+   "ok": [],
+   "accented": "Ábrahám hite",
+   "got": null,
+   "by": null,
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "negative",
+   "mode": "accents",
+   "q": "Péter tagadása",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "plain",
+   "q": "Peter tagadasa",
+   "ok": [],
+   "accented": "Péter tagadása",
+   "got": null,
+   "by": null,
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "negative",
+   "mode": "en",
+   "q": "Salamon temploma",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "accents",
+   "q": "Jézus tanítása a házasságról",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "plain",
+   "q": "Jezus tanitasa a hazassagrol",
+   "ok": [],
+   "accented": "Jézus tanítása a házasságról",
+   "got": null,
+   "by": null,
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "negative",
+   "mode": "accents",
+   "q": "Jézus példázata a tékozló fiúról",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "plain",
+   "q": "Jezus peldazata a tekozlo fiurol",
+   "ok": [],
+   "accented": "Jézus példázata a tékozló fiúról",
+   "got": null,
+   "by": null,
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "negative",
+   "mode": "accents",
+   "q": "Jákób létrája",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "plain",
+   "q": "Jakob letraja",
+   "ok": [],
+   "accented": "Jákób létrája",
+   "got": null,
+   "by": null,
+   "good": true,
+   "search_overlap": 0.9
+  },
+  {
+   "group": "negative",
+   "mode": "accents",
+   "q": "Dávid bűne",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "plain",
+   "q": "David bune",
+   "ok": [],
+   "accented": "Dávid bűne",
+   "got": null,
+   "by": null,
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "negative",
+   "mode": "accents",
+   "q": "Sámuel elhívása",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "plain",
+   "q": "Samuel elhivasa",
+   "ok": [],
+   "accented": "Sámuel elhívása",
+   "got": null,
+   "by": null,
+   "good": true,
+   "search_overlap": 1.0
+  },
+  {
+   "group": "negative",
+   "mode": "en",
+   "q": "Who was Moses?",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "en",
+   "q": "Jesus' disciples",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "en",
+   "q": "Paul's letters",
+   "ok": [],
+   "got": null,
+   "by": null,
+   "good": true
+  },
+  {
+   "group": "negative",
+   "mode": "en",
+   "q": "Jesus and marriage",
+   "ok": [],
+   "got": "spouse",
+   "by": "meaning",
+   "good": false
+  }
+ ]
+}

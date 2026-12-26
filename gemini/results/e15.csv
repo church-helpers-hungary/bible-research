@@ -1,0 +1,5 @@
+method,n_pairs,openbible_direct_overlap,hits_at_10,hit_rate_at_10,hits_at_5,hit_rate_at_5,mrr,meets_threshold_10_of_30
+graph_1hop,30,30,26,0.8667,18,0.6,0.3945,yes
+graph_2hop,30,30,24,0.8,13,0.4333,0.251,yes
+translation_hop,30,30,6,0.2,5,0.1667,0.087,no
+combined_both,30,30,19,0.6333,13,0.4333,0.2226,yes

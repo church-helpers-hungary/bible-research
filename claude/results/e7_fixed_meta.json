@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "n_boot": 1000,
+  "rrf_k": 60,
+  "max_per_pericope": 3,
+  "top_n": 10,
+  "models": [
+    "M1",
+    "M4",
+    "M5",
+    "M6 (2560d)",
+    "M6 (1536d)",
+    "M6 (1024d)",
+    "M7"
+  ],
+  "variants": [
+    "verse_only",
+    "window_only",
+    "pericope_only",
+    "pericope_noheading",
+    "verse_window_rrf",
+    "verse_pericope_rrf",
+    "all_three_rrf",
+    "all_three_weighted_rrf",
+    "all_three_weighted_tuned"
+  ],
+  "baseline": "M1 verse_only, re-scored with the fixed flooding cap",
+  "fix": "pericope id = re.sub(r'__p\\\\d+$', '', chunk_id); eval_e7.py uses chunk_id.split('__p')[0], which truncates at '__pericope__'",
+  "weight_grid_size": 13,
+  "rows": 567,
+  "elapsed_sec": 21.3
+}

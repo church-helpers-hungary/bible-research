@@ -1,0 +1,80 @@
+# Repository-root ignores.
+#
+# This file exists because of a licence rule, not tidiness. The Revised Károli
+# 2011 text is copyrighted and the project spec says: "experiment only, never
+# commit or publish the text ... never put them in object storage, logs or the
+# repository." Round 3 created derived artefacts that contain that text at the
+# repository ROOT, where gemini/.gitignore does not reach:
+#
+#   fts/revised-karoli-2011.sqlite          full verse text in an FTS5 index
+#   gemini/data/chunks/*__prefixes.json     prefixed chunk text (covered below
+#                                           by gemini/.gitignore's data/chunks/)
+#
+# Without this file, `git init && git add -A` in this directory would commit the
+# copyrighted text. Keep these patterns in place.
+
+# Full-text search databases built from the corpora (contain verse text)
+fts/
+*.sqlite
+*.sqlite3
+*.db
+
+# Corpora, derived text and embeddings
+data/raw/
+data/processed/
+data/embeddings/
+**/data/raw/
+**/data/processed/
+**/data/embeddings/
+**/data/chunks/
+
+# Vector indexes
+vectors/
+**/vectors/
+*.npy
+
+# Environments and caches
+.venv/
+**/.venv/
+.cache/
+**/.cache/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Infrastructure state (may hold credentials)
+**/infra/.terraform/
+**/infra/*.tfstate*
+**/infra/tfplan*
+
+# Local archives
+*.tar.gz
+*.tgz
+*.zip
+
+# Hand-written worked examples that quoted the copyrighted text verbatim.
+# Regenerate with gemini/src/examples.py or claude/src/examples_r2.py instead.
+gemini/results/examples.md
+
+# Never publish: copyrighted text, secrets, large or rebuilt files
+.env
+.env.*
+**/*.tfstate*
+**/.terraform/
+*.tfvars
+*.npz
+*.pdf
+.DS_Store
+sermons-corpus/*/
+graph/src/
+graph/out/
+graph/named_passages_review.md
+glosses/work/
+alignment-gpu/input_bundle.json.gz
+alignment-gpu/output/candidates_*
+data/align_in/
+node_modules/
+web/build/
+web/.svelte-kit/
+apple/build/
+xcuserdata/

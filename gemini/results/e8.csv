@@ -1,0 +1,29 @@
+corpus,model,level,fused,vector_count,Recall@10,CappedRecall@10,HitRate@10,delta_R10_vs_M1_verse,ci95_lo,ci95_hi,significant
+Hebrew OT (WLC),L (Strong's TF-IDF),verse,no,23213,0.1929,0.1991,0.409,0.0571,0.0409,0.0745,yes
+Hebrew OT (WLC),L (Strong's TF-IDF),window,no,11280,0.1019,0.1057,0.231,-0.0339,-0.0513,-0.0167,yes
+Hebrew OT (WLC),L (Strong's TF-IDF),pericope,no,4345,0.0525,0.0544,0.112,-0.0833,-0.1015,-0.0652,yes
+Hebrew OT (WLC),M3 (BEREL 3.0),verse,no,23213,0.1686,0.1754,0.375,0.0328,0.0174,0.0481,yes
+Hebrew OT (WLC),M3 (BEREL 3.0),window,no,11280,0.0796,0.083,0.191,-0.0562,-0.0735,-0.0385,yes
+Hebrew OT (WLC),M3 (BEREL 3.0),pericope,no,3622,0.0379,0.0397,0.093,-0.0979,-0.1161,-0.0794,yes
+Hebrew OT (WLC),M1 (bge-m3),verse,no,23213,0.1358,0.1405,0.32,0.0,0.0,0.0,no
+Hebrew OT (WLC),M1 (bge-m3),window,no,11280,0.0747,0.0776,0.191,-0.0612,-0.077,-0.0455,yes
+Hebrew OT (WLC),M1 (bge-m3),pericope,no,4345,0.0372,0.039,0.091,-0.0986,-0.1152,-0.0803,yes
+Hebrew OT (WLC),L + M3 (BEREL 3.0),verse,RRF verse,,0.2186,0.226,0.448,0.0828,0.065,0.1002,yes
+Hebrew OT (WLC),L + M3 (BEREL 3.0),all_three,RRF all 3 levels,,0.1652,0.1713,0.367,0.0294,0.0122,0.0465,yes
+Greek NT (SBLGNT),L (Strong's TF-IDF),verse,no,7911,0.219,0.2534,0.624,0.0649,0.0496,0.0799,yes
+Greek NT (SBLGNT),L (Strong's TF-IDF),window,no,3720,0.1267,0.153,0.419,-0.0274,-0.045,-0.0109,yes
+Greek NT (SBLGNT),L (Strong's TF-IDF),pericope,no,3394,0.1141,0.1373,0.386,-0.04,-0.0566,-0.0249,yes
+Greek NT (SBLGNT),M2 (SPhilBERTa),verse,no,7911,0.1641,0.1953,0.545,0.01,-0.0021,0.0229,no
+Greek NT (SBLGNT),M2 (SPhilBERTa),window,no,3720,0.1143,0.1386,0.393,-0.0398,-0.057,-0.0246,yes
+Greek NT (SBLGNT),M2 (SPhilBERTa),pericope,no,1535,0.0788,0.0965,0.298,-0.0754,-0.0919,-0.0591,yes
+Greek NT (SBLGNT),M1 (bge-m3),verse,no,7911,0.1541,0.182,0.512,0.0,0.0,0.0,no
+Greek NT (SBLGNT),M1 (bge-m3),window,no,3720,0.1121,0.1346,0.385,-0.042,-0.0582,-0.0274,yes
+Greek NT (SBLGNT),M1 (bge-m3),pericope,no,3394,0.1075,0.1309,0.388,-0.0466,-0.0624,-0.0326,yes
+Greek NT (SBLGNT),L + M2 (SPhilBERTa),verse,RRF verse,,0.2189,0.2583,0.653,0.0648,0.0513,0.0791,yes
+Greek NT (SBLGNT),L + M2 (SPhilBERTa),all_three,RRF all 3 levels,,0.1941,0.2305,0.576,0.04,0.0262,0.0538,yes
+Greek NT+LXX (SBLGNT+Swete),M2 (SPhilBERTa),verse,no,30602,0.1219,0.1479,0.487,0.0056,-0.0077,0.0164,no
+Greek NT+LXX (SBLGNT+Swete),M2 (SPhilBERTa),window,no,14591,0.09,0.1097,0.362,-0.0263,-0.0403,-0.0134,yes
+Greek NT+LXX (SBLGNT+Swete),M2 (SPhilBERTa),pericope,no,6159,0.0622,0.0764,0.28,-0.054,-0.0699,-0.0389,yes
+Greek NT+LXX (SBLGNT+Swete),M1 (bge-m3),verse,no,30602,0.1163,0.1432,0.469,0.0,0.0,0.0,no
+Greek NT+LXX (SBLGNT+Swete),M1 (bge-m3),window,no,14591,0.0957,0.1186,0.389,-0.0205,-0.0347,-0.007,yes
+Greek NT+LXX (SBLGNT+Swete),M1 (bge-m3),pericope,no,17433,0.0865,0.1086,0.369,-0.0298,-0.0449,-0.016,yes

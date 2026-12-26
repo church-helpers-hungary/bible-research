@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Biblialexikon: a serif lambda (lexikon) over the app's own mark for a word you can open,
+       the amber dotted underline. Full square: iOS and macOS cut the rounded shape themselves. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f3160"/>
+      <stop offset="1" stop-color="#080c1a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.5">
+      <stop offset="0" stop-color="#3b5596" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3b5596" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf4e4"/>
+      <stop offset="1" stop-color="#e9d9b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="224" fill="url(#bg)"/>
+  <rect width="1024" height="1024" rx="224" fill="url(#glow)"/>
+  <text x="512" y="690" text-anchor="middle" font-family="'Iowan Old Style', 'New York', Georgia, serif"
+        font-size="700" font-weight="500" fill="url(#ink)">λ</text>
+  <g fill="#e6a43c">
+    <circle cx="352" cy="800" r="20"/>
+    <circle cx="432" cy="800" r="20"/>
+    <circle cx="512" cy="800" r="20"/>
+    <circle cx="592" cy="800" r="20"/>
+    <circle cx="672" cy="800" r="20"/>
+  </g>
+</svg>

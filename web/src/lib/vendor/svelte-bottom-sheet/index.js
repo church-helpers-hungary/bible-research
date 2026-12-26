@@ -1,0 +1,13 @@
+import Root from './BottomSheetV3/BottomSheet.svelte';
+import Sheet from './BottomSheetV3/Sheet/Sheet.svelte';
+import Trigger from './BottomSheetV3/Trigger/Trigger.svelte';
+import Content from './BottomSheetV3/Content/Content.svelte';
+import Handle from './BottomSheetV3/Handle/Handle.svelte';
+import Overlay from './BottomSheetV3/Overlay/Overlay.svelte';
+export { Root, Sheet, Trigger, Content, Handle, Overlay };
+export const BottomSheet = Root;
+BottomSheet.Sheet = Sheet;
+BottomSheet.Trigger = Trigger;
+BottomSheet.Content = Content;
+BottomSheet.Handle = Handle;
+BottomSheet.Overlay = Overlay;

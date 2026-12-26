@@ -1,0 +1,5 @@
+model,direction,recall@1,recall@5,recall@10,mrr,n_queries,n_corpus,encode_seconds_hbo_corpus,encode_seconds_en_corpus
+BEREL-frozen,hbo->en,0.001,0.002,0.002,0.0013333333333333333,1000,23011,116.6,268.0
+BEREL-frozen,en->hbo,0.0,0.0,0.003,0.00042063492063492065,1000,23011,116.6,268.0
+BEREL-finetuned,hbo->en,0.112,0.246,0.328,0.17389999999999997,1000,23011,94.1,271.9
+BEREL-finetuned,en->hbo,0.064,0.177,0.237,0.10930595238095238,1000,23011,94.1,271.9
