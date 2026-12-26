@@ -277,8 +277,7 @@ struct PassageView: View {
                 if widened { Button(state.t("a teljes könyv", "whole book")) { state.tab = .reader; state.readerPath = [.book(parts[0])] } }
             }
         }
-        .buttonStyle(.glass)
-        .controlSize(.small)
+        .buttonStyle(.soft)
         .disabled(busy)
     }
 
