@@ -36,7 +36,7 @@ sequenceDiagram
 | Round 2: 6 corpora, 7 models | 982,371 | 55.5 GPU minutes |
 | Sermons | 142,163 | 294 s embedding, 499 s in total |
 
-Code: [`gemini/infra/run.sh`](../../gemini/infra/run.sh), [`gemini/src/embed.py`](../../gemini/src/embed.py), [`sermons-gpu/`](../../sermons-gpu/).
+Code: [`evaluation/experiments/infra/run.sh`](../../evaluation/experiments/infra/run.sh), [`evaluation/experiments/src/embed.py`](../../evaluation/experiments/src/embed.py), [`pipeline/sermons-gpu/`](../../pipeline/sermons-gpu/).
 
 ## Two rules that prevent silent errors
 
@@ -54,7 +54,7 @@ Code: [`gemini/infra/run.sh`](../../gemini/infra/run.sh), [`gemini/src/embed.py`
 | Sermon passages | 142,163 | Qdrant `sermons_bge_m3_1024` |
 
 **Titles** exist because "Jézus hegyi beszéde" is a name, not a sentence in the text. Without them, Matthew 5 came 9th. With them, 98 % of 50 named-passage questions
-put the right passage first, up from 42 %. The curated list is [`graph/named_passages.txt`](../../graph/named_passages.txt).
+put the right passage first, up from 42 %. The curated list is [`pipeline/graph/named_passages.txt`](../../pipeline/graph/named_passages.txt).
 
 **Two vectors per person** exist because a long description hides the one line that matters. Averaging the full text and the one-line description finds the right
 person in the first three for 90 % of questions like "aki elárulta Jézust".

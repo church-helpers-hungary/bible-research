@@ -46,14 +46,14 @@ rewritten, not patched: [work log](../worklogs/WORKLOG_2026-11-10_word_alignment
 ## Old and New Testament words
 
 The Septuagint shows which Greek word translated which Hebrew one. Abbott-Smith's lexicon lists these, and `build_word_links.py` turns them into 2,862 Greek–Hebrew pairs, 1,109 of them marked uncertain
-([`word_links.csv`](../../v2db/out/word_links.csv)).
+([`word_links.csv`](../../pipeline/v2db/out/word_links.csv)).
 
 | Step | Script |
 |---|---|
-| Prepare verses and tokens | [`alignment-gpu/prepare_input.py`](../../alignment-gpu/prepare_input.py) |
-| Compute candidates on the GPU | [`alignment-gpu/align_gpu.py`](../../alignment-gpu/align_gpu.py) |
-| Combine and store | [`v2db/apply_alignments.py`](../../v2db/apply_alignments.py) |
-| Accept links confirmed by a name | [`v2db/confirm_name_links.py`](../../v2db/confirm_name_links.py) |
-| Greek–Hebrew pairs | [`v2db/build_word_links.py`](../../v2db/build_word_links.py) |
+| Prepare verses and tokens | [`pipeline/alignment-gpu/prepare_input.py`](../../pipeline/alignment-gpu/prepare_input.py) |
+| Compute candidates on the GPU | [`pipeline/alignment-gpu/align_gpu.py`](../../pipeline/alignment-gpu/align_gpu.py) |
+| Combine and store | [`pipeline/v2db/apply_alignments.py`](../../pipeline/v2db/apply_alignments.py) |
+| Accept links confirmed by a name | [`pipeline/v2db/confirm_name_links.py`](../../pipeline/v2db/confirm_name_links.py) |
+| Greek–Hebrew pairs | [`pipeline/v2db/build_word_links.py`](../../pipeline/v2db/build_word_links.py) |
 
 Next: [lexicon and translation](06-lexicon-and-translation.md)

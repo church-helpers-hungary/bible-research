@@ -49,13 +49,10 @@ These figures are provisional: a person has not yet signed off the question set.
 
 | Folder | Content |
 |---|---|
-| `gemini/`, `claude/`, `src/` | evaluation code and results, named after the AI agent that did the work |
-| `alignment-gpu/`, `sermons-gpu/`, `translate-gpu/`, `infra/` | GPU jobs and cloud resources |
-| `v2db/`, `migrations/`, `scripts/` | database building, loaders, benchmark, the old Python API |
-| `graph/`, `router/` | knowledge graph and question router |
-| `glosses/`, `translate-api/` | Hungarian meanings and translations |
-| `sermons-corpus/` | sermon pipeline, without the sermons |
-| `web/`, `apple/` | the apps |
+| [`evaluation/`](evaluation/) | which model, chunk size and ranking work: test questions, experiments, results |
+| [`pipeline/`](pipeline/) | how the data is built: word links, database, graph, translations, sermons |
+| `web/`, `apple/` | the web app and the iPhone, iPad and Mac app |
+| [`docs/`](docs/) | the method step by step, features, and the records of the work |
 
 ## What is not here
 

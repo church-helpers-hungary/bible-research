@@ -14,7 +14,7 @@ jobs:
         with: { python-version: '3.12' }
       - run: git ls-files -z '*.py' | xargs -0 python -m py_compile
       - run: git ls-files -z '*.sh' | xargs -0 -n1 bash -n
-      - run: python scripts/check_links.py
+      - run: python .github/check_links.py
   terraform:
     name: Terraform (${{ matrix.dir }})
     runs-on: ubuntu-latest
@@ -22,7 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        dir: [infra, infra/gpu, gemini/infra, alignment-gpu, sermons-gpu, translate-gpu]
+        dir: [evaluation/experiments/infra, pipeline/alignment-gpu, pipeline/sermons-gpu, pipeline/translate-gpu]
     steps:
       - uses: actions/checkout@v4
       - uses: hashicorp/setup-terraform@v3

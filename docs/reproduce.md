@@ -9,20 +9,20 @@ You can rebuild the open part of the data. The copyrighted translations are not 
 
 | # | Step | Command |
 |---|---|---|
-| 1 | Download the texts | `python gemini/data/download_and_preprocess.py` |
-| 2 | Chunk | `python gemini/data/build_chunks.py` |
-| 3 | Embed on a GPU | `gemini/infra/run.sh` |
-| 4 | Evaluate | `python gemini/src/eval_e7.py`, `python claude/src/eval_e8.py`, … |
-| 5 | Build the database | `python v2db/build_local_db.py` |
-| 6 | Align words on a GPU | `python alignment-gpu/prepare_input.py`, `alignment-gpu/run.sh`, `python v2db/apply_alignments.py --patch` |
-| 7 | Build the graph | `python graph/build_graph_tables.py`, then the order in [step 7](method/07-knowledge-graph.md#building-it) |
-| 8 | Load Neo4j | `docker compose -f graph/docker-compose.yml up -d neo4j`, `python graph/load_neo4j.py` |
-| 9 | Load Qdrant | `python scripts/qdrant_setup.py`, `python scripts/qdrant_upload.py`, `python graph/load_titles_qdrant.py` |
-| 10 | Keyword index | `python v2db/build_verse_fts.py` |
+| 1 | Download the texts | `python evaluation/experiments/data/download_and_preprocess.py` |
+| 2 | Chunk | `python evaluation/experiments/data/build_chunks.py` |
+| 3 | Embed on a GPU | `evaluation/experiments/infra/run.sh` |
+| 4 | Evaluate | `python evaluation/experiments/src/eval_e7.py`, `python evaluation/cross-check/src/eval_e8.py`, … |
+| 5 | Build the database | `python pipeline/v2db/build_local_db.py` |
+| 6 | Align words on a GPU | `python pipeline/alignment-gpu/prepare_input.py`, `pipeline/alignment-gpu/run.sh`, `python pipeline/v2db/apply_alignments.py --patch` |
+| 7 | Build the graph | `python pipeline/graph/build_graph_tables.py`, then the order in [step 7](method/07-knowledge-graph.md#building-it) |
+| 8 | Load Neo4j | `docker compose -f pipeline/graph/docker-compose.yml up -d neo4j`, `python pipeline/graph/load_neo4j.py` |
+| 9 | Load Qdrant | `python pipeline/scripts/qdrant_setup.py`, `python pipeline/scripts/qdrant_upload.py`, `python pipeline/graph/load_titles_qdrant.py` |
+| 10 | Keyword index | `python pipeline/v2db/build_verse_fts.py` |
 | 11 | Run the API | see [bible-api](https://github.com/church-helpers-hungary/bible-api/blob/main/docs/DEPLOYMENT.md) |
-| 12 | Benchmark | `python scripts/run_benchmark.py --api http://127.0.0.1:8790` |
+| 12 | Benchmark | `python pipeline/scripts/run_benchmark.py --api http://127.0.0.1:8790` |
 
-The source files for the graph go in `graph/src/`; the header of each `graph/*.py` script names the files it reads.
+The source files for the graph go in `pipeline/graph/src/`; the header of each `pipeline/graph/*.py` script names the files it reads.
 
 This order was written from the scripts and work logs. The whole chain has not been run from an empty checkout.
 

@@ -19,7 +19,7 @@ How the search answers questions like "Jézus testvérei", "Kivel házasodott ö
    - the exact family word (about 100 dictionary words plus possessives, in `REL_WORDS`);
    - the same Hungarian stem ("testvéreiről");
    - a typo of a family word;
-   - by meaning: the question with the name replaced by "X" is compared with `router/relation_examples.json`. It needs a margin of ≥ 0.05 over "none".
+   - by meaning: the question with the name replaced by "X" is compared with `pipeline/router/relation_examples.json`. It needs a margin of ≥ 0.05 over "none".
    - The answer says which step found it: `answer.by` = word / stem / typo / meaning.
 4. **Answer.**
    - Relatives come from the graph (CHILD_OF, PARTNER_OF, SIBLING_OF).
@@ -44,7 +44,7 @@ How the search answers questions like "Jézus testvérei", "Kivel házasodott ö
   - "Unnamed#9" → "Jákób apja". A chain of unnamed parents took its child's new name: "Jákób apja apja", …
 
 **2026-11-18 afternoon:** the tree code did not change, but the data under it did.
-- `translate-api/fill_missing_names.py` gave the 221 entities without a Hungarian name one in the graph, including the 13 "Unnamed#N":
+- `pipeline/translate-api/fill_missing_names.py` gave the 221 entities without a Hungarian name one in the graph, including the 13 "Unnamed#N":
   - "Jákób apja" or "Mattán fia" when a family link was known;
   - otherwise "névtelen".
 - `name_described` only names people who have no `name_hu`. So it now skips them, and the stored names show instead.
@@ -74,13 +74,13 @@ How the search answers questions like "Jézus testvérei", "Kivel házasodott ö
 - **Kénán between Arpaksad and Selah** comes from Luke 3:36 only; Genesis 11:12 has no Kénán there. It is correct for Luke, but the tree does not say that the two books differ.
 - **Luke's line (Heli) is attached to Mary**, the traditional reading: Heli is Mary's father. Joseph has one father, Jacob. A reader who expects Luke 3:23 "son of Heli" on Joseph will not find it.
 - **Jacob is merged with the nation Israel.** TIPNR's person "Izráel" (`Israel@Gen.25.26-Rev`) is Jacob, but he also takes part in "Creation of all things", "The Fall", "God curses Cain" and "Ten Commandments Given". His event list is wrong. The family links are right.
-- **Fixed 2026-11-18: described people** ("father of Elizabeth", "daughter of Annas", "a wife of Peter"; 36) carried the other person's name ("Erzsébet", "Kajafás", "Péter"). They are now "Erzsébet apja", "Annás lánya", "Péter felesége" (`graph/fix_described_names.py`). Links that TIPNR marks with "(?)" only in its description text are now uncertain (51), e.g. Heli's wife as a daughter of Elizabeth's father, and Salome as her daughter.
+- **Fixed 2026-11-18: described people** ("father of Elizabeth", "daughter of Annas", "a wife of Peter"; 36) carried the other person's name ("Erzsébet", "Kajafás", "Péter"). They are now "Erzsébet apja", "Annás lánya", "Péter felesége" (`pipeline/graph/fix_described_names.py`). Links that TIPNR marks with "(?)" only in its description text are now uncertain (51), e.g. Heli's wife as a daughter of Elizabeth's father, and Salome as her daughter.
 - **Model-filled names.** 184 of the 221 filled names come from GPT-6.1 Sol and are not reviewed.
   - Some are descriptions or common words: "király" (Hammelech), "völgy" (Mortar), "Móáb két bajnoka" (Ariel).
   - They are kept out of the compiled name list (`ENTITY_PREFIX`), so they never match a query word.
   - They are listed in `graph.sqlite` table `name_fills`, column `how` = fill_model / fill_rule / fill_fixed.
 
-- **Links from outside the Bible** (added 2026-11-18, `graph/add_josephus_links.py`): the Herod family from Josephus.
+- **Links from outside the Bible** (added 2026-11-18, `pipeline/graph/add_josephus_links.py`): the Herod family from Josephus.
   - **Links:** Aristobulus IV (new person, no verses) as the father of Herodias and Agrippa I and the son of Herod the Great; Agrippa II, Bernice and Drusilla as Agrippa I's children; Salome married to Philip the tetrarch.
   - **How they are stored and shown:** `source = 'josephus'` on the link; the API returns `nonbiblical` / `of_nonbiblical`, and the web shows "(nem bibliai)".
   - **Gap:** the answer box's source line still names only STEPBible and Theographic.
@@ -95,7 +95,7 @@ How the search answers questions like "Jézus testvérei", "Kivel házasodott ö
 - The stored names of unnamed people ("névtelen", "Jákób apja") still show outside the tree: in the side panel and in other lists.
 
 ### Question understanding
-Measured with `router/measure_relations.py` on `router/relation_tests.json`. Result: 52/56 Hungarian queries with or without accents, 12/14 English, and 1 false box in 37 negatives.
+Measured with `pipeline/router/measure_relations.py` on `pipeline/router/relation_tests.json`. Result: 52/56 Hungarian queries with or without accents, 12/14 English, and 1 false box in 37 negatives.
 - **Not recognised:** "Ki nemzette Izsákot?", "Ki szülte Sámuelt?", "Kitől származik Jézus?" (no family word, and too close to "none" by meaning).
 - **Reversed questions:** "Kinek a fia volt Salamon?" answers Salamon's sons, not his father.
 - **"Jesus' family tree"** answers father, not ancestors.
@@ -104,5 +104,5 @@ Measured with `router/measure_relations.py` on `router/relation_tests.json`. Res
 
 ### Online (not deployed)
 - **Nothing is committed or deployed.**
-- **The online D1 lacks `hu_forms`** (migration 0009 and `scripts/v2_remote_load_sql.py --set m17`). Until then, online queries are not accent-restored. The code logs the missing table and goes on.
+- **The online D1 lacks `hu_forms`** (migration 0009 and `pipeline/scripts/v2_remote_load_sql.py --set m17`). Until then, online queries are not accent-restored. The code logs the missing table and goes on.
 - **Neo4j already has the filled names**, because it is shared by local and online.

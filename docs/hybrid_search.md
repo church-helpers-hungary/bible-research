@@ -104,11 +104,11 @@ These are the two translations `/v2/search` searches by default (`hu` → rk2011
 
 ### How it is built
 
-- **Local mirror:** `python3 v2db/build_verse_fts.py [--db v2db/out/bible_v2_d1_mirror.sqlite]`
+- **Local mirror:** `python3 pipeline/v2db/build_verse_fts.py [--db pipeline/v2db/out/bible_v2_d1_mirror.sqlite]`
   - Drops and recreates `verse_fts`, fills it with `INSERT … SELECT id, text FROM verses` for each
     translation, and prints a probe query.
   - Refuses to touch the source database (`bible_v2_int_compact.sqlite`).
-- **Online D1:** `scripts/v2_remote_load_sql.py --set m16` (in `bible-api`).
+- **Online D1:** `pipeline/scripts/v2_remote_load_sql.py --set m16` (in `bible-api`).
   - Writes 132 statements, one per book per translation (66 × 2), each
     `INSERT INTO verse_fts (rowid, text) SELECT id, text FROM verses WHERE id BETWEEN lo AND lo+999999`.
   - It copies from `verses`, which is already in D1, so no verse text is uploaded again.
@@ -264,14 +264,14 @@ Without this, a verse found only by the keywords would be ranked but then droppe
 - **The 198 evaluation questions** (99 hu, 99 en), the existing benchmark. These are
   natural-language questions ("Who anointed Jesus' head?"), not quotes.
 - **A new quote set: 60 verbatim fragments** (30 hu from rk2011, 30 en from bsb), made by
-  `scripts/make_quote_set.py`:
+  `pipeline/scripts/make_quote_set.py`:
   - 3–5 consecutive words from the middle of a random verse, fixed seed `20261117`.
   - This mimics someone typing a half-remembered line, like "vette a kenyeret".
   - Expected verses: every verse of that translation containing the fragment (FTS5 phrase match on
     the mirror). The primary verse is the source verse.
   - Written to `results/quote_set.json`.
 
-### 7.2 Benchmark runner changes (`scripts/run_benchmark.py`)
+### 7.2 Benchmark runner changes (`pipeline/scripts/run_benchmark.py`)
 
 - `--fusion '<json>'` is sent as the request's `fusion` object, so weights can be varied per run
   without restarting the Worker.
@@ -347,7 +347,7 @@ goes to Workers AI.
 
 ```bash
 # 1. Build the index into the local D1 mirror
-python3 v2db/build_verse_fts.py
+python3 pipeline/v2db/build_verse_fts.py
 ```
 
 ```bash
@@ -362,17 +362,17 @@ cargo test
 
 ```bash
 # 4. Make the quote set
-python3 scripts/make_quote_set.py
+python3 pipeline/scripts/make_quote_set.py
 ```
 
 ```bash
 # 5. Benchmark one weight setting on the questions
-python3 scripts/run_benchmark.py --api http://127.0.0.1:8790 --fusion '{"keyword_weight":0.5,"phrase_weight":2}' --out results/hybrid/q_kw0.5_pw2.json
+python3 pipeline/scripts/run_benchmark.py --api http://127.0.0.1:8790 --fusion '{"keyword_weight":0.5,"phrase_weight":2}' --out evaluation/experiments/results/hybrid/q_kw0.5_pw2.json
 ```
 
 ```bash
 # 6. The same on the quote set
-python3 scripts/run_benchmark.py --api http://127.0.0.1:8790 --questions results/quote_set.json --fusion '{"keyword_weight":0.5,"phrase_weight":2}' --out results/hybrid/quotes_kw0.5_pw2.json
+python3 pipeline/scripts/run_benchmark.py --api http://127.0.0.1:8790 --questions evaluation/experiments/results/quote_set.json --fusion '{"keyword_weight":0.5,"phrase_weight":2}' --out evaluation/experiments/results/hybrid/quotes_kw0.5_pw2.json
 ```
 
 Run the grid with a bash loop, not zsh: zsh does not word-split `set -- $cfg`, and every run then
@@ -392,7 +392,7 @@ npx wrangler d1 migrations apply bible_v2 --remote
 
 ```bash
 # 2. Generate the fill statements
-python3 scripts/v2_remote_load_sql.py --set m16
+python3 pipeline/scripts/v2_remote_load_sql.py --set m16
 ```
 
 ```bash
@@ -421,10 +421,10 @@ migration's `CREATE`, then repeat step 3. Contentless rows cannot be overwritten
 | bible-api | `src/v2/passages.rs` | keyword hits pass the passage filter |
 | bible-api | `src/v2/validate.rs` | `fusion.keyword_weight`, `fusion.phrase_weight` |
 | bible-api | `src/v2/mod.rs` | `KEYWORD_WEIGHT` / `PHRASE_WEIGHT` vars; cache key |
-| bible-api | `scripts/v2_remote_load_sql.py` | load set `m16` |
-| bible-research | `v2db/build_verse_fts.py` | builds `verse_fts` in the mirror (new) |
-| bible-research | `scripts/make_quote_set.py` | the 60-fragment quote set (new) |
-| bible-research | `scripts/run_benchmark.py` | `--fusion`, `--questions`, `--workers` |
+| bible-api | `pipeline/scripts/v2_remote_load_sql.py` | load set `m16` |
+| bible-research | `pipeline/v2db/build_verse_fts.py` | builds `verse_fts` in the mirror (new) |
+| bible-research | `pipeline/scripts/make_quote_set.py` | the 60-fragment quote set (new) |
+| bible-research | `pipeline/scripts/run_benchmark.py` | `--fusion`, `--questions`, `--workers` |
 | bible-research | `results/quote_set.json`, `results/hybrid/` | the question set and the results |
 | bible-research | `WORKLOG_2026-11-15_graph_phase.md` §31 | worklog entry |
 
