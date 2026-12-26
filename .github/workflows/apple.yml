@@ -4,27 +4,30 @@ on:
   pull_request: { paths: ['apple/**', 'web/src/lib/data/**', '.github/workflows/apple.yml'] }
   workflow_dispatch:
 permissions: { contents: read }
+# Mac runners are scarce: one job builds both apps, and a newer push replaces an older run
+concurrency: { group: 'apple-${{ github.ref }}', cancel-in-progress: true }
+
 jobs:
   build:
-    name: ${{ matrix.name }}
+    name: iPhone, iPad and Mac
     runs-on: macos-26
-    timeout-minutes: 30
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - { name: iPhone and iPad, id: ios-simulator, destination: 'generic/platform=iOS Simulator', products: Release-iphonesimulator }
-          - { name: Mac, id: macos, destination: 'generic/platform=macOS', products: Release }
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - run: command -v xcodegen || brew install xcodegen
       - run: xcodegen generate
         working-directory: apple
-      # unsigned: signing for devices, TestFlight or notarisation needs an Apple Developer team
-      - name: Build
+      # unsigned: testflight.yml signs and uploads
+      - name: Build for iPhone and iPad
         run: |
           xcodebuild -project apple/BibleSearch.xcodeproj -scheme BibleSearch -configuration Release \
-            -destination '${{ matrix.destination }}' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
-      - run: ditto -c -k --keepParent build/Build/Products/${{ matrix.products }}/BibleSearch.app BibleSearch-${{ matrix.id }}.zip
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+          ditto -c -k --keepParent build/Build/Products/Release-iphonesimulator/BibleSearch.app BibleSearch-ios-simulator.zip
+      - name: Build for Mac
+        if: ${{ !cancelled() }}
+        run: |
+          xcodebuild -project apple/BibleSearch.xcodeproj -scheme BibleSearch -configuration Release \
+            -destination 'generic/platform=macOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+          ditto -c -k --keepParent build/Build/Products/Release/BibleSearch.app BibleSearch-macos.zip
       - uses: actions/upload-artifact@v4
-        with: { name: 'BibleSearch-${{ matrix.id }}', path: 'BibleSearch-${{ matrix.id }}.zip', if-no-files-found: error }
+        with: { name: BibleSearch-apps, path: 'BibleSearch-*.zip', if-no-files-found: error }
