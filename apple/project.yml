@@ -21,6 +21,11 @@ targets:
         # The API the app talks to: the live one. For a local API change this and add an
         # NSAppTransportSecurity exception if it is plain http.
         APIBase: https://api.nyiregyhazimetodista.hu/v2
+        # from the build settings, so a release can set them (testflight.yml)
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        # only HTTPS: no export-compliance question for each build
+        ITSAppUsesNonExemptEncryption: false
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: hu.nyiregyhazimetodista.biblesearch
@@ -35,4 +40,5 @@ targets:
         MARKETING_VERSION: "1.0"
         CURRENT_PROJECT_VERSION: "1"
         CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: 4RQDZKD3ZG # the team that ships Metocast; use your own in a fork
         "CODE_SIGN_IDENTITY[sdk=macosx*]": "-" # sign to run locally; pick a team in Xcode to ship

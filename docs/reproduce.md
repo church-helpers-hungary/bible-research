@@ -47,6 +47,7 @@ The app needs iOS 26 or macOS 26 and talks to the live API (`APIBase` in `apple/
 | [`checks.yml`](../.github/workflows/checks.yml) | every push and pull request | Python and shell syntax, Terraform validation, document links, protected-file guard |
 | [`web.yml`](../.github/workflows/web.yml) | changes in `web/` | built site as an artifact |
 | [`apple.yml`](../.github/workflows/apple.yml) | changes in `apple/` | iPhone simulator app and Mac app as artifacts |
+| [`testflight.yml`](../.github/workflows/testflight.yml) | `v*` tags, or by hand | signed iPhone and iPad app on TestFlight ([setup](testflight.md)) |
 | [bible-api `ci.yml`](https://github.com/church-helpers-hungary/bible-api/blob/main/.github/workflows/ci.yml) | every push and pull request there | Rust tests, lint, WebAssembly bundle |
 
-The app builds are unsigned. Installing on a real iPhone, TestFlight and a notarised Mac download need an Apple Developer team and signing secrets.
+The builds from `apple.yml` are unsigned. TestFlight needs the one-time [setup](testflight.md). A notarised Mac download is not set up.
