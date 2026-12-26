@@ -6,6 +6,8 @@
 	<string>app-store-connect</string>
 	<key>destination</key>
 	<string>export</string>
+	<key>teamID</key>
+	<string>4RQDZKD3ZG</string>
 	<key>signingStyle</key>
 	<string>automatic</string>
 </dict>
